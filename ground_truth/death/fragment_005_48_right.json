@@ -1,0 +1,48 @@
+{
+  "type": "death",
+  "dates": {
+    "death": "1853-03-07",
+    "burial": "1853-03-09"
+  },
+  "house_number": "118",
+  "names": {
+    "deceased": {
+      "name": "Carpus",
+      "surname": "Czapliy"
+    },
+    "father":null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "priest": null,
+    "other_people": []
+  },
+  "details": {
+    "age": {
+      "years": 30,
+      "months": null,
+      "days": null
+    },
+    "sexus":"Masc.",
+    "religio": "Catholica",
+    "occupation": null,
+    "social_status": "agricola",
+    "origin": "Nakwasza",
+    "cause_of_death": "ordinaria",
+    "father_occupation": null,
+    "husband_occupation" : null,
+    "burial_place": null
+  },
+  "transcription": {
+    "death_annus": "1853",
+    "death_mensis": "Martii",
+    "dies_mortis": "7",
+    "dies_burial": "9",
+    "numerus_domus": "118",
+    "nomen_mortui": "Carpus Czapliy agricola a Nakwasza",
+    "religio": "1 [Catholica]",
+    "sexus": "1 [Masc.]",
+    "dies_vitae": "30 annos",
+    "morbus_et_qualitas_mortis": "ordinaria"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "type": "birth",
+  "dates": {
+    "birth": "1851-04-24",
+    "baptism": "1851-04-24"
+  },
+  "house_number": "17",
+  "names": {
+    "child": {
+      "name": "Georgius",
+      "surname": "Kowalczuk"
+    },
+    "father": {
+      "name": "Andreas",
+      "surname": "Kowalczuk"
+    },
+    "mother": {
+      "name": "Tatianna",
+      "surname": "Bojko"
+    },
+    "maternal_grandfather": {
+      "name": "Joannes",
+      "surname": "Bojko"
+    },
+    "maternal_grandmother": null,
+    "paternal_grandfather": null,
+    "paternal_grandmother": null,
+    "godparents": [
+      {
+        "name": "Theodorus",
+        "surname": "Ostapczuk"
+      },
+      {
+        "name": "Irenes",
+        "surname": "Demyd"
+      }
+    ],
+    "godmother_husband": null,
+    "midwife": {
+      "name": "Justina",
+      "surname": "Derewianka"
+    },
+    "other_people": []
+  },
+  "details": {
+    "religion": "Catholica",
+    "sex":"Puer",
+    "legitimacy": "Legitimi",
+    "father_occupation": "agricola",
+    "mother_occupation": null,
+    "mother_family_occupation":  "agricola",
+    "midwife_status": "non aprob."
+  },
+  "transcription": {
+    "annus": "1851",
+    "mensis": "Aprili",
+    "dies_nativitatis": "24",
+    "dies_baptismi": "24",
+    "numerus_domus": "17",
+    "nomen_baptisati": "Georgius",
+    "religio": "1 [Catholica]",
+    "sexus": "1 [Puer]",
+    "thori": "Legitimi",
+    "parentes_nomen": "Andreas Kowalczuk Tatianna Joannes Bojko filia",
+    "parentes_conditio": "agricola agricola",
+    "patrini_nomen": "Theodorus Ostapczuk Irenes Demyd uxor",
+    "patrini_conditio": "agricola agricola",
+    "notae": "Obstetrix non aprob. Justina Derewianka."
+  }
+}

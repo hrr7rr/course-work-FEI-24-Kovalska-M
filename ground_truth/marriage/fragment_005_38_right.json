@@ -1,0 +1,82 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1851-09-07"
+    },
+    "house_number": {
+        "shared_number": "121",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Martinus",
+            "surname": "Malecki"
+        },
+        "bride": {
+            "name": "Barbara",
+            "surname": "Szczyrba"
+        },
+        "groom_father": null,
+        "groom_mother": null,
+        "bride_father": {
+            "name": "Joannis",
+            "surname": "Szczyrba"
+        },
+        "bride_mother": {
+            "name": "Euphiozina",
+            "surname": "Szczyrba"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse":null,
+        "witnesses": [
+            {
+                "name": "Paulus",
+                "surname":"Szczyrba"
+            },
+            {
+                "name": "Romanus",
+                "surname":"Dymyd"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 30,
+            "religion": "Catholica",
+            "marital_status": "Viduus",
+            "occupation": "agricola",
+            "family_occupation" : null,
+            "origin": "Nakwana"
+        },
+        "bride": {
+            "age": 28,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation" : "agricolarum",
+            "bride_previous_spouse_occupation" : null,
+            "origin": "Nakwana"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "Septem",
+        "dies_copulationis": "7",
+        "numerus_domus": "121",
+        "sponsus": "Martinus Malecki viduus agricola a Nakwana",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "30",
+        "marital_status_sponsus": "1 [Viduus]",
+        "sponsa": "Barbara filia Joannis et Euphiozina Szczyrba agricolarum a Nakwana",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "28",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Paulus Szczyrba Romanus Dymyd",
+        "testes_conditio" : "agricola"
+  }
+}

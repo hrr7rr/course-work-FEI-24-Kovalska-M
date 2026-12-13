@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1853-11-13"
+    },
+    "house_number": {
+        "shared_number": "141",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Stephanus",
+            "surname": "Mirecki"
+        },
+        "bride": {
+            "name": "Tecla",
+            "surname": "Muzyczka"
+        },
+        "groom_father": {
+            "name": "Joannis",
+            "surname": "Mirecki"
+        },
+        "groom_mother": {
+            "name": "Agnesia",
+            "surname": "Mirecki"
+        },
+        "bride_father": {
+            "name": "Theodori",
+            "surname": "Muzyczka"
+        },
+        "bride_mother": {
+            "name": "Catharina",
+            "surname": "Muzyczka"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Danielus",
+                "surname":"Butynski"
+            },
+            {
+                "name":"Nicolas",
+                "surname": "Mekituikt"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 23,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation" : "agricolarum",
+            "origin": "Nakwana"
+        },
+        "bride": {
+            "age": 25,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation" : "agricolarum",
+            "bride_previous_spouse_occupation" : null,
+            "origin": "Styborowka"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1853",
+        "mensis": "Novembris",
+        "dies_copulationis": "13",
+        "numerus_domus": "141",
+        "sponsus": "Stephanus filius Joannis et Agnesia Mirecki agricolarum a Nakwana",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "23",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Tecla Theodori et Catharina Muzyczka agricolarum e Styborowka",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "25",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Danielus Butynski Nicolas Mikituikt",
+        "testes_conditio" : "agricola"
+  }
+}

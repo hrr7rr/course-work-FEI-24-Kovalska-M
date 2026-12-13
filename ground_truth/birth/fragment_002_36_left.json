@@ -1,0 +1,70 @@
+{
+  "type": "birth",
+  "dates": {
+    "birth": "1851-07-20",
+    "baptism": "1851-07-20"
+  },
+  "house_number": "9",
+  "names": {
+    "child": {
+      "name": "Tecla",
+      "surname": "Derewianka"
+    },
+    "father": {
+      "name": "Martinus",
+      "surname": "Derewianka"
+    },
+    "mother": {
+      "name": "Sophia",
+      "surname": "Derkacz"
+    },
+    "maternal_grandfather": {
+      "name": "Joannis",
+      "surname": "Derkacz"
+    },
+    "maternal_grandmother": null,
+    "paternal_grandfather": null,
+    "paternal_grandmother": null,
+    "godparents": [
+      {
+        "name": "Pantaleon",
+        "surname": "Melnyk"
+      },
+      {
+        "name": "Anna",
+        "surname": "Struczeska"
+      }
+    ],
+    "godmother_husband": null,
+    "midwife": {
+      "name": "Justina",
+      "surname": "Derewianka"
+    },
+    "other_people": []
+  },
+  "details": {
+    "religion": "Catholica",
+    "sex":"Puella",
+    "legitimacy": "Legitimi",
+    "father_occupation": "agricola",
+    "mother_occupation": null,
+    "mother_family_occupation": "agricola",
+    "midwife_status": "non aprob."
+  },
+  "transcription": {
+    "annus": "1851",
+    "mensis": "Juli",
+    "dies_nativitatis": "20",
+    "dies_baptismi": "20",
+    "numerus_domus": "9",
+    "nomen_baptisati": "Tecla",
+    "religio": "1 [Catholica]",
+    "sexus": "1 [Puella]",
+    "thori": "Legitimi",
+    "parentes_nomen": "Martinus Derewianka Sophia Joannis Derkacz filia",
+    "parentes_conditio": "agricola agricola",
+    "patrini_nomen": "Pantaleon Melnyk Anna Struczeska uxor",
+    "patrini_conditio": "agricola agricola",
+    "notae": "Obstetrix non aprob. Justina Derewianka"
+  }
+}

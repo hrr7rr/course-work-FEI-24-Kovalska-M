@@ -1,0 +1,51 @@
+{
+  "type": "death",
+  "dates": {
+    "death": "1855-06-21",
+    "burial": "1855-06-23"
+  },
+  "house_number": "31",
+  "names": {
+    "deceased": {
+      "name": "Martha",
+      "surname": "Diak"
+    },
+    "father": null,
+    "mother": null,
+    "spouse": {
+      "name": "Joannis",
+      "surname": "Diak"
+    },
+    "children": [],
+    "priest": null,
+    "other_people": []
+  },
+  "details": {
+    "age": {
+      "years": 40,
+      "months": null,
+      "days": null
+    },
+    "sexus":"Femina",
+    "religio": "Catholica",
+    "occupation": null,
+    "social_status": null,
+    "origin": "Nakwasza",
+    "cause_of_death": "ordinaria",
+    "father_occupation": null,
+    "husband_occupation" : "agricola",
+    "burial_place": null
+  },
+  "transcription": {
+    "death_annus": "1855",
+    "death_mensis": "Junii",
+    "dies_mortis": "21",
+    "dies_burial": "23",
+    "numerus_domus": "31",
+    "nomen_mortui": "Martha Joannis Diak agricola e Nakwasza uxor",
+    "religio": "1 [Catholica]",
+    "sexus": "1 [Femina]",
+    "dies_vitae": "40 annorum",
+    "morbus_et_qualitas_mortis": "ordinaria"
+  }
+}

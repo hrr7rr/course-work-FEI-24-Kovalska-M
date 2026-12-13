@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1854-11-20"
+    },
+    "house_number": {
+        "shared_number": "120",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Petrus",
+            "surname": "Fedorkowicz"
+        },
+        "bride": {
+            "name": "Maria",
+            "surname": "Barytka"
+        },
+        "groom_father": {
+            "name": "Joannis",
+            "surname": "Fedorkowicz"
+        },
+        "groom_mother": {
+            "name": "Anastasia",
+            "surname": "Fedorkowicz"
+        },
+        "bride_father": {
+            "name": "Thimothei",
+            "surname": "Barytka"
+        },
+        "bride_mother": {
+            "name": "Gabriela",
+            "surname": "Barytka"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse":null,
+        "witnesses": [
+            {
+                "name": "Nicelas",
+                "surname":"Mekitiuk"
+            },
+            {
+                "name":"Stephanus",
+                "surname": "Szczyrba"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 21,
+            "religion": "Catolica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation" : "agricolarum",
+            "origin": "Nakwasza"
+        },
+        "bride": {
+            "age": 19,
+            "religion": "Catolica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation" : "agricolarum",
+            "bride_previous_spouse_occupation" : null,
+            "origin": "Nakwasza"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1854",
+        "mensis": "Novembris",
+        "dies_copulationis": "20",
+        "numerus_domus": "120",
+        "sponsus": "Petrus filius Joannis et Anastasia Fedorkowicz agricolarum a Nakwasza",
+        "religio_sponsus": "1 [Catolica]",
+        "aetas_sponsus": "21",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Maria filia Thimothei et Gabriela Barytka agricolarum a Nakwasza",
+        "religio_sponsa": "1 [Catolica]",
+        "aetas_sponsa": "19",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Nicelas Mekitiuk Stephanus Szczyrba",
+        "testes_conditio" : "agricola"
+  }
+}

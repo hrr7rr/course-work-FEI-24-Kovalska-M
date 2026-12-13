@@ -1,0 +1,48 @@
+{
+  "type": "death",
+  "dates": {
+    "death": "1851-01-17",
+    "burial": "1851-01-19"
+  },
+  "house_number": "39",
+  "names": {
+    "deceased": {
+      "name": "Eva",
+      "surname": "Ostapczuk"
+    },
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "priest": null,
+    "other_people": []
+  },
+  "details": {
+    "age": {
+      "years": 58,
+      "months": null,
+      "days": null
+    },
+    "sexus": "Femina",
+    "religio": "Catholica",
+    "occupation": null,
+    "social_status": "mendicans",
+    "origin": "Nakwasza",
+    "cause_of_death": "ordinaria",
+    "father_occupation": null,
+    "husband_occupation" : null,
+    "burial_place": null
+  },
+  "transcription": {
+    "death_annus": "1851",
+    "death_mensis": "Januarii",
+    "dies_mortis": "17",
+    "dies_burial": "19",
+    "numerus_domus": "39",
+    "nomen_mortui": "Eva Ostapczuk mendicans in Nakwasza",
+    "religio": "1 [Catholica]",
+    "sexus": "1 [Femina]",
+    "dies_vitae": "58 annor",
+    "morbus_et_qualitas_mortis": "ordinaria"
+  }
+}

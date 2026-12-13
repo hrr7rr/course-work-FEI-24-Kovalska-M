@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1851-01-16"
+    },
+    "house_number": {
+        "shared_number": "63",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Gregorius",
+            "surname": "Mekitiuk"
+        },
+        "bride": {
+            "name": "Praxeda",
+            "surname": "Butynski"
+        },
+        "groom_father": {
+            "name": "Andrea",
+            "surname": "Mekitiuk"
+        },
+        "groom_mother": {
+            "name": "Maria",
+            "surname": "Mekitiuk"
+        },
+        "bride_father": {
+            "name": "Georgii",
+            "surname": "Butynski"
+        },
+        "bride_mother": {
+            "name": "Xenia",
+            "surname": "Butynski"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Stephanus",
+                "surname": "Szczyrba"
+            },
+            {
+                "name": "Alexius",
+                "surname": "Mekietiuk"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 17,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation" : "agricolarum",
+            "origin": "Nakwasza"
+        },
+        "bride": {
+            "age": 16,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation" : "agricolarum",
+            "bride_previous_spouse_occupation" : null,
+            "origin": "Tetylkowce"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "Januarii",
+        "dies_copulationis": "16",
+        "numerus_domus": "63",
+        "sponsus": "Gregorius filius Andrea et Maria Mekitiuk agricolarum a Nakwasza",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "17",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Praxeda filia Georgii et Xenia Butynski agricolarum e Tetylkowce",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "16",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Stephanus Szczyrba Alexius Mekietiuk",
+        "testes_conditio" : "agricola"
+  }
+}

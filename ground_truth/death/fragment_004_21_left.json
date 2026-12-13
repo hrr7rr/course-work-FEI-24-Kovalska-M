@@ -1,0 +1,51 @@
+{
+  "type": "death",
+  "dates": {
+    "death": "1849-04-06",
+    "burial": "1849-04-08"
+  },
+  "house_number": "46",
+  "names": {
+    "deceased": {
+      "name": "Victoria",
+      "surname": "Butynski"
+    },
+    "father": {
+      "name": "Joannis",
+      "surname": "Butynski"
+    },
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "priest": null,
+    "other_people": []
+  },
+  "details": {
+    "age": {
+      "years": 4,
+      "months": null,
+      "days": null
+    },
+    "sexus":"Foemina",
+    "religio": "Catholica",
+    "occupation": null,
+    "social_status": null,
+    "origin": "Nakwasza",
+    "cause_of_death": "tussi",
+    "father_occupation": "agricola",
+    "husband_occupation" : null,
+    "burial_place": null
+  },
+  "transcription": {
+    "death_annus": "1849",
+    "death_mensis": "Aprilis",
+    "dies_mortis": "6",
+    "dies_burial": "8",
+    "numerus_domus": "46",
+    "nomen_mortui": "Victoria Joannis Butynski filia agricola e Nakwasza.",
+    "religio": "1 [Catholica]",
+    "sexus": "1 [Foemina]",
+    "dies_vitae": "4 annorum",
+    "morbus_et_qualitas_mortis": "tussi"
+  }
+}

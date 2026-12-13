@@ -1,0 +1,51 @@
+{
+  "type": "death",
+  "dates": {
+    "death": "1854-02-04",
+    "burial": "1854-02-06"
+  },
+  "house_number": "48",
+  "names": {
+    "deceased": {
+      "name": "Eva",
+      "surname": "Tuk"
+    },
+    "father": {
+      "name": "Luca",
+      "surname": "Tuk"
+    },
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "priest": null,
+    "other_people": []
+  },
+  "details": {
+    "age": {
+      "years": 4,
+      "months": null,
+      "days": null
+    },
+    "sexus":"Femina",
+    "religio": "Catholica",
+    "occupation": null,
+    "social_status": null,
+    "origin": "Nakwasza",
+    "cause_of_death": "ordinaria",
+    "father_occupation": "agricola",
+    "husband_occupation" : null,
+    "burial_place": null
+  },
+  "transcription": {
+    "death_annus": "1854",
+    "death_mensis": "Februarii",
+    "dies_mortis": "4",
+    "dies_burial": "6",
+    "numerus_domus": "48",
+    "nomen_mortui": "Eva Luca Tuk filia agricola e Nakwasza",
+    "religio": "1 [Catholica]",
+    "sexus": "1 [Femina]",
+    "dies_vitae": "4 annorum",
+    "morbus_et_qualitas_mortis": "ordinaria"
+  }
+}

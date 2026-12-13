@@ -1,0 +1,51 @@
+{
+  "type": "death",
+  "dates": {
+    "death": "1848-01-02",
+    "burial": "1848-01-04"
+  },
+  "house_number": "87",
+  "names": {
+    "deceased": {
+      "name": "Matrona",
+      "surname": "Olszanski"
+    },
+    "father": null,
+    "mother": null,
+    "spouse": {
+      "name": "Simeonis",
+      "surname": "Olszanski"
+    },
+    "children": [],
+    "priest": null,
+    "other_people": []
+  },
+  "details": {
+    "age": {
+      "years": 34,
+      "months": null,
+      "days": null
+    },
+    "sexus": "Foemina",
+    "religio": "Catholica",
+    "occupation": null,
+    "social_status": "rustici",
+    "origin": "Nakwaszaensir",
+    "cause_of_death": "Consumptio",
+    "father_occupation": null,
+    "husband_occupation" : null,
+    "burial_place": null
+  },
+  "transcription": {
+    "death_annus": "1848",
+    "death_mensis": "Januarii",
+    "dies_mortis": "2",
+    "dies_burial": "4",
+    "numerus_domus": "87",
+    "nomen_mortui": "Matrona Simeonis Olszanski rustici Nakwaszaensir uxor",
+    "religio": "1 [Catholica]",
+    "sexus": "1 [Foemina]",
+    "dies_vitae": "34 annorum",
+    "morbus_et_qualitas_mortis": "Consumptio"
+  }
+}

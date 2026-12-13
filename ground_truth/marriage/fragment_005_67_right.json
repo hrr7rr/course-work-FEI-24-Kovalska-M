@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1855-11-11"
+    },
+    "house_number": {
+        "shared_number": "26",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Damianus",
+            "surname": "Mikitiuk"
+        },
+        "bride": {
+            "name": "Euphrozina",
+            "surname": "Romanycz"
+        },
+        "groom_father": {
+            "name": "Nicolai",
+            "surname": "Mikitiuk"
+        },
+        "groom_mother": {
+            "name": "Anna",
+            "surname": "Siomka"
+        },
+        "bride_father": {
+            "name": "Basilii",
+            "surname": "Romanycz"
+        },
+        "bride_mother": {
+            "name": "Tatianna",
+            "surname": "Diaczuk"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Joannes",
+                "surname":"Diaczuk"
+            },
+            {
+                "name":"Joannes",
+                "surname": "Szapowal"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 24,
+            "religion": "Catolica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation" : "agricolarum",
+            "origin": "Nakwasza"
+        },
+        "bride": {
+            "age": 18,
+            "religion": "Catolica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation" : "agricolarum",
+            "bride_previous_spouse_occupation" : null,
+            "origin": "Nakwasza"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1855",
+        "mensis": "Novembris",
+        "dies_copulationis": "11",
+        "numerus_domus": "26",
+        "sponsus": "Damianus filius Nicolai Mikitiuk et Anna Siomka agricolarum a Nakwasza.",
+        "religio_sponsus": "1 [Catolica]",
+        "aetas_sponsus": "24",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Euphrozina filia Basilii Romanycz et Tatianna Diaczuk agricolarum a Nakwasza.",
+        "religio_sponsa": "1 [Catolica]",
+        "aetas_sponsa": "18",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Joannes Diaczuk Joannes Szapowal",
+        "testes_conditio" : "agricola"
+  }
+}

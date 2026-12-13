@@ -1,0 +1,51 @@
+{
+  "type": "death",
+  "dates": {
+    "death": "1854-03-25",
+    "burial": "1854-03-27"
+  },
+  "house_number": "18",
+  "names": {
+    "deceased": {
+      "name": "Nicolaus",
+      "surname": "Romanycz"
+    },
+    "father": {
+      "name": "Timothei",
+      "surname": "Romanycz"
+    },
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "priest": null,
+    "other_people": []
+  },
+  "details": {
+    "age": {
+      "years": 7,
+      "months": null,
+      "days": null
+    },
+    "sexus":"Masc.",
+    "religio": "Catholica",
+    "occupation": null,
+    "social_status": null,
+    "origin": "Tetylkowce",
+    "cause_of_death": "ordinaria",
+    "father_occupation": "agricola",
+    "husband_occupation" : null,
+    "burial_place": null
+  },
+  "transcription": {
+    "death_annus": "1854",
+    "death_mensis": "Martii",
+    "dies_mortis": "25",
+    "dies_burial": "27",
+    "numerus_domus": "18",
+    "nomen_mortui": " Nicolaus Timothei Romanycz filius agricola Tetylkowce",
+    "religio": "1 [Catholica]",
+    "sexus": "1 [Masc.]",
+    "dies_vitae": "7 annorum",
+    "morbus_et_qualitas_mortis": "ordinaria"
+  }
+}

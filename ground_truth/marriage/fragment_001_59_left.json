@@ -1,0 +1,82 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1854-08-13"
+    },
+    "house_number": {
+        "shared_number": "51",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Joannes",
+            "surname": "Stolarczuk"
+        },
+        "bride": {
+            "name": "Agnes",
+            "surname": "Wrobleski"
+        },
+        "groom_father":  null,
+        "groom_mother":  null,
+        "bride_father": {
+            "name": "Josephi",
+            "surname": "Wrobleski"
+        },
+        "bride_mother": null,
+        "groom_previous_spouse": null,
+        "bride_previous_spouse":{
+            "name": "Joannes",
+            "surname": "Buraczok"
+        },
+        "witnesses": [
+            {
+                "name": "Theodor",
+                "surname":"Buraczok"
+            },
+            {
+                "name":"Paulus",
+                "surname": "Szczyrba"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 40,
+            "religion": "Catolica",
+            "marital_status": "Viduus",
+            "occupation": "agricola",
+            "family_occupation" : null,
+            "origin": "Nakwasza"
+        },
+        "bride": {
+            "age": 39,
+            "religion": "Catolica",
+            "marital_status": "Vidua",
+            "occupation": null,
+            "family_occupation" : null,
+            "bride_previous_spouse_occupation" : "agricolam",
+            "origin": "Nakwasza"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1854",
+        "mensis": "Augusti",
+        "dies_copulationis": "13",
+        "numerus_domus": "51",
+        "sponsus": "Joannes Stolarczuk viduus agricola a Nakwasza",
+        "religio_sponsus": "1 [Catolica]",
+        "aetas_sponsus": "40",
+        "marital_status_sponsus": "1 [Viduus]",
+        "sponsa": "Agnes filia Josephi Wrobleski, et vidua post Joannes Buraczok agricolam a Nakwasza",
+        "religio_sponsa": "1 [Catolica]",
+        "aetas_sponsa": "39",
+        "marital_status_sponsa": "1 [Vidua]",
+        "testes": "Theodor Buraczok Paulus Szczyrba",
+        "testes_conditio" : "agricola"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "type": "birth",
+  "dates": {
+    "birth": "1851-03-11",
+    "baptism": "1851-03-11"
+  },
+  "house_number": "16",
+  "names": {
+    "child": {
+      "name": "Alexius",
+      "surname": "Feduniec"
+    },
+    "father": {
+      "name": "Joannes",
+      "surname": "Feduniec"
+    },
+    "mother": {
+      "name": "Catarina",
+      "surname": "Szewczuk"
+    },
+    "maternal_grandfather": {
+      "name": "Martini",
+      "surname": "Szewczuk"
+    },
+    "maternal_grandmother": null,
+    "paternal_grandfather": null,
+    "paternal_grandmother": null,
+    "godparents": [
+      {
+        "name": "Gregorius",
+        "surname": "Buczkowski"
+      },
+      {
+        "name": "Tecla",
+        "surname": "Buczkowska"
+      }
+    ],
+    "godmother_husband": null,
+    "midwife": {
+      "name": "Anna",
+      "surname": "Tuk"
+    },
+    "other_people": []
+  },
+  "details": {
+    "religion": "Catholica",
+    "sex":"Puer",
+    "legitimacy": "Legitimi",
+    "father_occupation": "agricola",
+    "mother_occupation": null,
+    "mother_family_occupation":  "agricola",
+    "midwife_status": "non aprob."
+  },
+  "transcription": {
+    "annus": "1851",
+    "mensis": "Martii",
+    "dies_nativitatis": "11",
+    "dies_baptismi": "11",
+    "numerus_domus": "16",
+    "nomen_baptisati": "Alexius",
+    "religio": "1 [Catholica]",
+    "sexus": "1 [Puer]",
+    "thori": "Legitimi",
+    "parentes_nomen": "Joannes Feduniec Catarina Martini Szewczuk filia",
+    "parentes_conditio": "agricola agricola",
+    "patrini_nomen": "Gregorius Buczkowski Tecla Buczkowska uxor",
+    "patrini_conditio": "agricola agricola",
+    "notae": "Obstetrix non aprob. Anna Tuk."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "type": "death",
+  "dates": {
+    "death": "1855-08-04",
+    "burial": "1855-08-06"
+  },
+  "house_number": "1",
+  "names": {
+    "deceased": {
+      "name": "Paulus",
+      "surname": "Dymyd"
+    },
+    "father": {
+      "name": "Gregorii",
+      "surname": "Dymyd"
+    },
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "priest": null,
+    "other_people": []
+  },
+  "details": {
+    "age": {
+      "years": 15,
+      "months": null,
+      "days": null
+    },
+    "sexus":"Masc.",
+    "religio": "Catholica",
+    "occupation": null,
+    "social_status": null,
+    "origin": "Tetylkowce",
+    "cause_of_death": "ordinaria",
+    "father_occupation": "agricola",
+    "husband_occupation" : null,
+    "burial_place": null
+  },
+  "transcription": {
+    "death_annus": "1855",
+    "death_mensis": "Augusti",
+    "dies_mortis": "4",
+    "dies_burial": "6",
+    "numerus_domus": "1",
+    "nomen_mortui": "Paulus Gregorii Dymyd filius agricola e Tetylkowce",
+    "religio": "1 [Catholica]",
+    "sexus": "1 [Masc.]",
+    "dies_vitae": "15 annorum",
+    "morbus_et_qualitas_mortis": "ordinaria"
+  }
+}

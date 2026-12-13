@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1849-11-11"
+    },
+    "house_number": {
+        "shared_number": "28",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Stephanus",
+            "surname": "Tuk"
+        },
+        "bride": {
+            "name": "Praxeda",
+            "surname": "Magdycz"
+        },
+        "groom_father": {
+            "name": "Michaelis",
+            "surname": "Tuk"
+        },
+        "groom_mother": {
+            "name": "Anna",
+            "surname": "Tuk"
+        },
+        "bride_father": {
+            "name": "Jacobi",
+            "surname": "Magdycz"
+        },
+        "bride_mother": {
+            "name": "Eva",
+            "surname": "Magdycz"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Paulus",
+                "surname": "Szczyrba"
+            },
+            {
+                "name": "Joannes",
+                "surname": "Sokol"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 29,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation" : "agricolarum",
+            "origin": "Nakwasza"
+        },
+        "bride": {
+            "age": 17,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation" : "agricolarum",
+            "bride_previous_spouse_occupation" : null,
+            "origin": "Nakwasza"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Novembris",
+        "dies_copulationis": "11",
+        "numerus_domus": "28",
+        "sponsus": "Stephanus Tuk filius Michaelis et Anna Tuk agricolarum e Nakwana",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "29",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Praxeda filia Jacobi et Eva Magdycz agricolarum e Nakwasza",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "17",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Paulus Szczyrba Joannes Sokol",
+        "testes_conditio" : "agricola agricola"
+  }
+}

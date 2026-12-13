@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1851-07-27"
+    },
+    "house_number": {
+        "shared_number": "40",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Georgius",
+            "surname": "Czaplij"
+        },
+        "bride": {
+            "name": "Maria",
+            "surname": "Stocki"
+        },
+        "groom_father": {
+            "name": "Josephi",
+            "surname": "Czaplij"
+        },
+        "groom_mother": {
+            "name": "Ahaphia",
+            "surname": "Czaplij"
+        },
+        "bride_father": {
+            "name": "Joannis",
+            "surname": "Stocki"
+        },
+        "bride_mother": {
+            "name": "Justina",
+            "surname": "Stocki"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Simeon",
+                "surname":"Popadycz"
+            },
+            {
+                "name":"Simeon",
+                "surname": "Czaplij"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 25,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation" : "agricolarum",
+            "origin": "Nakwana"
+        },
+        "bride": {
+            "age": 26,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation" : "agricolarum",
+            "bride_previous_spouse_occupation" : null,
+            "origin": "Nakwana"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "Julii",
+        "dies_copulationis": "27",
+        "numerus_domus": "40",
+        "sponsus": "Georgius filius Josephi Ahaphia Czaplij agricolarum a Nakwana",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "25",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Maria filia Joannis et Justina Stocki agricolarum a Nakwana",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "26",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Simeon Popadycz Simeon Czaplij",
+        "testes_conditio" : "agricola"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "type": "birth",
+  "dates": {
+    "birth": "1849-03-05",
+    "baptism": "1849-03-05"
+  },
+  "house_number": "58",
+  "names": {
+    "child": {
+      "name": "Timotheus",
+      "surname": "Sokol"
+    },
+    "father": {
+      "name": "Joanes",
+      "surname": "Sokol"
+    },
+    "mother": {
+      "name": "Melania",
+      "surname": "Czlek"
+    },
+    "maternal_grandfather": {
+      "name": "Theodori",
+      "surname": "Czlek"
+    },
+    "maternal_grandmother": {
+      "name": "Eva",
+      "surname": "Czlek"
+    },
+    "paternal_grandfather": null,
+    "paternal_grandmother": null,
+    "godparents": [
+      {
+        "name": "Paulus",
+        "surname": "Szczyrba"
+      },
+      {
+        "name": "Maria",
+        "surname": "Hetman"
+      }
+    ],
+    "godmother_husband": {
+      "name": "Maximi",
+      "surname": "Hetman"
+    },
+    "midwife": {
+      "name": "Rozalia",
+      "surname": "Ziomber"
+    },
+    "other_people": []
+  },
+  "details": {
+    "religion": "Catholica",
+    "sex":"Puer",
+    "legitimacy": "Legitimi",
+    "father_occupation": "agricola",
+    "mother_occupation": null,
+    "mother_family_occupation": "agricola",
+    "midwife_status": "non apr"
+  },
+  "transcription": {
+    "annus": "1849",
+    "mensis": "Martii",
+    "dies_nativitatis": "5",
+    "dies_baptismi": "5",
+    "numerus_domus": "58",
+    "nomen_baptisati": "Timotheus",
+    "religio": "1 [Catholica]",
+    "sexus": "1 [Puer]",
+    "thori": "Legitimi",
+    "parentes_nomen": "Joanes Sokol Melania Theodori et Eva Czlek filia",
+    "parentes_conditio": "agricola agricola",
+    "patrini_nomen": "Paulus Szczyrba Maria Maximi Hetman uxor",
+    "patrini_conditio": "agricola agricola",
+    "notae": "Obstetrix non apr: Rozalia Ziomber"
+  }
+}

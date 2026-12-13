@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1849-11-11"
+    },
+    "house_number": {
+        "shared_number": "4",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Saulus",
+            "surname": "Melnyk"
+        },
+        "bride": {
+            "name": "Ahaphia",
+            "surname": "Maxymczuk"
+        },
+        "groom_father": {
+            "name": "Gabrielis",
+            "surname": "Melnyk"
+        },
+        "groom_mother": {
+            "name": "Anna",
+            "surname": "Melnyk"
+        },
+        "bride_father": {
+            "name": "Andrea",
+            "surname": "Maxymczuk"
+        },
+        "bride_mother": {
+            "name": "Maria",
+            "surname": "Maxymczuk"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Joannes",
+                "surname":"Fedorkow"
+            },
+            {
+                "name":"Petrus",
+                "surname": "Maxymczuk"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 20,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation" : "agricolarum",
+            "origin": "Tetylkowce"
+        },
+        "bride": {
+            "age": 16,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation" : "agricolarum",
+            "bride_previous_spouse_occupation" : null,
+            "origin": "Tetylkowce"
+        },
+        "witnesses_occupation": "agricola agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Novem",
+        "dies_copulationis": "11",
+        "numerus_domus": "4",
+        "sponsus": "Saulus filius Gabrielis et Anna Melnyk agricolarum a Tetylkowce",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "20",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Ahaphia filia Andrea et Maria Maxymczuk agricolarum a Tetylkowce",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "16",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Joannes Fedorkow Petrus Maxymczuk",
+        "testes_conditio" : "agricola agricola"
+  }
+}

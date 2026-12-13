@@ -1,0 +1,48 @@
+{
+  "type": "death",
+  "dates": {
+    "death": "1852-05-09",
+    "burial": "1852-05-11"
+  },
+  "house_number": "99",
+  "names": {
+    "deceased": {
+      "name": "Lucas",
+      "surname": "Paulinski"
+    },
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "priest": null,
+    "other_people": []
+  },
+  "details": {
+    "age": {
+      "years": 40,
+      "months": null,
+      "days": null
+    },
+    "sexus":"Masc.",
+    "religio": "Catholica",
+    "occupation": null,
+    "social_status": "agricola",
+    "origin": "Nakwasza",
+    "cause_of_death": "ordinaria",
+    "father_occupation": null,
+    "husband_occupation" : null,
+    "burial_place": null
+  },
+  "transcription": {
+    "death_annus": "1852",
+    "death_mensis": "Maj",
+    "dies_mortis": "9",
+    "dies_burial": "11",
+    "numerus_domus": "99",
+    "nomen_mortui": "Lucas Paulinski agricola a Nakwasza",
+    "religio": "1 [Catholica]",
+    "sexus": "1 [Masc.]",
+    "dies_vitae": "40 annor",
+    "morbus_et_qualitas_mortis": "ordinaria"
+  }
+}
