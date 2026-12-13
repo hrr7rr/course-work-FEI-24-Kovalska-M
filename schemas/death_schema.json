@@ -1,0 +1,45 @@
+{
+  "type": "death",
+  "dates": {
+    "death": null,
+    "burial": null
+  },
+  "house_number": null,
+  "names": {
+    "deceased": null,
+    "father": null,
+    "mother": null,
+    "spouse": null,
+    "children": [],
+    "priest": null,
+    "other_people": []
+  },
+  "details": {
+    "age": {
+      "years": null,
+      "months": null,
+      "days": null
+    },
+    "sexus": null,
+    "religio": null,
+    "occupation": null,
+    "social_status": null,
+    "origin": null,
+    "cause_of_death": null,
+    "father_occupation": null,
+    "husband_occupation": null,
+    "burial_place": null
+  },
+  "transcription": {
+    "death_annus": null,
+    "death_mensis": null,
+    "dies_mortis": null,
+    "dies_burial": null,
+    "numerus_domus": null,
+    "nomen_mortui": null,
+    "religio": null,
+    "sexus": null,
+    "dies_vitae": null,
+    "morbus_et_qualitas_mortis": null
+  }
+}

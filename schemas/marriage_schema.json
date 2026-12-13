@@ -1,0 +1,61 @@
+{
+  "type": "marriage",
+  "dates": {
+    "marriage": null
+  },
+  "house_number": {
+    "shared_number": null,
+    "groom": null,
+    "bride": null
+  },
+  "names": {
+    "groom": null,
+    "bride": null,
+    "groom_father": null,
+    "groom_mother": null,
+    "bride_father": null,
+    "bride_mother": null,
+    "groom_previous_spouse": null,
+    "bride_previous_spouse": null,
+    "witnesses": [],
+    "priest": null,
+    "other_people": []
+  },
+  "details": {
+    "groom": {
+      "age": null,
+      "religion": null,
+      "marital_status": null,
+      "occupation": null,
+      "family_occupation": null,
+      "origin": null
+    },
+    "bride": {
+      "age": null,
+      "religion": null,
+      "marital_status": null,
+      "occupation": null,
+      "family_occupation": null,
+      "bride_previous_spouse_occupation": null,
+      "origin": null
+    },
+    "witnesses_occupation": null,
+    "priest_position": null
+  },
+  "transcription": {
+    "annus": null,
+    "mensis": null,
+    "dies_copulationis": null,
+    "numerus_domus": null,
+    "sponsus": null,
+    "religio_sponsus": null,
+    "aetas_sponsus": null,
+    "marital_status_sponsus": null,
+    "sponsa": null,
+    "religio_sponsa": null,
+    "aetas_sponsa": null,
+    "marital_status_sponsa": null,
+    "testes": null,
+    "testes_conditio": null
+  }
+}

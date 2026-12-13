@@ -1,0 +1,46 @@
+{
+  "type": "birth",
+  "dates": {
+    "birth": null,
+    "baptism": null
+  },
+  "house_number": null,
+  "names": {
+    "child": null,
+    "father": null,
+    "mother": null,
+    "maternal_grandfather": null,
+    "maternal_grandmother": null,
+    "paternal_grandfather": null,
+    "paternal_grandmother": null,
+    "godparents": [],
+    "godmother_husband": null,
+    "midwife": null,
+    "other_people": []
+  },
+  "details": {
+    "religion": null,
+    "sex": null,
+    "legitimacy": null,
+    "father_occupation": null,
+    "mother_occupation": null,
+    "mother_family_occupation": null,
+    "midwife_status": null
+  },
+  "transcription": {
+    "annus": null,
+    "mensis": null,
+    "dies_nativitatis": null,
+    "dies_baptismi": null,
+    "numerus_domus": null,
+    "nomen_baptisati": null,
+    "religio": null,
+    "sexus": null,
+    "thori": null,
+    "parentes_nomen": null,
+    "parentes_conditio": null,
+    "patrini_nomen": null,
+    "patrini_conditio": null,
+    "notae": null
+  }
+}
