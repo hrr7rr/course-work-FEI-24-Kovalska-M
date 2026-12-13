@@ -1,0 +1,51 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1855-03-08",
+        "burial": null
+    },
+    "house_number": "6",
+    "names": {
+        "deceased": {
+            "name": "Praxida",
+            "surname": "Nagornicki"
+        },
+        "father": null,
+        "mother": null,
+        "spouse": {
+            "name": "Timothei",
+            "surname": "Nagornicki"
+        },
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": "60",
+            "months": null,
+            "days": null
+        },
+        "sexus": "Foemina",
+        "religio": "Catholica",
+        "occupation": null,
+        "social_status": "vidua",
+        "origin": "Tetylkowce",
+        "cause_of_death": "ordinaria",
+        "father_occupation": null,
+        "husband_occupation": "agricola",
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "1855",
+        "death_mensis": "martii",
+        "dies_mortis": "8",
+        "dies_burial": null,
+        "numerus_domus": "6",
+        "nomen_mortui": "Praxida vidua uxor Timothei Nagornicki agricola de Tetylkowce",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Foemina]",
+        "dies_vitae": "60 annor.",
+        "morbus_et_qualitas_mortis": "ordinaria"
+    }
+}

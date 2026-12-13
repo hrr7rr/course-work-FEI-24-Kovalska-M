@@ -1,0 +1,78 @@
+﻿model,record_type,image,status,attempt_count,total_api_seconds,successful_api_seconds,error
+gemini-3.8-flash-lite,birth,fragment_001_10_right.png,failed,1,1.652,,"Помилка API: Error code: 404 - {'error': {'message': ""Model 'gemini-3.8-flash-lite' not found. Did you mean 'gemini-3.1-flash-lite'? Please verify the model name against the supported list: https://ai.google.dev/gemini-api/docs/models"", 'code': 'not_found'}}"
+gemini-3.8-flash-lite,birth,fragment_001_36_left.png,failed,1,0.801,,"Помилка API: Error code: 404 - {'error': {'message': ""Model 'gemini-3.8-flash-lite' not found. Did you mean 'gemini-3.5-flash-lite'? Please verify the model name against the supported list: https://ai.google.dev/gemini-api/docs/models"", 'code': 'not_found'}}"
+gemini-3.8-flash-lite,birth,fragment_001_6_right.png,failed,1,0.904,,"Помилка API: Error code: 404 - {'error': {'message': ""Model 'gemini-3.8-flash-lite' not found. Did you mean 'gemini-3.5-flash-lite'? Please verify the model name against the supported list: https://ai.google.dev/gemini-api/docs/models"", 'code': 'not_found'}}"
+gemini-3.8-flash-lite,birth,fragment_002_22_right.png,failed,1,0.84,,"Помилка API: Error code: 404 - {'error': {'message': ""Model 'gemini-3.8-flash-lite' not found. Did you mean 'gemini-3.5-flash-lite'? Please verify the model name against the supported list: https://ai.google.dev/gemini-api/docs/models"", 'code': 'not_found'}}"
+gemini-3.8-flash-lite,birth,fragment_002_35_right.png,failed,1,0.818,,"Помилка API: Error code: 404 - {'error': {'message': ""Model 'gemini-3.8-flash-lite' not found. Did you mean 'gemini-3.5-flash-lite'? Please verify the model name against the supported list: https://ai.google.dev/gemini-api/docs/models"", 'code': 'not_found'}}"
+gemini-3.8-flash-lite,birth,fragment_002_36_left.png,failed,1,0.715,,"Помилка API: Error code: 404 - {'error': {'message': ""Model 'gemini-3.8-flash-lite' not found. Did you mean 'gemini-3.5-flash-lite'? Please verify the model name against the supported list: https://ai.google.dev/gemini-api/docs/models"", 'code': 'not_found'}}"
+gemini-3.8-flash-lite,birth,fragment_003_4_left.png,failed,1,0.705,,"Помилка API: Error code: 404 - {'error': {'message': ""Model 'gemini-3.8-flash-lite' not found. Did you mean 'gemini-3.1-flash-lite'? Please verify the model name against the supported list: https://ai.google.dev/gemini-api/docs/models"", 'code': 'not_found'}}"
+gemini-3.8-flash-lite,birth,fragment_003_68_right.png,failed,1,1.036,,"Помилка API: Error code: 404 - {'error': {'message': ""Model 'gemini-3.8-flash-lite' not found. Did you mean 'gemini-3.5-flash-lite'? Please verify the model name against the supported list: https://ai.google.dev/gemini-api/docs/models"", 'code': 'not_found'}}"
+gemini-3.8-flash-lite,birth,fragment_003_6_right.png,failed,1,0.775,,"Помилка API: Error code: 404 - {'error': {'message': ""Model 'gemini-3.8-flash-lite' not found. Did you mean 'gemini-3.1-flash-lite'? Please verify the model name against the supported list: https://ai.google.dev/gemini-api/docs/models"", 'code': 'not_found'}}"
+gemini-3.8-flash-lite,birth,fragment_004_17_left.png,failed,1,0.783,,"Помилка API: Error code: 404 - {'error': {'message': ""Model 'gemini-3.8-flash-lite' not found. Did you mean 'gemini-3.1-flash-lite'? Please verify the model name against the supported list: https://ai.google.dev/gemini-api/docs/models"", 'code': 'not_found'}}"
+gemini-3.8-flash,birth,fragment_001_10_right.png,success,1,189.681,189.681,
+gemini-3.8-flash,birth,fragment_001_36_left.png,success,1,324.068,324.068,
+gemini-3.8-flash,birth,fragment_001_6_right.png,success,1,488.233,488.233,
+gemini-3.8-flash,birth,fragment_002_22_right.png,success,1,347.403,347.403,
+gemini-3.8-flash,birth,fragment_002_35_right.png,success,1,433.019,433.019,
+gemini-3.8-flash,birth,fragment_002_36_left.png,success,1,429.638,429.638,
+gemini-3.8-flash,birth,fragment_003_4_left.png,failed,3,304.365,,"Помилка API: Error code: 503 - {'error': {'message': 'gemini-3.8-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.', 'code': 'service_unavailable'}}"
+gemini-3.8-flash,birth,fragment_003_68_right.png,success,1,407.156,407.156,
+gemini-3.8-flash,birth,fragment_003_4_left.png,success,1,430.771,430.771,
+gemini-3.8-flash,birth,fragment_003_6_right.png,success,1,375.884,375.884,
+gemini-3.8-flash,birth,fragment_004_17_left.png,success,1,480.421,480.421,
+gemini-3.8-flash,birth,fragment_004_29_left.png,success,1,1008.039,1008.039,
+gemini-3.8-flash,birth,fragment_004_51_right.png,success,1,250.996,250.996,
+gemini-3.8-flash,birth,fragment_004_52_left.png,success,1,410.646,410.646,
+gemini-3.8-flash,birth,fragment_005_33_right.png,success,1,466.288,466.288,
+gemini-3.8-flash,birth,fragment_005_6_right.png,success,1,478.587,478.587,
+gemini-3.8-flash,birth,fragment_006_35_right.png,success,1,972.59,972.59,
+gemini-3.8-flash,birth,fragment_007_14_right.png,success,1,306.446,306.446,
+gemini-3.8-flash,birth,fragment_007_23_left.png,success,1,594.03,594.03,
+gemini-3.8-flash,birth,fragment_007_4_left.png,success,1,584.462,584.462,
+gemini-3.8-flash,birth,fragment_009_3_left.png,success,1,570.21,570.21,
+gemini-3.8-flash,marriage,fragment_001_19_left.png,success,1,380.229,380.229,
+gemini-3.8-flash,marriage,fragment_001_23_right.png,success,2,610.253,458.937,
+gemini-3.8-flash,marriage,fragment_001_38_right.png,success,1,547.501,547.501,
+gemini-3.8-flash,marriage,fragment_001_39_left.png,success,1,284.855,284.855,
+gemini-3.8-flash,marriage,fragment_001_45_right.png,success,1,472.393,472.393,
+gemini-3.8-flash,marriage,fragment_001_51_left.png,success,1,270.298,270.298,
+gemini-3.8-flash,marriage,fragment_001_53_right.png,success,1,421.482,421.482,
+gemini-3.8-flash,marriage,fragment_001_59_left.png,success,1,409.534,409.534,
+gemini-3.8-flash,marriage,fragment_001_61_right.png,success,1,174.338,174.338,
+gemini-3.8-flash,marriage,fragment_001_67_right.png,success,1,381.157,381.157,
+gemini-3.8-flash,marriage,fragment_002_39_left.png,success,2,986.1,277.483,
+gemini-3.8-flash,marriage,fragment_002_70_right.png,success,1,377.525,377.525,
+gemini-3.8-flash,marriage,fragment_003_23_right.png,success,1,285.894,285.894,
+gemini-3.8-flash,marriage,fragment_004_38_right.png,success,1,377.85,377.85,
+gemini-3.8-flash,marriage,fragment_004_42_right.png,success,1,257.74,257.74,
+gemini-3.8-flash,marriage,fragment_005_38_right.png,success,1,236.946,236.946,
+gemini-3.8-flash,marriage,fragment_005_67_right.png,success,1,243.272,243.272,
+gemini-3.8-flash,marriage,fragment_006_23_right.png,success,1,368.976,368.976,
+gemini-3.8-flash,marriage,fragment_006_38_right.png,success,1,395.818,395.818,
+gemini-3.8-flash,marriage,fragment_007_59_left.png,success,1,254.95,254.95,
+gemini-3.8-flash,death,fragment_001_16_left.png,success,1,198.343,198.343,
+gemini-3.8-flash,death,fragment_001_24_right.png,success,1,200.613,200.613,
+gemini-3.8-flash,death,fragment_001_36_right.png,success,1,161.626,161.626,
+gemini-3.8-flash,death,fragment_001_37_left.png,success,3,30741.206,321.818,
+gemini-3.8-flash,death,fragment_002_12_right.png,success,1,483.171,483.171,
+gemini-3.8-flash,death,fragment_002_16_left.png,success,2,759.403,637.035,
+gemini-3.8-flash,death,fragment_002_44_right.png,success,1,432.535,432.535,
+gemini-3.8-flash,death,fragment_002_69_right.png,success,1,550.544,550.544,
+gemini-3.8-flash,death,fragment_003_32_left.png,success,1,380.004,380.004,
+gemini-3.8-flash,death,fragment_003_41_right.png,success,1,531.473,531.473,
+gemini-3.8-flash,death,fragment_004_21_left.png,failed,3,574.368,,Помилка API: [WinError 10053] An established connection was aborted by the software in your host machine
+gemini-3.8-flash,death,fragment_004_21_left.png,failed,2,541.022,,Помилка API: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)
+gemini-3.8-flash,death,fragment_004_56_right.png,failed,2,250.157,,Помилка API: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)
+gemini-3.8-flash,death,fragment_004_60_right.png,failed,3,697.739,,"Помилка API: Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash (limit: 20 requests per day on Free Tier). Please retry in 16h34m1s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
+gemini-3.8-flash,death,fragment_004_21_left.png,failed,3,1403.422,,Помилка API: [WinError 10054] An existing connection was forcibly closed by the remote host
+gemini-3.8-flash,death,fragment_004_56_right.png,failed,3,754.072,,"Помилка API: Error code: 503 - {'error': {'message': 'gemini-3.8-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.', 'code': 'service_unavailable'}}"
+gemini-3.8-flash,death,fragment_004_21_left.png,success,1,163.278,163.278,
+gemini-3.8-flash,death,fragment_004_56_right.png,success,1,185.258,185.258,
+gemini-3.8-flash,death,fragment_004_60_right.png,success,1,418.748,418.748,
+gemini-3.8-flash,death,fragment_004_64_right.png,success,2,653.448,298.674,
+gemini-3.8-flash,death,fragment_005_44_right.png,success,1,314.782,314.782,
+gemini-3.8-flash,death,fragment_005_48_right.png,success,1,346.062,346.062,
+gemini-3.8-flash,death,fragment_005_65_right.png,success,1,228.095,228.095,
+gemini-3.8-flash,death,fragment_010_52_right.png,success,1,114.428,114.428,
+gemini-3.8-flash,death,fragment_010_64_right.png,success,1,362.111,362.111,
+gemini-3.8-flash,death,fragment_011_69_right.png,success,1,309.751,309.751,

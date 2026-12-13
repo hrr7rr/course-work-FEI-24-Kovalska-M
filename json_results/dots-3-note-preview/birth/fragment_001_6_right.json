@@ -1,0 +1,81 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1847-01-28",
+        "baptism": "1847-01-28"
+    },
+    "house_number": "1.",
+    "names": {
+        "child": {
+            "name": "Parasceva",
+            "surname": "Dymytragricz"
+        },
+        "father": {
+            "name": "Gabriel",
+            "surname": "Dymytragricz"
+        },
+        "mother": {
+            "name": "Horpyna",
+            "surname": "Dymytragricz"
+        },
+        "maternal_grandfather": {
+            "name": "Thimothy",
+            "surname": null
+        },
+        "maternal_grandmother": {
+            "name": "Parasceva",
+            "surname": null
+        },
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Pantaleon",
+                "surname": "łomobaj"
+            },
+            {
+                "name": "Chyma",
+                "surname": "Zanba"
+            },
+            {
+                "name": "Stephanus",
+                "surname": "Kiel"
+            },
+            {
+                "name": "Melania",
+                "surname": "Kielius"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Boralia",
+            "surname": "ziomba"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puella",
+        "legitimacy": "Legitimi",
+        "father_occupation": null,
+        "mother_occupation": null,
+        "mother_family_occupation": null,
+        "midwife_status": "m.ap."
+    },
+    "transcription": {
+        "annus": "1847",
+        "mensis": "Januar.",
+        "dies_nativitatis": "28 Januar",
+        "dies_baptismi": "28 Januar",
+        "numerus_domus": "1.",
+        "nomen_baptisati": "Parasceva.",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puella]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Gabriel Dymytragricz palcz. Horpyna la de Tytylkowce filia Thimothy et Parasceva de Dysluta na hieniac rusticorum tylkowicensium mater",
+        "parentes_conditio": null,
+        "patrini_nomen": "Pantaleon łomobaj. Chyma Zanba Stephanus Kiel Melania Me Kielius",
+        "patrini_conditio": "omnia rustica Tytylkowce sc.",
+        "notae": "Obstetrix Boralia ziomba m.ap."
+    }
+}

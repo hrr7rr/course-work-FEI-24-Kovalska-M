@@ -1,0 +1,82 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1853-10-16"
+    },
+    "house_number": {
+        "shared_number": "15",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Andreas",
+            "surname": "Kowalczuk"
+        },
+        "bride": {
+            "name": "Melania",
+            "surname": "Czornobaj"
+        },
+        "groom_father": null,
+        "groom_mother": null,
+        "bride_father": {
+            "name": "Eliae",
+            "surname": "Czornobaj"
+        },
+        "bride_mother": {
+            "name": "Mariae",
+            "surname": "Czornobaj"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Joannes",
+                "surname": "Kowalczuk"
+            },
+            {
+                "name": "Stephanus",
+                "surname": "Mielnik"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "40",
+            "religion": "Catholica",
+            "marital_status": "Viduus",
+            "occupation": "agricola",
+            "family_occupation": null,
+            "origin": "Titylkowce"
+        },
+        "bride": {
+            "age": "30",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Tetylkowce"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1853",
+        "mensis": "Octobri",
+        "dies_copulationis": "16",
+        "numerus_domus": "15",
+        "sponsus": "Andreas Kowalczuk viduus agricola e Titylkowce",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "40",
+        "marital_status_sponsus": "1 [Viduus]",
+        "sponsa": "Melania filia Eliae et Mariae Czornobaj agricolarum e Tetylkowce",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "30",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Joannes Kowalczuk Stephanus Mielnik",
+        "testes_conditio": "agricola"
+    }
+}

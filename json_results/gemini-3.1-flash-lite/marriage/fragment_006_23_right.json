@@ -1,0 +1,85 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1849-11-11"
+    },
+    "house_number": {
+        "shared_number": null,
+        "groom": "4",
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Paulus",
+            "surname": "Metyk"
+        },
+        "bride": {
+            "name": "Alexia",
+            "surname": "Maxymczuk"
+        },
+        "groom_father": {
+            "name": "Gabriel",
+            "surname": "Metyk"
+        },
+        "groom_mother": null,
+        "bride_father": {
+            "name": "Andreas",
+            "surname": "Maxymczuk"
+        },
+        "bride_mother": {
+            "name": "Maria",
+            "surname": "Maxymczuk"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Joannes",
+                "surname": "Fedorkow"
+            },
+            {
+                "name": "Petrus",
+                "surname": "Maxymczuk"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "20",
+            "religion": null,
+            "marital_status": null,
+            "occupation": "agricola",
+            "family_occupation": null,
+            "origin": "Tetylkowce"
+        },
+        "bride": {
+            "age": "16",
+            "religion": null,
+            "marital_status": null,
+            "occupation": "agricola",
+            "family_occupation": null,
+            "bride_previous_spouse_occupation": null,
+            "origin": "Tetylkowce"
+        },
+        "witnesses_occupation": "agricola agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Novem",
+        "dies_copulationis": "11",
+        "numerus_domus": "4",
+        "sponsus": "Paulus filius Gabrielis Metyk agricola e Tetylkowce",
+        "religio_sponsus": null,
+        "aetas_sponsus": "20",
+        "marital_status_sponsus": null,
+        "sponsa": "Alexia filia Andreae et Mariae Maxymczuk agricola e Tetylkowce",
+        "religio_sponsa": null,
+        "aetas_sponsa": "16",
+        "marital_status_sponsa": null,
+        "testes": "Joannes Fedorkow Petrus Maxymczuk",
+        "testes_conditio": "agricola agricola"
+    }
+}

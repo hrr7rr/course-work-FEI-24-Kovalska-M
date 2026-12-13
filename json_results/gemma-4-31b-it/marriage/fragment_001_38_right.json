@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1851-06-16"
+    },
+    "house_number": {
+        "shared_number": "63.",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Gregorius",
+            "surname": "Melkieliaczk"
+        },
+        "bride": {
+            "name": "Praxeda",
+            "surname": "Butynowska"
+        },
+        "groom_father": {
+            "name": "Andrzei",
+            "surname": "Melkieliaczk"
+        },
+        "groom_mother": {
+            "name": "Maria",
+            "surname": "Melkieliaczk"
+        },
+        "bride_father": {
+            "name": "Georgii",
+            "surname": "Butynowski"
+        },
+        "bride_mother": {
+            "name": "Anna",
+            "surname": "Butynowska"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Stephanus",
+                "surname": "Szczyrbar"
+            },
+            {
+                "name": "Alexius",
+                "surname": "Melkieliaczk"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "17",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "origin": "Nathwusa"
+        },
+        "bride": {
+            "age": "16",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Tetylkowce"
+        },
+        "witnesses_occupation": "agricola agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "Junii",
+        "dies_copulationis": "16",
+        "numerus_domus": "63.",
+        "sponsus": "Gregorius filius Andrzei et Mariæ Melkieliaczk agricolarum u Nathwusa",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "17",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Praxeda filia Georgii et Annae Butynowskis agricolarum e Tetylkowce",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "16",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Stephanus Szczyrbar Alexius Melkieliaczk",
+        "testes_conditio": "agricola agricola"
+    }
+}

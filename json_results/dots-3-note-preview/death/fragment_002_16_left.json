@@ -1,0 +1,48 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1848-11-20",
+        "burial": null
+    },
+    "house_number": "3",
+    "names": {
+        "deceased": {
+            "name": "Philemon",
+            "surname": "Michaëlis Tuk"
+        },
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": 6,
+            "months": null,
+            "days": null
+        },
+        "sexus": "Masc.",
+        "religio": "Catholica",
+        "occupation": null,
+        "social_status": null,
+        "origin": "velytkowce",
+        "cause_of_death": "cholera",
+        "father_occupation": "agricola",
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "1848",
+        "death_mensis": "Novembris",
+        "dies_mortis": "20",
+        "dies_burial": null,
+        "numerus_domus": "3",
+        "nomen_mortui": "Philemon Michaëlis Tuk filius agricolae, e velytkowce",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Masc.]",
+        "dies_vitae": "6 annorum",
+        "morbus_et_qualitas_mortis": "cholera"
+    }
+}

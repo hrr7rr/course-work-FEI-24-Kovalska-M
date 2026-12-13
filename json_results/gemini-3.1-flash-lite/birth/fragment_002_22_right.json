@@ -1,0 +1,69 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1849-01-25",
+        "baptism": "1849-01-25"
+    },
+    "house_number": "10",
+    "names": {
+        "child": {
+            "name": "Febronia",
+            "surname": "Najda"
+        },
+        "father": null,
+        "mother": {
+            "name": "Catharina",
+            "surname": "Najda"
+        },
+        "maternal_grandfather": null,
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Stephanus",
+                "surname": "Diacruk"
+            },
+            {
+                "name": "Maria",
+                "surname": "Tamiam"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Anna",
+            "surname": "Tutt"
+        },
+        "other_people": [
+            {
+                "name": "Romanycz",
+                "surname": null
+            }
+        ]
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puella",
+        "legitimacy": "Illegitimi",
+        "father_occupation": null,
+        "mother_occupation": "serva",
+        "mother_family_occupation": "serva",
+        "midwife_status": "non aprobata"
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Februa",
+        "dies_nativitatis": "25",
+        "dies_baptismi": "25",
+        "numerus_domus": "10",
+        "nomen_baptisati": "Febronia",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puella]",
+        "thori": "Illegitimi",
+        "parentes_nomen": "Catharina Najda serva",
+        "parentes_conditio": "serva",
+        "patrini_nomen": "Stephanus Diacruk Maria Tamiam Romanycz",
+        "patrini_conditio": "agricola agricola",
+        "notae": "Obstetrix non aprobata Anna Tutt"
+    }
+}

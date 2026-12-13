@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1852-10-24"
+    },
+    "house_number": {
+        "shared_number": "51",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Gabrielus",
+            "surname": "Bera"
+        },
+        "bride": {
+            "name": "Lucia",
+            "surname": "Mekitiuk"
+        },
+        "groom_father": {
+            "name": "Joannis",
+            "surname": "Bera"
+        },
+        "groom_mother": null,
+        "bride_father": {
+            "name": "Stephani",
+            "surname": "Mekitiuk"
+        },
+        "bride_mother": {
+            "name": "Mariae",
+            "surname": "Mekitiuk"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Paulus",
+                "surname": "Szczęsny"
+            },
+            {
+                "name": "Nicolaus",
+                "surname": "Mekitiuk"
+            }
+        ],
+        "priest": {
+            "name": "Joannes",
+            "surname": "Kajkowski"
+        },
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "25",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricolarum",
+            "family_occupation": null,
+            "origin": "Nalbrovska"
+        },
+        "bride": {
+            "age": "22",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricolarum",
+            "family_occupation": null,
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nalbrovska"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1852",
+        "mensis": "Octobr",
+        "dies_copulationis": "24",
+        "numerus_domus": "51",
+        "sponsus": "Gabrielus filius Joannis et Annae Beracholl agricolarum a Nalbrovsra",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "25",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Lucia filia Stephani et Mariae Mekitiuk agricolarum a Nalbrovsra",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "22",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Paulus Szczęsny + Nicolaus Mekitiuk +",
+        "conditio": "agricola"
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "18??-03-07",
+        "burial": null
+    },
+    "house_number": "118",
+    "names": {
+        "deceased": {
+            "name": "Casparus",
+            "surname": "Baplis"
+        },
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": "30",
+            "months": null,
+            "days": null
+        },
+        "sexus": "Masc.",
+        "religio": "Catholica",
+        "occupation": "agricola",
+        "social_status": null,
+        "origin": "Nukoszow",
+        "cause_of_death": "ordinaria",
+        "father_occupation": null,
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "18??",
+        "death_mensis": "martii",
+        "dies_mortis": "7",
+        "dies_burial": null,
+        "numerus_domus": "118",
+        "nomen_mortui": "Casparus Baplis agricola a Nukoszow",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Masc.]",
+        "dies_vitae": "30 annos",
+        "morbus_et_qualitas_mortis": "ordinaria"
+    }
+}

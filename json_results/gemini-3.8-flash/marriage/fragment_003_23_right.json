@@ -1,0 +1,82 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1849-02-11"
+    },
+    "house_number": {
+        "shared_number": "16",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Josephus",
+            "surname": "Twerdochlib"
+        },
+        "bride": {
+            "name": "Xenia",
+            "surname": "Maskopolski"
+        },
+        "groom_father": null,
+        "groom_mother": null,
+        "bride_father": {
+            "name": "Damiani",
+            "surname": "Maskopolski"
+        },
+        "bride_mother": null,
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": {
+            "name": "Georgium",
+            "surname": "Butynski"
+        },
+        "witnesses": [
+            {
+                "name": "Jacobus",
+                "surname": "Butynski"
+            },
+            {
+                "name": "Jacobus",
+                "surname": "Gromiak"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 30,
+            "religion": "Catholica",
+            "marital_status": "Viduus",
+            "occupation": "agricola",
+            "family_occupation": null,
+            "origin": "Podkamienicensis"
+        },
+        "bride": {
+            "age": 30,
+            "religion": "Catholica",
+            "marital_status": "Vidua",
+            "occupation": null,
+            "family_occupation": null,
+            "bride_previous_spouse_occupation": "agricola",
+            "origin": "Tetylkowce"
+        },
+        "witnesses_occupation": "agricola agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "849",
+        "mensis": "Februar",
+        "dies_copulationis": "11",
+        "numerus_domus": "16.",
+        "sponsus": "Josephus Twerdochlib viduus agricola Podkamienicensis.",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "30.",
+        "marital_status_sponsus": "1 [Viduus]",
+        "sponsa": "Xenia vidua post Georgium Butynski agricola e Tetylkowce et filia Damiani Maskopolski",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "30.",
+        "marital_status_sponsa": "1 [Vidua]",
+        "testes": "Jacobus Butynski + Jacobus Gromiak +",
+        "testes_conditio": "agricola agricola"
+    }
+}

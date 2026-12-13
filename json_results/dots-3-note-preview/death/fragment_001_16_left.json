@@ -1,0 +1,48 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1848-11-20",
+        "burial": null
+    },
+    "house_number": "21",
+    "names": {
+        "deceased": {
+            "name": "Georgius",
+            "surname": "Butynski"
+        },
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": 40,
+            "months": null,
+            "days": null
+        },
+        "sexus": "Masc.",
+        "religio": "Catholica",
+        "occupation": "agricola",
+        "social_status": null,
+        "origin": "Tylkowce",
+        "cause_of_death": "cholera",
+        "father_occupation": null,
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "1848",
+        "death_mensis": "Novembris",
+        "dies_mortis": "20",
+        "dies_burial": null,
+        "numerus_domus": "21",
+        "nomen_mortui": "Georgius Butynski agricola de Tylkowce",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Masc.]",
+        "dies_vitae": "40 annorum",
+        "morbus_et_qualitas_mortis": "cholera"
+    }
+}

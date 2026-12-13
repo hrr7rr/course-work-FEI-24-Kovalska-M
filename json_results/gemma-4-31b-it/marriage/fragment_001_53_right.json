@@ -1,0 +1,82 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1853-10-16"
+    },
+    "house_number": {
+        "shared_number": "15",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Andricasko",
+            "surname": "Waturuk"
+        },
+        "bride": {
+            "name": "Melunia",
+            "surname": "Gromobaj"
+        },
+        "groom_father": null,
+        "groom_mother": null,
+        "bride_father": {
+            "name": "Elias",
+            "surname": "Gromobaj"
+        },
+        "bride_mother": {
+            "name": "Mariae",
+            "surname": "Gromobaj"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Joannes",
+                "surname": "Kowalczuk"
+            },
+            {
+                "name": "Stephanus",
+                "surname": "Micmilka"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "40",
+            "religion": "Catholica",
+            "marital_status": "Viduus",
+            "occupation": "agricol",
+            "family_occupation": null,
+            "origin": "Tetytkowce"
+        },
+        "bride": {
+            "age": "30",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolorum",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Tetytkowce"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1853",
+        "mensis": "Octobri",
+        "dies_copulationis": "16",
+        "numerus_domus": "15",
+        "sponsus": "Andricasko Waturuk viduus agricol in Tetytkowce",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "40",
+        "marital_status_sponsus": "1 [Viduus]",
+        "sponsa": "Melunia filia Elias et Mariae Gromobaj agricolorum ex Tetytkowce",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "30",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Joannes Kowalczuk Stephanus Micmilka",
+        "testes_conditio": "agricola"
+    }
+}

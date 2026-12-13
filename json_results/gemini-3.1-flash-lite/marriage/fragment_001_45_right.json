@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1852-11-20"
+    },
+    "house_number": {
+        "shared_number": "23",
+        "groom": "23",
+        "bride": "23"
+    },
+    "names": {
+        "groom": {
+            "name": "Stephanus",
+            "surname": "Bulynski"
+        },
+        "bride": {
+            "name": "Eva",
+            "surname": "Ostepczuk"
+        },
+        "groom_father": {
+            "name": "Gregorii",
+            "surname": "Bulynski"
+        },
+        "groom_mother": {
+            "name": "Feclae",
+            "surname": "Bulynski"
+        },
+        "bride_father": {
+            "name": "Theodori",
+            "surname": "Ostepczuk"
+        },
+        "bride_mother": {
+            "name": "Pelagiae",
+            "surname": "Ostepczuk"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Onuphrius",
+                "surname": "Ostepczuk"
+            },
+            {
+                "name": "Stephanus",
+                "surname": "Meting"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "22",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricola",
+            "family_occupation": "agricolarum",
+            "origin": "Tetylkowce"
+        },
+        "bride": {
+            "age": "18",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricola",
+            "family_occupation": "agricolarum",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Tetylkowce"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1852",
+        "mensis": "Novembris",
+        "dies_copulationis": "20",
+        "numerus_domus": "23",
+        "sponsus": "Stephanus filius Gregorii et Feclae Bulynski agricolarum e Tetylkowce",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "22",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Eva filia Theodori et Pelagiae Ostepczuk agricolarum e Tetylkowce",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "18",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Onuphrius Ostepczuk Stephanus Meting",
+        "testes_conditio": "agricola"
+    }
+}

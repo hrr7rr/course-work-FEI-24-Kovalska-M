@@ -1,0 +1,82 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1851-09-07"
+    },
+    "house_number": {
+        "shared_number": "118",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Theodorus",
+            "surname": "Szupowaty"
+        },
+        "bride": {
+            "name": "Helena",
+            "surname": "Hajdamacha"
+        },
+        "groom_father": null,
+        "groom_mother": null,
+        "bride_father": {
+            "name": "Gregorius",
+            "surname": "Hajdamacha"
+        },
+        "bride_mother": {
+            "name": "Helena",
+            "surname": "Hajdamacha"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Gregorius",
+                "surname": "Szupowaty"
+            },
+            {
+                "name": "Andreas",
+                "surname": "Sczyrba"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 35,
+            "religion": "Catholica",
+            "marital_status": "Viduus",
+            "occupation": "agricola",
+            "family_occupation": null,
+            "origin": "Nakwasza"
+        },
+        "bride": {
+            "age": 26,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nakwasza"
+        },
+        "witnesses_occupation": null,
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "Septem",
+        "dies_copulationis": "7",
+        "numerus_domus": "118.",
+        "sponsus": "Theodorus Szupowaty viduus agricola a Nakwasza",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "35",
+        "marital_status_sponsus": "1 [Viduus]",
+        "sponsa": "Helena filia Gregorii et Helenae Hajdamacha agricolarum a Nakwasza",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "26",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Gregorius Szupowaty Andreas Sczyrba",
+        "testes_conditio": null
+    }
+}

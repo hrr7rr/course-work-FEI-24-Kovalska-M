@@ -1,0 +1,51 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1855-08-06",
+        "burial": null
+    },
+    "house_number": "81",
+    "names": {
+        "deceased": {
+            "name": "Emilianus",
+            "surname": "Mielnik"
+        },
+        "father": {
+            "name": "Demetrii",
+            "surname": "Mielnik"
+        },
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": "10",
+            "months": null,
+            "days": null
+        },
+        "sexus": "Masc.",
+        "religio": "Catholica",
+        "occupation": null,
+        "social_status": null,
+        "origin": null,
+        "cause_of_death": "choleva",
+        "father_occupation": "agricola",
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "1855",
+        "death_mensis": "Augusti",
+        "dies_mortis": "6",
+        "dies_burial": null,
+        "numerus_domus": "81",
+        "nomen_mortui": "Emilianus Demetrii Mielnik agricola Nathwana filius",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Masc.]",
+        "dies_vitae": "10 annorum",
+        "morbus_et_qualitas_mortis": "choleva"
+    }
+}

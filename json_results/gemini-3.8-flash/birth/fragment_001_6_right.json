@@ -1,0 +1,81 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1849-01-28",
+        "baptism": "1849-01-28"
+    },
+    "house_number": "1",
+    "names": {
+        "child": {
+            "name": "Parascava",
+            "surname": "Dymyd"
+        },
+        "father": {
+            "name": "Gabriel",
+            "surname": "Dymyd"
+        },
+        "mother": {
+            "name": "Horpyna",
+            "surname": "Nahyrniak"
+        },
+        "maternal_grandfather": {
+            "name": "Thimothei",
+            "surname": "Nahyrniak"
+        },
+        "maternal_grandmother": {
+            "name": "Parascevis",
+            "surname": "Nahyrniak"
+        },
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Pantaleon",
+                "surname": "Czornobaj"
+            },
+            {
+                "name": "Chyma",
+                "surname": "Iwanba"
+            },
+            {
+                "name": "Stephanus",
+                "surname": "Kret"
+            },
+            {
+                "name": "Melania",
+                "surname": "Mekitiuk"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Rosalia",
+            "surname": "Ziombra"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puella",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": "rusticorum",
+        "midwife_status": "n. ap."
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Januar",
+        "dies_nativitatis": "28",
+        "dies_baptismi": "28",
+        "numerus_domus": "1.",
+        "nomen_baptisati": "Parascava.",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puella]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Gabriel Dymyd pater Horpyna filia Thimothei et Parascevis de Dyszluk Nahyrniak rusticorum tylkowicensium mater",
+        "parentes_conditio": "agricola de Tetylkowce",
+        "patrini_nomen": "Pantaleon Czornobaj. Chyma Iwanba Stephanus Kret Melania Mekitiuk.",
+        "patrini_conditio": "omnes rustici Tetylkowcenses",
+        "notae": "Obstetrix Rosalia Ziombra n. ap."
+    }
+}

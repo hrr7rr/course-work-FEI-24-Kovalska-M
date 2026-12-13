@@ -1,0 +1,67 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1849-03-05",
+        "baptism": "1849-03-05"
+    },
+    "house_number": "58",
+    "names": {
+        "child": {
+            "name": "Timotheus",
+            "surname": "Sokolowski"
+        },
+        "father": {
+            "name": "Joanes",
+            "surname": "Sokolowski"
+        },
+        "mother": {
+            "name": "tania",
+            "surname": "Sokolowski"
+        },
+        "maternal_grandfather": {
+            "name": "Theodorus",
+            "surname": null
+        },
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Paulus",
+                "surname": "Szczyrba"
+            },
+            {
+                "name": "Maria",
+                "surname": "di Hetmanowicz"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": null,
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puer",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": null,
+        "midwife_status": null
+    },
+    "transcription": {
+        "annus": "49.",
+        "mensis": "Martii",
+        "dies_nativitatis": "5.",
+        "dies_baptismi": "5.",
+        "numerus_domus": "58.",
+        "nomen_baptisati": "Timotheus",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puer]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Joanes Sokolowski agric. tania Theodori la.",
+        "parentes_conditio": "agricola",
+        "patrini_nomen": "Paulus Szczyrba Maria di Hetmanowicz",
+        "patrini_conditio": "agricola agricola",
+        "notae": null
+    }
+}

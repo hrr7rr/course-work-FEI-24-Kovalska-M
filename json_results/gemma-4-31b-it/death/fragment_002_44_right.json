@@ -1,0 +1,51 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1852-08-19",
+        "burial": "1852-08-21"
+    },
+    "house_number": "8",
+    "names": {
+        "deceased": {
+            "name": "Joannes",
+            "surname": "Gorniak"
+        },
+        "father": {
+            "name": "Jacobus",
+            "surname": "Gorniak"
+        },
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": null,
+            "months": null,
+            "days": null
+        },
+        "sexus": "Masc.",
+        "religio": "Catholica",
+        "occupation": null,
+        "social_status": null,
+        "origin": "Tetylkowce",
+        "cause_of_death": "ordinaria",
+        "father_occupation": "agricola",
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "1852",
+        "death_mensis": "August",
+        "dies_mortis": "19",
+        "dies_burial": "21",
+        "numerus_domus": "8",
+        "nomen_mortui": "Joannes Jacobi Gorniak filius agricolae Tetylkowce",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Masc.]",
+        "dies_vitae": "annum",
+        "morbus_et_qualitas_mortis": "ordinaria"
+    }
+}

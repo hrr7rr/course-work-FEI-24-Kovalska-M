@@ -1,0 +1,82 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1851-09-07"
+    },
+    "house_number": {
+        "shared_number": "121",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Martinus",
+            "surname": "Malecki"
+        },
+        "bride": {
+            "name": "Barbara",
+            "surname": "Skrzyrba"
+        },
+        "groom_father": null,
+        "groom_mother": null,
+        "bride_father": {
+            "name": "Joannes",
+            "surname": "Skrzyrba"
+        },
+        "bride_mother": {
+            "name": "Euphrosina",
+            "surname": "Skrzyrba"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Paulus",
+                "surname": "Skrzymba"
+            },
+            {
+                "name": "Romanus",
+                "surname": "Tymydt"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 30,
+            "religion": "Catholica",
+            "marital_status": null,
+            "occupation": "agricola",
+            "family_occupation": null,
+            "origin": "Nattwana"
+        },
+        "bride": {
+            "age": 28,
+            "religion": "Catholica",
+            "marital_status": null,
+            "occupation": "agricola",
+            "family_occupation": null,
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nakwana"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "7 Septem",
+        "dies_copulationis": "7",
+        "numerus_domus": "121",
+        "sponsus": "Martinus maleckivi Duus agricola a Nattwana",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "30",
+        "marital_status_sponsus": null,
+        "sponsa": "Barbara filia Joannis et Euphrosina Skrzyrba agricola colusama Nakwana",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "28",
+        "marital_status_sponsa": null,
+        "testes": "Paulus Skrzymba Romanus Tymydt",
+        "testes_conditio": "agricola"
+    }
+}

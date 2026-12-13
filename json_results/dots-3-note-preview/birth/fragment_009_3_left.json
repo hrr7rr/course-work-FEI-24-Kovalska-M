@@ -1,0 +1,70 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1847-03-07",
+        "baptism": null
+    },
+    "house_number": null,
+    "names": {
+        "child": {
+            "name": "Julia",
+            "surname": "Metnyk"
+        },
+        "father": {
+            "name": "Demetrius",
+            "surname": "Metnyk"
+        },
+        "mother": {
+            "name": null,
+            "surname": "Metnyk"
+        },
+        "maternal_grandfather": {
+            "name": "Petri",
+            "surname": null
+        },
+        "maternal_grandmother": {
+            "name": "Mariae",
+            "surname": null
+        },
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Maximus",
+                "surname": "Helman"
+            },
+            {
+                "name": "Helena",
+                "surname": "Gaphlijusz"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": null,
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puella",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": null,
+        "midwife_status": null
+    },
+    "transcription": {
+        "annus": "1847",
+        "mensis": "Martius",
+        "dies_nativitatis": "7. 7.",
+        "dies_baptismi": null,
+        "numerus_domus": null,
+        "nomen_baptisati": "Julia",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puella]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Demetrius Metnyk Domini cum filia Petri et Mariae scretot",
+        "parentes_conditio": "agricola de Nakwa nu",
+        "patrini_nomen": "Maximus Helman Helena Micha ideo Gaphlijusz",
+        "patrini_conditio": "agricola de Nakwa siw",
+        "notae": null
+    }
+}

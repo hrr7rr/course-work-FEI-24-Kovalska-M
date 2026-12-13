@@ -1,0 +1,51 @@
+{
+    "type": "death",
+    "dates": {
+        "death": null,
+        "burial": null
+    },
+    "house_number": "46",
+    "names": {
+        "deceased": {
+            "name": "Victoria",
+            "surname": "Buzynski"
+        },
+        "father": {
+            "name": "Joannis",
+            "surname": "Buzynski"
+        },
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": "4",
+            "months": null,
+            "days": null
+        },
+        "sexus": "Foemina",
+        "religio": "Catholica",
+        "occupation": null,
+        "social_status": null,
+        "origin": "Nakvaść",
+        "cause_of_death": "tussis",
+        "father_occupation": "agricolae",
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "1849",
+        "death_mensis": "Aprilis",
+        "dies_mortis": "6",
+        "dies_burial": null,
+        "numerus_domus": "46",
+        "nomen_mortui": "Victoria Joannis Buzynski filia agricolae Nakvaść",
+        "religio": "1",
+        "sexus": "1",
+        "dies_vitae": "4 annorum",
+        "morbus_et_qualitas_mortis": "tussis"
+    }
+}

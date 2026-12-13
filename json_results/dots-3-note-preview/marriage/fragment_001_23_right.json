@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1849-01-21"
+    },
+    "house_number": {
+        "shared_number": "30",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Joannes",
+            "surname": "Stanczewski"
+        },
+        "bride": {
+            "name": "Pravda",
+            "surname": "Metryk"
+        },
+        "groom_father": {
+            "name": "Gregorii",
+            "surname": "Stanczewski"
+        },
+        "groom_mother": {
+            "name": "Danica",
+            "surname": "Stanczewski"
+        },
+        "bride_father": {
+            "name": "Gabrielis",
+            "surname": "Metryk"
+        },
+        "bride_mother": {
+            "name": "Annae",
+            "surname": "Metryk"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Joannes",
+                "surname": "Metryk"
+            },
+            {
+                "name": "Nicolas",
+                "surname": "Kaczabski"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": null,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricola",
+            "origin": "Tetylkowce"
+        },
+        "bride": {
+            "age": null,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricola",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Tetylkowce"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Januar.",
+        "dies_copulationis": "21",
+        "numerus_domus": "30.",
+        "sponsus": "Joannes filius Gregorii et Danica Stanczewshi agricolarum Tetylkowce",
+        "religio_sponsus": null,
+        "aetas_sponsus": null,
+        "marital_status_sponsus": null,
+        "sponsa": "Pravda filia Gabrielis et Annae Metryk agricolarum Tetylkowce",
+        "religio_sponsa": null,
+        "aetas_sponsa": null,
+        "marital_status_sponsa": null,
+        "testes": "Joannes Metryk Nicolas Kaczabski",
+        "testes_conditio": "agricola agricola"
+    }
+}

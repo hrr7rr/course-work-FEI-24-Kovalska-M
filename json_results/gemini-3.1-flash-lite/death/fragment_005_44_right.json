@@ -1,0 +1,51 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1852-12-15",
+        "burial": "1852-12-17"
+    },
+    "house_number": "12",
+    "names": {
+        "deceased": {
+            "name": "Pelagia",
+            "surname": "Butynski"
+        },
+        "father": {
+            "name": "Panteleimon",
+            "surname": "Butynski"
+        },
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": "19",
+            "months": null,
+            "days": null
+        },
+        "sexus": "Foemina",
+        "religio": "Catholica",
+        "occupation": null,
+        "social_status": null,
+        "origin": "Tylkowa",
+        "cause_of_death": "ordinaria",
+        "father_occupation": "agricola",
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "1852",
+        "death_mensis": "Decemb",
+        "dies_mortis": "15",
+        "dies_burial": "17",
+        "numerus_domus": "12",
+        "nomen_mortui": "Pelagia filia Panteleimonis Butynski agricolae de Tylkowa",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Foemina]",
+        "dies_vitae": "19 annes",
+        "morbus_et_qualitas_mortis": "ordinaria"
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1850-11-15",
+        "burial": null
+    },
+    "house_number": "103",
+    "names": {
+        "deceased": {
+            "name": "Onophrius",
+            "surname": "Storożuk"
+        },
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": "60",
+            "months": null,
+            "days": null
+        },
+        "sexus": "Masc.",
+        "religio": "Catholica",
+        "occupation": "agricola",
+        "social_status": null,
+        "origin": "Nakwasza",
+        "cause_of_death": "ordinaria",
+        "father_occupation": null,
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "1850",
+        "death_mensis": "Novembr.",
+        "dies_mortis": "15",
+        "dies_burial": null,
+        "numerus_domus": "103",
+        "nomen_mortui": "Onophrius Storożuk\nagricola de Nakwasza",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Masc.]",
+        "dies_vitae": "60 annor.",
+        "morbus_et_qualitas_mortis": "ordinaria"
+    }
+}

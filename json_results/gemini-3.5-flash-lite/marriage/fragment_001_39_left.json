@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1851-11-09"
+    },
+    "house_number": {
+        "shared_number": "45",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Lucas",
+            "surname": "Pasicznyk"
+        },
+        "bride": {
+            "name": "Eva",
+            "surname": "Popadycz"
+        },
+        "groom_father": {
+            "name": "Lucae",
+            "surname": "Pasicznyk"
+        },
+        "groom_mother": {
+            "name": "Catharina",
+            "surname": "Pasicznyk"
+        },
+        "bride_father": {
+            "name": "Simeonis",
+            "surname": "Popadycz"
+        },
+        "bride_mother": {
+            "name": "Maria",
+            "surname": "Popadycz"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Petrus",
+                "surname": "Krawczuk"
+            },
+            {
+                "name": "Damianus",
+                "surname": "Bojczuk"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "21",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricolam",
+            "family_occupation": "agricolarum",
+            "origin": "Popowce"
+        },
+        "bride": {
+            "age": "18",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nakwassa"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "Novemb.",
+        "dies_copulationis": "9 Novemb",
+        "numerus_domus": "45",
+        "sponsus": "Lucas filius Lucae et Catharinae Pasicznyk agricolam e Popowce",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "21",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Eva filia Simeonis et Mariae Popadycz agricolarum de Nakwassa",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "18",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Petrus Ku rawczuk\nDamianus Bojczuk",
+        "testes_conditio": "agricola"
+    }
+}

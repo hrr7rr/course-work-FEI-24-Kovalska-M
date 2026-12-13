@@ -1,0 +1,70 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1851-01-05",
+        "baptism": "1851-01-05"
+    },
+    "house_number": "4",
+    "names": {
+        "child": {
+            "name": "Anna",
+            "surname": "Maxymczuk"
+        },
+        "father": {
+            "name": "Paulus",
+            "surname": "Maxymczuk"
+        },
+        "mother": {
+            "name": "Maria",
+            "surname": "Maxymczuk"
+        },
+        "maternal_grandfather": {
+            "name": "Denys",
+            "surname": null
+        },
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Simeon",
+                "surname": "Skiebielski"
+            },
+            {
+                "name": "Barbara",
+                "surname": "Denysiukowa"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Agripina",
+            "surname": "Paproć"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puella",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": "agricola",
+        "midwife_status": "nonaprob."
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "Januar",
+        "dies_nativitatis": "5",
+        "dies_baptismi": "5",
+        "numerus_domus": "4.",
+        "nomen_baptisati": "Anna",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puella]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Paulus Maxymczuk Maria duct Denys filia",
+        "parentes_conditio": "agricola agricola",
+        "patrini_nomen": "Simeon Skiebielski Barbara Denysiukowa uxor",
+        "patrini_conditio": "agricola agricola",
+        "notae": "Obstetrix nonaprob. Agripina Paproć"
+    }
+}

@@ -1,0 +1,85 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1851-07-27"
+    },
+    "house_number": {
+        "shared_number": "40",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Georgius",
+            "surname": null
+        },
+        "bride": {
+            "name": "Maria",
+            "surname": "Stocki"
+        },
+        "groom_father": {
+            "name": "Joseph",
+            "surname": null
+        },
+        "groom_mother": null,
+        "bride_father": {
+            "name": "Joannis",
+            "surname": "Stocki"
+        },
+        "bride_mother": {
+            "name": "Justina",
+            "surname": "Stocki"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Simeon",
+                "surname": "Popadycz"
+            },
+            {
+                "name": "Simeon",
+                "surname": "Graplish"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "25",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricola",
+            "family_occupation": null,
+            "origin": "Nathwunu"
+        },
+        "bride": {
+            "age": "26",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricola",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nathwana"
+        },
+        "witnesses_occupation": "agricolæ",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "Juli",
+        "dies_copulationis": "27",
+        "numerus_domus": "40.",
+        "sponsus": "Georgius filius Josephi utraphid u brushless agricolatum Nathwunu",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "25",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Maria filia Joannis et Justini Stocki agricolarum a Nathwana",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "26",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Simeon Popadycz Simeon Graplish",
+        "testes_conditio": "agricolæ"
+    }
+}

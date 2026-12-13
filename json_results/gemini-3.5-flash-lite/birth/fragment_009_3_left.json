@@ -1,0 +1,76 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": null,
+        "baptism": null
+    },
+    "house_number": "3",
+    "names": {
+        "child": {
+            "name": "Julia",
+            "surname": "Metnyck"
+        },
+        "father": {
+            "name": "Demetrius",
+            "surname": "Metnyck"
+        },
+        "mother": {
+            "name": "Domina",
+            "surname": "Metnyck"
+        },
+        "maternal_grandfather": {
+            "name": "Petri",
+            "surname": null
+        },
+        "maternal_grandmother": {
+            "name": "Mariae",
+            "surname": null
+        },
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Maximus",
+                "surname": "Herman"
+            },
+            {
+                "name": "Helena",
+                "surname": null
+            }
+        ],
+        "godmother_husband": {
+            "name": "Michaelis",
+            "surname": null
+        },
+        "midwife": {
+            "name": "Rosalia",
+            "surname": "Riomber"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puella",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": null,
+        "midwife_status": null
+    },
+    "transcription": {
+        "annus": "1847",
+        "mensis": "martias",
+        "dies_nativitatis": "7",
+        "dies_baptismi": "7",
+        "numerus_domus": "3",
+        "nomen_baptisati": "Julia",
+        "religio": "1",
+        "sexus": "1",
+        "thori": "Legitimi",
+        "parentes_nomen": "Demetrius Metnyck Domina cum filia Petri et Mariae retest.",
+        "parentes_conditio": "agricola do Nakwašu",
+        "patrini_nomen": "Maximus Herman Helena Michaelis Gapliy uxor",
+        "patrini_conditio": "agricola do Nakwašu",
+        "notae": "Obstetrix Rosalia Riomber"
+    }
+}

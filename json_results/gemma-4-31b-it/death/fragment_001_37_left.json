@@ -1,0 +1,51 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1851-01-01",
+        "burial": null
+    },
+    "house_number": "11",
+    "names": {
+        "deceased": {
+            "name": "Joannes",
+            "surname": "Gornobuj"
+        },
+        "father": {
+            "name": "Theodori",
+            "surname": "Gornobuj"
+        },
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": 1,
+            "months": null,
+            "days": null
+        },
+        "sexus": "Masc.",
+        "religio": "Catholica",
+        "occupation": null,
+        "social_status": null,
+        "origin": "Tetylkowce",
+        "cause_of_death": "ordinaria",
+        "father_occupation": "agricola",
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "18 51",
+        "death_mensis": "Januar.",
+        "dies_mortis": "1",
+        "dies_burial": null,
+        "numerus_domus": "11",
+        "nomen_mortui": "Joannes filius Theodori Gornobuj agricolae Tetylkowce",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Masc.]",
+        "dies_vitae": "1 anni",
+        "morbus_et_qualitas_mortis": "ordinaria"
+    }
+}

@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1849-11-11"
+    },
+    "house_number": {
+        "shared_number": "28",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Stephanus",
+            "surname": "Jutt"
+        },
+        "bride": {
+            "name": "Praxeda",
+            "surname": "Magdysz"
+        },
+        "groom_father": {
+            "name": "Michaelis",
+            "surname": "Jutt"
+        },
+        "groom_mother": {
+            "name": "Annae",
+            "surname": "Jutt"
+        },
+        "bride_father": {
+            "name": "Jacobi",
+            "surname": "Magdysz"
+        },
+        "bride_mother": {
+            "name": "Evae",
+            "surname": "Magdysz"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Paulus",
+                "surname": "Szczerba"
+            },
+            {
+                "name": "Joannes",
+                "surname": "Sołtys"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 29,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "origin": "Nakwasza"
+        },
+        "bride": {
+            "age": 17,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nakwasza"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Novembris",
+        "dies_copulationis": "11",
+        "numerus_domus": "28.",
+        "sponsus": "Stephanus Jutt filius Michaelis et Annae Jutt agricolarum e Nakwasza",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "29.",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Praxeda filia Jacobi et Evae Magdysz agricolarum e Nakwasza",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "17.",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Paulus Szczerba + Joannes Sołtys +",
+        "testes_conditio": "agricola agricola"
+    }
+}

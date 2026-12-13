@@ -1,0 +1,51 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1849-03-17",
+        "burial": "1849-03-23"
+    },
+    "house_number": "11",
+    "names": {
+        "deceased": {
+            "name": "Basilius",
+            "surname": "Czernobaj"
+        },
+        "father": {
+            "name": "Pantaleonis",
+            "surname": "Czernobaj"
+        },
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": 1,
+            "months": null,
+            "days": null
+        },
+        "sexus": "Masc.",
+        "religio": "Catholica",
+        "occupation": null,
+        "social_status": null,
+        "origin": "Nakvasia",
+        "cause_of_death": "Tujoi",
+        "father_occupation": "agricola",
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "1849",
+        "death_mensis": "Martii",
+        "dies_mortis": "17",
+        "dies_burial": "23",
+        "numerus_domus": "11",
+        "nomen_mortui": "Basilius Pantaleonis Czernobaj filius agricolae e Nakvasia",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Masc.]",
+        "dies_vitae": "1 anni",
+        "morbus_et_qualitas_mortis": "Tujoi"
+    }
+}

@@ -1,0 +1,51 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1852-12-15",
+        "burial": "1852-12-17"
+    },
+    "house_number": "72",
+    "names": {
+        "deceased": {
+            "name": "Pelagia",
+            "surname": "Butynski"
+        },
+        "father": {
+            "name": "Pantaleonis",
+            "surname": "Butynski"
+        },
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": 19,
+            "months": null,
+            "days": null
+        },
+        "sexus": "Femina",
+        "religio": "Catholica",
+        "occupation": null,
+        "social_status": null,
+        "origin": "Tetylkowce",
+        "cause_of_death": "ordinaria",
+        "father_occupation": "agricola",
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "1852",
+        "death_mensis": "Decemb",
+        "dies_mortis": "15",
+        "dies_burial": "17",
+        "numerus_domus": "72",
+        "nomen_mortui": "Pelagia filia Pantaleonis Butynski agricolae de Tetylkowce",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Femina]",
+        "dies_vitae": "19 annos",
+        "morbus_et_qualitas_mortis": "ordinaria"
+    }
+}

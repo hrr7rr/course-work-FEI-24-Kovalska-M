@@ -1,0 +1,77 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1849-01-28",
+        "baptism": "1849-01-28"
+    },
+    "house_number": "1",
+    "names": {
+        "child": {
+            "name": "Parascava",
+            "surname": "Dymyd"
+        },
+        "father": {
+            "name": "Gabriel",
+            "surname": "Dymyd"
+        },
+        "mother": {
+            "name": "Horpyna",
+            "surname": "Hryniak"
+        },
+        "maternal_grandfather": {
+            "name": "Thimothei",
+            "surname": "Hryniak"
+        },
+        "maternal_grandmother": {
+            "name": "Parascavi",
+            "surname": "Hryniak"
+        },
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Pantalcon",
+                "surname": "Chornobaj"
+            },
+            {
+                "name": "Stephanus",
+                "surname": "Kret"
+            },
+            {
+                "name": "Melania",
+                "surname": "Kiediuko"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Rosalia",
+            "surname": "Ziemba"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puella",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": "rusticorum",
+        "midwife_status": "n. ap."
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Januar",
+        "dies_nativitatis": "28",
+        "dies_baptismi": "28",
+        "numerus_domus": "1",
+        "nomen_baptisati": "Parascava",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puella]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Gabriel Dymyd pater Horpyna filia Thimothei et Parascavi de Hryniak rusticorum mater",
+        "parentes_conditio": "agricola",
+        "patrini_nomen": "Pantalcon Chornobaj. Chyma Sramba. Stephanus Kret. Melania Kiediuko.",
+        "patrini_conditio": "omnes rustici Tytylkowcensco",
+        "notae": "Obstetris Rosalia Ziemba n. ap."
+    }
+}

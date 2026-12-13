@@ -1,0 +1,48 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1851-01-17",
+        "burial": null
+    },
+    "house_number": "29",
+    "names": {
+        "deceased": {
+            "name": "Eva",
+            "surname": "Ostepczuk"
+        },
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": 58,
+            "months": null,
+            "days": null
+        },
+        "sexus": "Foemina",
+        "religio": null,
+        "occupation": "medicus",
+        "social_status": null,
+        "origin": "Nathwana",
+        "cause_of_death": "ordinaria",
+        "father_occupation": null,
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "18 51",
+        "death_mensis": "Januarii",
+        "dies_mortis": "17",
+        "dies_burial": null,
+        "numerus_domus": "29.",
+        "nomen_mortui": "Eva Ostepczuk medicus in Nathwana",
+        "religio": null,
+        "sexus": "1 [Foemina]",
+        "dies_vitae": "58 annos",
+        "morbus_et_qualitas_mortis": "pagina 49. ordinaria"
+    }
+}

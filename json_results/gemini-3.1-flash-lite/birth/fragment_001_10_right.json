@@ -1,0 +1,67 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1848-10-23",
+        "baptism": "1848-10-23"
+    },
+    "house_number": "98",
+    "names": {
+        "child": {
+            "name": "Praxeda",
+            "surname": "Popadycz"
+        },
+        "father": {
+            "name": "Stephan",
+            "surname": "Popadycz"
+        },
+        "mother": {
+            "name": "Maria",
+            "surname": "Popadycz"
+        },
+        "maternal_grandfather": null,
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Maximus",
+                "surname": "Hetman"
+            },
+            {
+                "name": "Anastasia",
+                "surname": "Zeduniec"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Rosalia",
+            "surname": "Ziomber"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puella",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": null,
+        "midwife_status": "approbata"
+    },
+    "transcription": {
+        "annus": "1848",
+        "mensis": "Octobris",
+        "dies_nativitatis": "23",
+        "dies_baptismi": "23",
+        "numerus_domus": "98",
+        "nomen_baptisati": "Praxeda",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puella]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Euphrosina filia Stephani et Mariae Popadycz",
+        "parentes_conditio": "agricolarum",
+        "patrini_nomen": "Maximus Hetman Anastasia Zeduniec",
+        "patrini_conditio": "agricola agricola",
+        "notae": "obstetrix approbata Rosalia Ziomber"
+    }
+}

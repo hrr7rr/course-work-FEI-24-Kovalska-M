@@ -1,0 +1,82 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1849-11-11"
+    },
+    "house_number": {
+        "shared_number": "28",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Stephanus",
+            "surname": "Sutt"
+        },
+        "bride": {
+            "name": "Praxeda",
+            "surname": "Magdycz"
+        },
+        "groom_father": {
+            "name": "Michael",
+            "surname": "Sutt"
+        },
+        "groom_mother": null,
+        "bride_father": {
+            "name": "Jacobus",
+            "surname": "Magdycz"
+        },
+        "bride_mother": null,
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Paulus",
+                "surname": "Szafr"
+            },
+            {
+                "name": "Joannes",
+                "surname": "Sollor"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "29",
+            "religion": null,
+            "marital_status": "1 [Caelebs]",
+            "occupation": "agricolarum",
+            "family_occupation": null,
+            "origin": "Nathwaša"
+        },
+        "bride": {
+            "age": "17",
+            "religion": null,
+            "marital_status": "1 [Caelebs]",
+            "occupation": "agricolarum",
+            "family_occupation": null,
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nathwaša"
+        },
+        "witnesses_occupation": "agricola agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Novem bris",
+        "dies_copulationis": "11",
+        "numerus_domus": "28",
+        "sponsus": "Stephanus Sutt filius Michaelis et Annae Sutt agricolarum e Nathwaša",
+        "religio_sponsus": null,
+        "aetas_sponsus": "29",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Praxeda Jacobi et Evae Magdycz agricolarum e Nathwaša",
+        "religio_sponsa": null,
+        "aetas_sponsa": "17",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Paulus Szafr Joannes Sollor",
+        "testes_conditio": "agricola agricola"
+    }
+}

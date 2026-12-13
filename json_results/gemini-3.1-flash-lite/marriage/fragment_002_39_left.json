@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1851-11-16"
+    },
+    "house_number": {
+        "shared_number": "114",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Michael",
+            "surname": "Nagorniak"
+        },
+        "bride": {
+            "name": "Eva",
+            "surname": "Butynski"
+        },
+        "groom_father": {
+            "name": "Timothei",
+            "surname": "Nagorniak"
+        },
+        "groom_mother": {
+            "name": "Praxeda",
+            "surname": "Nagorniak"
+        },
+        "bride_father": {
+            "name": "Stephani",
+            "surname": "Butynski"
+        },
+        "bride_mother": null,
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Jacobus",
+                "surname": "Gorniak"
+            },
+            {
+                "name": "Joannes",
+                "surname": "Fedor"
+            }
+        ],
+        "priest": {
+            "name": "Stephanus",
+            "surname": "Butynski"
+        },
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "24",
+            "religion": null,
+            "marital_status": "Caelebs",
+            "occupation": "agricola",
+            "family_occupation": "agricolarum",
+            "origin": "Nakwasa"
+        },
+        "bride": {
+            "age": "14",
+            "religion": null,
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nakwasa"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "novembri",
+        "dies_copulationis": "16",
+        "numerus_domus": "114",
+        "sponsus": "Michael filius Timothei et Praxeda nagorniak agricolarum a Nakwasa",
+        "religio_sponsus": null,
+        "aetas_sponsus": "24",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Eva filia Stephani et Tecle Butynski agricolarum a Nakwasa",
+        "religio_sponsa": null,
+        "aetas_sponsa": "14",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Jacobus Gorniak Joannes Fedor",
+        "testes_conditio": "agricola"
+    }
+}

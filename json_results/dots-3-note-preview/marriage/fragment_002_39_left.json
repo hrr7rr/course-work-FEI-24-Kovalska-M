@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1851-11-16"
+    },
+    "house_number": {
+        "shared_number": "114",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Michael",
+            "surname": null
+        },
+        "bride": {
+            "name": "Euphrosina",
+            "surname": "Butynski"
+        },
+        "groom_father": {
+            "name": "Timothei",
+            "surname": null
+        },
+        "groom_mother": {
+            "name": "Praxedae",
+            "surname": null
+        },
+        "bride_father": {
+            "name": "Stephani",
+            "surname": "Butynski"
+        },
+        "bride_mother": {
+            "name": "Theclae",
+            "surname": "Butynski"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Jacobus",
+                "surname": "bormiah"
+            },
+            {
+                "name": "Joannes",
+                "surname": "Howicz"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 24,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricola",
+            "origin": "Nakwana"
+        },
+        "bride": {
+            "age": 14,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricola",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nakwana"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "Novemb.",
+        "dies_copulationis": "16",
+        "numerus_domus": "114",
+        "sponsus": "Michael filius Timothei Praxedae nagoniarum agricolarum a Nakwana",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "24",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Euphrosina Stephani et Theclae de Butynski agricolarum a Nakwana",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "14",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Jacobus bormiah Joannes Tedor Howicz",
+        "testes_conditio": "agricolae"
+    }
+}

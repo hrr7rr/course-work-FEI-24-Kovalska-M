@@ -1,0 +1,70 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1849-06-14",
+        "baptism": "1849-06-14"
+    },
+    "house_number": "30",
+    "names": {
+        "child": {
+            "name": "Maria",
+            "surname": "Metnyk"
+        },
+        "father": {
+            "name": "Stephanus",
+            "surname": "Metnyk"
+        },
+        "mother": {
+            "name": "Praxeda",
+            "surname": "Nahirniak"
+        },
+        "maternal_grandfather": null,
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Georgius",
+                "surname": "Butynskii"
+            },
+            {
+                "name": "Thelania",
+                "surname": "Leonis"
+            }
+        ],
+        "godmother_husband": {
+            "name": "Leonis",
+            "surname": "Mekhidiak"
+        },
+        "midwife": {
+            "name": "Praxeda",
+            "surname": "Talendyczna"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puella",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": "agricola",
+        "mother_family_occupation": null,
+        "midwife_status": null
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Junii",
+        "dies_nativitatis": "14",
+        "dies_baptismi": "14",
+        "numerus_domus": "30",
+        "nomen_baptisati": "Maria",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puella]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Stephanus Metnyk et Praxeda Nahirniak filia",
+        "parentes_conditio": "agricola agricola",
+        "patrini_nomen": "Georgius Butynskii Thelania Leonis Mekhidiak uxor",
+        "patrini_conditio": "agricola de Tetylkowce",
+        "notae": "Obstetrix Praxeda Talendyczna"
+    }
+}

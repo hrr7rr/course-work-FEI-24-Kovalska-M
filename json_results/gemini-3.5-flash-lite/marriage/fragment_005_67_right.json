@@ -1,0 +1,96 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1855-11-11"
+    },
+    "house_number": {
+        "shared_number": "26",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Damianus",
+            "surname": "Mikitisch"
+        },
+        "bride": {
+            "name": "Euphrosina",
+            "surname": "Romanycz"
+        },
+        "groom_father": {
+            "name": "Nicolai",
+            "surname": "Mikitisch"
+        },
+        "groom_mother": {
+            "name": "Anna",
+            "surname": "Siomka"
+        },
+        "bride_father": {
+            "name": "Basilii",
+            "surname": "Romanycz"
+        },
+        "bride_mother": {
+            "name": "Tatiana",
+            "surname": "Diaczuk"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Joannes",
+                "surname": "Diaczuk"
+            },
+            {
+                "name": "Joannes",
+                "surname": "Trapowat"
+            }
+        ],
+        "priest": {
+            "name": "Joannes",
+            "surname": "Cajkowsky"
+        },
+        "other_people": [
+            {
+                "name": "Wasyl",
+                "surname": "Romanycz"
+            }
+        ]
+    },
+    "details": {
+        "groom": {
+            "age": "24",
+            "religion": "1 [Catholica]",
+            "marital_status": "1 [Caelebs]",
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "origin": "Nalwasa"
+        },
+        "bride": {
+            "age": "18",
+            "religion": "1 [Catholica]",
+            "marital_status": "1 [Caelebs]",
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nalwasa"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": "Parochus in Nalwasa"
+    },
+    "transcription": {
+        "annus": "1855",
+        "mensis": "Novemb.",
+        "dies_copulationis": "11",
+        "numerus_domus": "26",
+        "sponsus": "Damianus filius Nicolai Mikitisch et Annae Siomka agricolarum ex Nalwasa",
+        "religio_sponsus": "1",
+        "aetas_sponsus": "24",
+        "marital_status_sponsus": "1",
+        "sponsa": "Euphrosina filia Basilii Romanycz et Tatianae Diaczuk agricolarum ex Nalwasa",
+        "religio_sponsa": "1",
+        "aetas_sponsa": "18",
+        "marital_status_sponsa": "1",
+        "testes": "Joannes Diaczuk+) Joannes Trapowat+)",
+        "testes_conditio": "agricola"
+    }
+}

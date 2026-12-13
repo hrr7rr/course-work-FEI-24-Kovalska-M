@@ -1,0 +1,92 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1849-01-21"
+    },
+    "house_number": {
+        "shared_number": "30.",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Joannus",
+            "surname": "Struczewski"
+        },
+        "bride": {
+            "name": "Praxeda",
+            "surname": "Metnyk"
+        },
+        "groom_father": {
+            "name": "Gregorius",
+            "surname": "Struczewski"
+        },
+        "groom_mother": {
+            "name": "Dorothea",
+            "surname": "Struczewska"
+        },
+        "bride_father": {
+            "name": "Gabriel",
+            "surname": "Metnyk"
+        },
+        "bride_mother": {
+            "name": "Anna",
+            "surname": "Metnyk"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Joannes",
+                "surname": "Metnyk"
+            },
+            {
+                "name": "Nicolaus",
+                "surname": "Kuczabski"
+            }
+        ],
+        "priest": null,
+        "other_people": [
+            {
+                "name": "Hauryte",
+                "surname": "Metnyk"
+            }
+        ]
+    },
+    "details": {
+        "groom": {
+            "age": "24",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricola",
+            "origin": "Tetylkowce"
+        },
+        "bride": {
+            "age": "17",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricola",
+            "origin": "Tetylkowce"
+        },
+        "witnesses_occupation": "agricola agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Januar.",
+        "dies_copulationis": "21",
+        "numerus_domus": "30.",
+        "sponsus": "Joannus filius Gregorii et Dorotheae Struczewskae agricolarum de Tetylkowce",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "24.",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Praxeda filia Gabrielis et Annae Metnyk agricolarum de Tetylkowce",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "17.",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Joannes Metnyk Nicolaus Kuczabski",
+        "testes_conditio": "agricola agricola"
+    }
+}

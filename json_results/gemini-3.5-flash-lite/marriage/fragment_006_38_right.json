@@ -1,0 +1,82 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": null
+    },
+    "house_number": {
+        "shared_number": "118",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Theodorus",
+            "surname": "Szuponaty"
+        },
+        "bride": {
+            "name": "Helena",
+            "surname": "Hajdamacha"
+        },
+        "groom_father": null,
+        "groom_mother": null,
+        "bride_father": {
+            "name": "Gregorii",
+            "surname": "Hajdamacha"
+        },
+        "bride_mother": {
+            "name": "Hel",
+            "surname": "Hajdamacha"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Gregorius",
+                "surname": "Szuponaty"
+            },
+            {
+                "name": "Andreas",
+                "surname": "Sczyrba"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "35",
+            "religion": null,
+            "marital_status": "Caelebs",
+            "occupation": "agricola",
+            "family_occupation": null,
+            "origin": "Nakhwana"
+        },
+        "bride": {
+            "age": "26",
+            "religion": null,
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolorum",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nakhwanu"
+        },
+        "witnesses_occupation": null,
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "Septem",
+        "dies_copulationis": "7",
+        "numerus_domus": "118",
+        "sponsus": "Theodorus Szuponatvy filius agricola de Nakhwana",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "35",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Helena filia Gregorii et Helnã Hajdamacha agricolorum a Nakhwanu",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "26",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Gregorius Szuponaty Andreas Sczyrba",
+        "testes_conditio": null
+    }
+}

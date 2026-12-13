@@ -1,0 +1,67 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": null,
+        "baptism": null
+    },
+    "house_number": "4.",
+    "names": {
+        "child": {
+            "name": "Anna",
+            "surname": null
+        },
+        "father": {
+            "name": "Paulus",
+            "surname": null
+        },
+        "mother": {
+            "name": "Maria",
+            "surname": null
+        },
+        "maternal_grandfather": null,
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Simeon",
+                "surname": "Skiebickis"
+            },
+            {
+                "name": "Barbara",
+                "surname": "Denziutkowa"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Agrippina",
+            "surname": "Paproć"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puella",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": "agricola",
+        "midwife_status": "non prob."
+    },
+    "transcription": {
+        "annus": "18 sl.",
+        "mensis": "Januar.",
+        "dies_nativitatis": "5 Junius",
+        "dies_baptismi": "5",
+        "numerus_domus": "4.",
+        "nomen_baptisati": "Anna",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puella]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Paulus Ma syeruth Mo ria Dus et De nys filia",
+        "parentes_conditio": "agricola agricola",
+        "patrini_nomen": "Simeon Skiebickis Barbara Denziutkowa ur",
+        "patrini_conditio": "agricola agricola",
+        "notae": "Obstetriz non prob. Agrippina Paproć"
+    }
+}

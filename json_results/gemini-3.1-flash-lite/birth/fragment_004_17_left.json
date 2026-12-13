@@ -1,0 +1,67 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1849-03-05",
+        "baptism": "1849-03-05"
+    },
+    "house_number": "38",
+    "names": {
+        "child": {
+            "name": "Timotheus",
+            "surname": "Sokol"
+        },
+        "father": {
+            "name": "Joannes",
+            "surname": "Sokol"
+        },
+        "mother": {
+            "name": "Eva",
+            "surname": "Czlek"
+        },
+        "maternal_grandfather": null,
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Paulus",
+                "surname": "Szczygla"
+            },
+            {
+                "name": "Maria",
+                "surname": "Hetman"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Rosalia",
+            "surname": "Ziomber"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puer",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": "agricola",
+        "midwife_status": "non apr"
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Martii",
+        "dies_nativitatis": "5",
+        "dies_baptismi": "5",
+        "numerus_domus": "38",
+        "nomen_baptisati": "Timotheus",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puer]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Joannes Sokol et Eva Czlek",
+        "parentes_conditio": "agricola agricola",
+        "patrini_nomen": "Paulus Szczygla Maria Hetman",
+        "patrini_conditio": "agricola agricola",
+        "notae": "Obstetrix non apr Rosalia Ziomber"
+    }
+}

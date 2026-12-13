@@ -1,0 +1,48 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1851-01-17",
+        "burial": "1851-01-19"
+    },
+    "house_number": "39",
+    "names": {
+        "deceased": {
+            "name": "Eva",
+            "surname": "Ostapczuk"
+        },
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": 58,
+            "months": null,
+            "days": null
+        },
+        "sexus": "Femina",
+        "religio": "Catholica",
+        "occupation": "mendica",
+        "social_status": null,
+        "origin": "Nathwana",
+        "cause_of_death": "ordinaria",
+        "father_occupation": null,
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "18 51",
+        "death_mensis": "Januarius",
+        "dies_mortis": "17",
+        "dies_burial": "19",
+        "numerus_domus": "39.",
+        "nomen_mortui": "Eva Ostapczuk mendica in Nathwana",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Femina]",
+        "dies_vitae": "58 annos",
+        "morbus_et_qualitas_mortis": "pagina 49. ordinaria"
+    }
+}

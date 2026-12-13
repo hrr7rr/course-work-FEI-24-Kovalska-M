@@ -1,0 +1,82 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1851-09-07"
+    },
+    "house_number": {
+        "shared_number": "118",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Theodorus",
+            "surname": "Szapowat"
+        },
+        "bride": {
+            "name": "Helena",
+            "surname": "Haydamacha"
+        },
+        "groom_father": null,
+        "groom_mother": null,
+        "bride_father": {
+            "name": "Gregorii",
+            "surname": "Haydamacha"
+        },
+        "bride_mother": {
+            "name": "Helena",
+            "surname": "Haydamacha"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Gregorius",
+                "surname": "Szapowat"
+            },
+            {
+                "name": "Andreas",
+                "surname": "Szyrybax"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "35",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricola",
+            "family_occupation": null,
+            "origin": "Nakwasu"
+        },
+        "bride": {
+            "age": "26",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nakwasu"
+        },
+        "witnesses_occupation": null,
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "Sept",
+        "dies_copulationis": "7",
+        "numerus_domus": "118",
+        "sponsus": "Theodorus Szapowat vius agricola a Nakwasu",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "35",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Helena filia Gregorii et Helena Haydamacha agricolarum a Nakwasu",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "26",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Gregorius Szapowat Andreas Szyrybax",
+        "testes_conditio": null
+    }
+}

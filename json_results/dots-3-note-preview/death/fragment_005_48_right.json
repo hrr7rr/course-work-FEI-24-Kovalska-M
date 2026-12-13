@@ -1,0 +1,48 @@
+{
+    "type": "death",
+    "dates": {
+        "death": null,
+        "burial": null
+    },
+    "house_number": "118.",
+    "names": {
+        "deceased": {
+            "name": "Curpus",
+            "surname": null
+        },
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": 30,
+            "months": null,
+            "days": null
+        },
+        "sexus": "Masc.",
+        "religio": "Catholica",
+        "occupation": "agricola",
+        "social_status": null,
+        "origin": "Nukrousu",
+        "cause_of_death": "ordinaria",
+        "father_occupation": null,
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": null,
+        "death_mensis": "martii",
+        "dies_mortis": "7",
+        "dies_burial": null,
+        "numerus_domus": "118.",
+        "nomen_mortui": "Curpus capitij agricola tia a Nukrousu",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Masc.]",
+        "dies_vitae": "30 annos",
+        "morbus_et_qualitas_mortis": "ordinaria"
+    }
+}

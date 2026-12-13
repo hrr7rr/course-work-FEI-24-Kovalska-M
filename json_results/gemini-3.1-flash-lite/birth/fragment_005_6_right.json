@@ -1,0 +1,64 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1847-01-07",
+        "baptism": "1847-01-07"
+    },
+    "house_number": "11",
+    "names": {
+        "child": {
+            "name": "Basilius",
+            "surname": "Gornobaj"
+        },
+        "father": {
+            "name": "Pantaleon",
+            "surname": "Gornobaj"
+        },
+        "mother": {
+            "name": "Anna",
+            "surname": "Krawec"
+        },
+        "maternal_grandfather": null,
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Nicetas",
+                "surname": "Krapski"
+            },
+            {
+                "name": "Gregoria",
+                "surname": "Butynska"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": null,
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puer",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": null,
+        "midwife_status": null
+    },
+    "transcription": {
+        "annus": "1847",
+        "mensis": "Januaria",
+        "dies_nativitatis": "7",
+        "dies_baptismi": "7",
+        "numerus_domus": "11",
+        "nomen_baptisati": "Basilius",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puer]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Pantaleon Gornobaj Domnica alibi Anna Krawec filia",
+        "parentes_conditio": "agricola de Tetylkowce",
+        "patrini_nomen": "Nicetas Krapski. Gregoria Butynska",
+        "patrini_conditio": "agricola agricola",
+        "notae": "Obstetrix non aprobata"
+    }
+}

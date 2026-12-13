@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1853-11-13"
+    },
+    "house_number": {
+        "shared_number": "141",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Stephanus",
+            "surname": "Mirecki"
+        },
+        "bride": {
+            "name": "Tecla",
+            "surname": "Murzynowska"
+        },
+        "groom_father": {
+            "name": "Joannes",
+            "surname": "Mirecki"
+        },
+        "groom_mother": {
+            "name": "Agnes",
+            "surname": "Mirecki"
+        },
+        "bride_father": {
+            "name": "Theodorus",
+            "surname": "Murzynowski"
+        },
+        "bride_mother": {
+            "name": "Catharina",
+            "surname": "Murzynowska"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Damianus",
+                "surname": "Butynski"
+            },
+            {
+                "name": "Nicetas",
+                "surname": "Mikutnicki"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "23",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricola",
+            "family_occupation": null,
+            "origin": "Nukwaza"
+        },
+        "bride": {
+            "age": "25",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricola",
+            "family_occupation": null,
+            "bride_previous_spouse_occupation": null,
+            "origin": "Styborosz"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1853",
+        "mensis": "Novembri",
+        "dies_copulationis": "13",
+        "numerus_domus": "141",
+        "sponsus": "Stephanus filius Joannis et Agnetis Mirecki agricola ruma Nukwaza",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "23",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Tecla Theodori et Catharina Murzynowska agricolarum Styborosz",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "25",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Damianus Butynski Nicetas Mikutnicki",
+        "testes_conditio": "agricola"
+    }
+}

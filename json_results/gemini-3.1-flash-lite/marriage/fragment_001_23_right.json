@@ -1,0 +1,93 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1849-01-21"
+    },
+    "house_number": {
+        "shared_number": "30",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Joannes",
+            "surname": "Struczewski"
+        },
+        "bride": {
+            "name": "Praxeda",
+            "surname": "Metnyk"
+        },
+        "groom_father": {
+            "name": "Gregorii",
+            "surname": "Struczewski"
+        },
+        "groom_mother": null,
+        "bride_father": {
+            "name": "Gabrielis",
+            "surname": "Metnyk"
+        },
+        "bride_mother": {
+            "name": "Anna",
+            "surname": "Metnyk"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Joannes",
+                "surname": "Metnyk"
+            },
+            {
+                "name": "Nicolaus",
+                "surname": "Kucrabski"
+            }
+        ],
+        "priest": {
+            "name": "Joannes",
+            "surname": "Luykowski"
+        },
+        "other_people": [
+            {
+                "name": "Pauli",
+                "surname": "Hauryło"
+            }
+        ]
+    },
+    "details": {
+        "groom": {
+            "age": "24",
+            "religion": null,
+            "marital_status": "Caelebs",
+            "occupation": "agricolarum",
+            "family_occupation": "agricolarum",
+            "origin": "Tetylkowce"
+        },
+        "bride": {
+            "age": "17",
+            "religion": null,
+            "marital_status": "Caelebs",
+            "occupation": "agricolarum",
+            "family_occupation": "agricolarum",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Tetylkowce"
+        },
+        "witnesses_occupation": "agricola agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Januar",
+        "dies_copulationis": "21",
+        "numerus_domus": "30",
+        "sponsus": "Joannes filius Gregorii et Da Struczewski agricolarum e Tetylkowce",
+        "religio_sponsus": null,
+        "aetas_sponsus": "24",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Praxeda filia Gabrielis et Annae Metnyk agricolarum Tetylkowce",
+        "religio_sponsa": null,
+        "aetas_sponsa": "17",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Joannes Metnyk Nicolaus Kucrabski",
+        "testes_conditio": "agricola agricola"
+    }
+}

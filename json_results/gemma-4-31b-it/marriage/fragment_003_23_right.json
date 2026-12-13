@@ -1,0 +1,82 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1849-02-11"
+    },
+    "house_number": {
+        "shared_number": "16.",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Josephus",
+            "surname": "Swerdokhlib"
+        },
+        "bride": {
+            "name": "Xenia",
+            "surname": "Meshkopolski"
+        },
+        "groom_father": null,
+        "groom_mother": null,
+        "bride_father": {
+            "name": "Damian",
+            "surname": "Meshkopolski"
+        },
+        "bride_mother": null,
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": {
+            "name": "Georgium",
+            "surname": "Butynoski"
+        },
+        "witnesses": [
+            {
+                "name": "Jacobus",
+                "surname": "Butynobi"
+            },
+            {
+                "name": "Jacobus",
+                "surname": "Gomiauk"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "30",
+            "religion": "Catholica",
+            "marital_status": "Viduus",
+            "occupation": "agricola",
+            "family_occupation": null,
+            "origin": "Podkmienicensis"
+        },
+        "bride": {
+            "age": "30",
+            "religion": "Catholica",
+            "marital_status": "Vidua",
+            "occupation": null,
+            "family_occupation": null,
+            "bride_previous_spouse_occupation": "agricola",
+            "origin": "Tetylowce"
+        },
+        "witnesses_occupation": "agricola agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Februa",
+        "dies_copulationis": "11",
+        "numerus_domus": "16.",
+        "sponsus": "Josephus Swerdokhlib viduus agricola Podkmienicensis.",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "30.",
+        "marital_status_sponsus": "1 [Viduus]",
+        "sponsa": "Xenia vidua post Georgium Butynoski agricola e Tetylowce et filia Damian meshkopolski",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "30.",
+        "marital_status_sponsa": "1 [Vidua]",
+        "testes": "Jacobus Butynobi Jacobus Gomiauk",
+        "testes_conditio": "agricola agricola"
+    }
+}

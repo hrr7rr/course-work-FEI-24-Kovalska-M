@@ -1,0 +1,70 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1851-06-25",
+        "baptism": "1851-06-25"
+    },
+    "house_number": "8",
+    "names": {
+        "child": {
+            "name": "Joannes",
+            "surname": "Gorniak"
+        },
+        "father": {
+            "name": "Jacobus",
+            "surname": "Gorniak"
+        },
+        "mother": {
+            "name": "Melania",
+            "surname": "Nagorny"
+        },
+        "maternal_grandfather": {
+            "name": "Timothei",
+            "surname": "Nagorny"
+        },
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Onuphrius",
+                "surname": "Dercwianka"
+            },
+            {
+                "name": "Julia",
+                "surname": "Melnyk"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Justina",
+            "surname": "Dercwianka"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puer",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": "agricola",
+        "mother_family_occupation": null,
+        "midwife_status": "non aprob"
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "Junii",
+        "dies_nativitatis": "25",
+        "dies_baptismi": "25",
+        "numerus_domus": "8",
+        "nomen_baptisati": "Joannes",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puer]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Jacobus Gorniak Melania Timothei Nagorny filia",
+        "parentes_conditio": "agricola agricola",
+        "patrini_nomen": "Onuphrius Dercwianka Julia Melnyk",
+        "patrini_conditio": "agricola agricola",
+        "notae": "Obstetrix non aprob Justina Dercwianka"
+    }
+}

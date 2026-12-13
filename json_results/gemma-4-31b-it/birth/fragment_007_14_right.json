@@ -1,0 +1,74 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1848-12-31",
+        "baptism": "1848-12-31"
+    },
+    "house_number": "15",
+    "names": {
+        "child": {
+            "name": "Josephus",
+            "surname": "Kowalczuk"
+        },
+        "father": {
+            "name": "Andreas",
+            "surname": "Kowalczuk"
+        },
+        "mother": {
+            "name": "Tatiana",
+            "surname": "Bojko"
+        },
+        "maternal_grandfather": {
+            "name": "Joannis",
+            "surname": "Bojko"
+        },
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Theodorus",
+                "surname": "Olapinski"
+            },
+            {
+                "name": "Praceda",
+                "surname": null
+            },
+            {
+                "name": "Timotheus",
+                "surname": "Nagórniak"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Agnes",
+            "surname": "Rohacz"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puer",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": null,
+        "midwife_status": "approbata"
+    },
+    "transcription": {
+        "annus": "1848",
+        "mensis": "Decembor",
+        "dies_nativitatis": "31",
+        "dies_baptismi": "31",
+        "numerus_domus": "15",
+        "nomen_baptisati": "Josephus",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puer]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Andreas Kowalczuk Tatiana Joannis Bojko filia",
+        "parentes_conditio": "agricola",
+        "patrini_nomen": "Theodorus Olapinski Praceda Timotheus Nagórniak uxor agricol.",
+        "patrini_conditio": "agricola la agricol.",
+        "notae": "obst. approbata Agnes Rohacz lynera"
+    }
+}

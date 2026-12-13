@@ -1,0 +1,48 @@
+{
+    "type": "death",
+    "dates": {
+        "death": null,
+        "burial": null
+    },
+    "house_number": "99",
+    "names": {
+        "deceased": {
+            "name": "Lucas",
+            "surname": "Paulinski"
+        },
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": "40",
+            "months": null,
+            "days": null
+        },
+        "sexus": "Masc.",
+        "religio": "Catholica",
+        "occupation": "agricola",
+        "social_status": null,
+        "origin": "Naltwasna",
+        "cause_of_death": "ordinaria",
+        "father_occupation": null,
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "1854",
+        "death_mensis": "maij",
+        "dies_mortis": "9",
+        "dies_burial": null,
+        "numerus_domus": "99",
+        "nomen_mortui": "Lucas Paulinski agricola e Naltwasna",
+        "religio": "1",
+        "sexus": "1",
+        "dies_vitae": "40 annor",
+        "morbus_et_qualitas_mortis": "ordinaria"
+    }
+}

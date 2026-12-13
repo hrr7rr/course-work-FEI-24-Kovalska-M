@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1855-05-27"
+    },
+    "house_number": {
+        "shared_number": "6",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Basilius",
+            "surname": "Timothei"
+        },
+        "bride": {
+            "name": "Eva",
+            "surname": "Pauli"
+        },
+        "groom_father": {
+            "name": "Timothei",
+            "surname": null
+        },
+        "groom_mother": null,
+        "bride_father": {
+            "name": "Pauli",
+            "surname": null
+        },
+        "bride_mother": {
+            "name": "Maria",
+            "surname": null
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Jacobus",
+                "surname": "Cormiak"
+            },
+            {
+                "name": "Romanus",
+                "surname": "Dymyd"
+            }
+        ],
+        "priest": {
+            "name": "Joannes",
+            "surname": "Rujkowski"
+        },
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "18",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "gorniagricolarum",
+            "family_occupation": null,
+            "origin": "Tetylkowce"
+        },
+        "bride": {
+            "age": "24",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricolarum",
+            "family_occupation": null,
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nakwasa"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": "Parochus"
+    },
+    "transcription": {
+        "annus": "1855",
+        "mensis": "mayus",
+        "dies_copulationis": "27 may",
+        "numerus_domus": "6",
+        "sponsus": "Basilius Timothei Prusidna gorniagricolarum de Tetylkowce",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "18",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Eva filia Pauli et Mariae Kania agricolarum e Nakwasa",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "24",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Jacobus Cormiak Romanus Dymyd",
+        "testes_conditio": "agricola"
+    }
+}

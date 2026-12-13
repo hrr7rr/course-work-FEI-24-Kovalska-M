@@ -1,0 +1,48 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1849-03-17",
+        "burial": "1849-03-18"
+    },
+    "house_number": "11.",
+    "names": {
+        "deceased": {
+            "name": "Basilii",
+            "surname": "Pantalowic Croenobaj"
+        },
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": 1,
+            "months": null,
+            "days": null
+        },
+        "sexus": "Masc.",
+        "religio": "Catholica",
+        "occupation": null,
+        "social_status": null,
+        "origin": "Nakwasza",
+        "cause_of_death": "Tusori",
+        "father_occupation": "agricola",
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "1849",
+        "death_mensis": "Martii",
+        "dies_mortis": "17",
+        "dies_burial": "18",
+        "numerus_domus": "11.",
+        "nomen_mortui": "Basilii Pantalowic Croenobaj filius agricolae de Nakwasza.",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Masc.]",
+        "dies_vitae": "1. anni.",
+        "morbus_et_qualitas_mortis": "Tusori"
+    }
+}

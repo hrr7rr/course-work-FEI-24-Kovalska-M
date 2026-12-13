@@ -1,0 +1,78 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1855-08-28",
+        "baptism": "1855-08-28"
+    },
+    "house_number": "18",
+    "names": {
+        "child": {
+            "name": "Gregorius",
+            "surname": "Dymyd"
+        },
+        "father": {
+            "name": "Gabrielus",
+            "surname": "Dymyd"
+        },
+        "mother": {
+            "name": "Agripina",
+            "surname": "Nagorniak"
+        },
+        "maternal_grandfather": {
+            "name": "Timothei",
+            "surname": "Nagorniak"
+        },
+        "maternal_grandmother": {
+            "name": "Praxedis",
+            "surname": "Dysiuk"
+        },
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Zacharias",
+                "surname": "Diakow"
+            },
+            {
+                "name": "Euphemia",
+                "surname": "Szczyrbatjuszka"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Justina",
+            "surname": "Dacwianka"
+        },
+        "other_people": [
+            {
+                "name": "Joannes",
+                "surname": "Raykowski"
+            }
+        ]
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puer",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": "agricola",
+        "midwife_status": null
+    },
+    "transcription": {
+        "annus": "1855",
+        "mensis": "Augusti",
+        "dies_nativitatis": "28",
+        "dies_baptismi": "28",
+        "numerus_domus": "18",
+        "nomen_baptisati": "Gregorius",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puer]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Gabrielus Dymyd Agripina Timothei Nagorniak et Praxedis Dysiuk filia",
+        "parentes_conditio": "agricola agricola",
+        "patrini_nomen": "Zacharias Diakow Euphemia Szczyrbatjuszka",
+        "patrini_conditio": "agricola uxor agricolae",
+        "notae": "Obstetrix Justina Dacwianka"
+    }
+}

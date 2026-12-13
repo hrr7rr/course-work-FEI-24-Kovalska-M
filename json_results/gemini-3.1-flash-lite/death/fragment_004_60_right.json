@@ -1,0 +1,51 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1854-03-25",
+        "burial": "1854-03-27"
+    },
+    "house_number": "18",
+    "names": {
+        "deceased": {
+            "name": "Nicolaus",
+            "surname": "Romanycz"
+        },
+        "father": {
+            "name": "Timothei",
+            "surname": "Romanycz"
+        },
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": null,
+            "months": null,
+            "days": null
+        },
+        "sexus": "Masc.",
+        "religio": "Catholica",
+        "occupation": "agricola",
+        "social_status": null,
+        "origin": "Tety Mowe",
+        "cause_of_death": "samora ordinaria",
+        "father_occupation": null,
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "1854",
+        "death_mensis": "marti",
+        "dies_mortis": "25",
+        "dies_burial": "27",
+        "numerus_domus": "18",
+        "nomen_mortui": "Nicolaus Timothei Romanycz filius agricola Tety Mowe",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Masc.]",
+        "dies_vitae": null,
+        "morbus_et_qualitas_mortis": "samora ordinaria"
+    }
+}

@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1855-11-11"
+    },
+    "house_number": {
+        "shared_number": null,
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Wdalbertus",
+            "surname": "Motrycki"
+        },
+        "bride": {
+            "name": "Motria",
+            "surname": "Filipszyn"
+        },
+        "groom_father": {
+            "name": "Gregori",
+            "surname": "Motrycki"
+        },
+        "groom_mother": {
+            "name": "Maria",
+            "surname": "Kowal"
+        },
+        "bride_father": {
+            "name": "Stephani",
+            "surname": "Filipszyn"
+        },
+        "bride_mother": null,
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Georgius",
+                "surname": "Buraczkowski"
+            },
+            {
+                "name": "Elias",
+                "surname": "Mikituski"
+            }
+        ],
+        "priest": {
+            "name": "Joannes",
+            "surname": "Rajkowski"
+        },
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 30,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": null,
+            "origin": null
+        },
+        "bride": {
+            "age": 19,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": null,
+            "bride_previous_spouse_occupation": null,
+            "origin": null
+        },
+        "witnesses_occupation": "agricolae",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1855",
+        "mensis": "Novemb.",
+        "dies_copulationis": "11",
+        "numerus_domus": "12.",
+        "sponsus": "Wdalbertus filius Gregori Motryckii et Mariae Kowal cum Wagiczola rum a Nattwabra.",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "30",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Motria filia Stephani Filipszen a Prandis Krapowat agricolarum a No Kwasza",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "19",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Georgius Buraczkowski Elias Mikituski",
+        "testes_conditio": "agricolae"
+    }
+}

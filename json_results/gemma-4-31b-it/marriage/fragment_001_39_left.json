@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1851-11-09"
+    },
+    "house_number": {
+        "shared_number": "45",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Lucas",
+            "surname": "Pasickylo"
+        },
+        "bride": {
+            "name": "Eva",
+            "surname": "Popadycz"
+        },
+        "groom_father": {
+            "name": "Lucas",
+            "surname": "Pasickylo"
+        },
+        "groom_mother": {
+            "name": "Catharina",
+            "surname": "Pasickylo"
+        },
+        "bride_father": {
+            "name": "Simon",
+            "surname": "Popadycz"
+        },
+        "bride_mother": {
+            "name": "Maria",
+            "surname": "Popadycz"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Petrus",
+                "surname": "Jarowski"
+            },
+            {
+                "name": "Damianus",
+                "surname": "Bojaunk"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "21",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricola",
+            "origin": "Popowce"
+        },
+        "bride": {
+            "age": "18",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricola",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nakwasza"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "Novemb",
+        "dies_copulationis": "9",
+        "numerus_domus": "45",
+        "sponsus": "Lucas filius Lucæ et Catharind Pasickylo agricolarum e Popowce",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "21",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Eva filia Simonis et Mariæ Popadycz agricolarum e Nakwasza",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "18",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Petrus Jarowski Damianus Bojaunk",
+        "testes_conditio": "agricola"
+    }
+}

@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1852-10-24"
+    },
+    "house_number": {
+        "shared_number": "51",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Gabrielus",
+            "surname": "Budachow"
+        },
+        "bride": {
+            "name": "Lucia",
+            "surname": "Melnikiniæ"
+        },
+        "groom_father": {
+            "name": "Joannis",
+            "surname": "Budachow"
+        },
+        "groom_mother": {
+            "name": "Annae",
+            "surname": "Budachow"
+        },
+        "bride_father": {
+            "name": "Stephani",
+            "surname": "Melnikiniæ"
+        },
+        "bride_mother": {
+            "name": "Mariæ",
+            "surname": "Melnikiniæ"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Paulus",
+                "surname": "Srodzypon"
+            },
+            {
+                "name": "Nicolaus",
+                "surname": "Melnikiniæ"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "25",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "origin": "Nathrowa"
+        },
+        "bride": {
+            "age": "22",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nathrowa"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1852",
+        "mensis": "Octobri",
+        "dies_copulationis": "24",
+        "numerus_domus": "51",
+        "sponsus": "Gabrielus filius Joannis et Annae Budachow agricolarum a Nathrowa",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "25",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Lucia filia Stephani et Mariæ rid. Melnikiniæ agricolarum a Nathrowa",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "22",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Paulus Srodzypon Nicolaus Melnikiniæ",
+        "testes_conditio": "agricola &"
+    }
+}

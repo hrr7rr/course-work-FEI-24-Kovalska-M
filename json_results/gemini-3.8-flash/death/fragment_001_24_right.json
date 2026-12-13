@@ -1,0 +1,51 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1849-03-11",
+        "burial": "1849-03-13"
+    },
+    "house_number": "17",
+    "names": {
+        "deceased": {
+            "name": "Basilius",
+            "surname": "Czornobaj"
+        },
+        "father": {
+            "name": "Pantaleonis",
+            "surname": "Czornobaj"
+        },
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": 1,
+            "months": null,
+            "days": null
+        },
+        "sexus": "Masc.",
+        "religio": "Catholica",
+        "occupation": null,
+        "social_status": null,
+        "origin": "Nakwasza",
+        "cause_of_death": "Tussi",
+        "father_occupation": "agricolae",
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "1849",
+        "death_mensis": "Martii",
+        "dies_mortis": "11",
+        "dies_burial": "13",
+        "numerus_domus": "17.",
+        "nomen_mortui": "Basilius Pantaleonis Czornobaj filius agricolae e Nakwasza.",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Masc.]",
+        "dies_vitae": "1. anni.",
+        "morbus_et_qualitas_mortis": "Tussi"
+    }
+}

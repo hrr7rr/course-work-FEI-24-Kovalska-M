@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1849-11-11"
+    },
+    "house_number": {
+        "shared_number": "28",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Stephanus",
+            "surname": "Jutt"
+        },
+        "bride": {
+            "name": "Praseda",
+            "surname": "Magdycz"
+        },
+        "groom_father": {
+            "name": "Michaelis",
+            "surname": "Jutt"
+        },
+        "groom_mother": {
+            "name": "Annæ",
+            "surname": "Jutt"
+        },
+        "bride_father": {
+            "name": "Jacobi",
+            "surname": "Magdycz"
+        },
+        "bride_mother": {
+            "name": "Evae",
+            "surname": "Magdycz"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Paulus",
+                "surname": "Sreczys"
+            },
+            {
+                "name": "Joannes",
+                "surname": "Solnor"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "29",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricola",
+            "origin": "Nakwasna"
+        },
+        "bride": {
+            "age": "18",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricola",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nakwasna"
+        },
+        "witnesses_occupation": "agricola agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Novembri",
+        "dies_copulationis": "11",
+        "numerus_domus": "28",
+        "sponsus": "Stephanus h. n. Jutt filius Michaelis et annæ Jutt agricolarum e Nakwasna",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "29",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Praseda filia h. n. jacobi et Evae Magdycz agricolarum e Nakwasna",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "18",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Paulus Sreczys Joannes Solnor",
+        "testes_conditio": "agricola agricola"
+    }
+}

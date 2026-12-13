@@ -1,0 +1,70 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1853-03-31",
+        "baptism": "1853-03-31"
+    },
+    "house_number": "16",
+    "names": {
+        "child": {
+            "name": "Alexius",
+            "surname": "Mielnik"
+        },
+        "father": {
+            "name": "Pantaleon",
+            "surname": "Mielnik"
+        },
+        "mother": {
+            "name": "Julia",
+            "surname": "Buzynski"
+        },
+        "maternal_grandfather": {
+            "name": "Georgii",
+            "surname": "Buzynski"
+        },
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Joannes",
+                "surname": "Fedorkowicz"
+            },
+            {
+                "name": "Anna",
+                "surname": "Melnitiuk"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Justina",
+            "surname": "Derewianka"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puer",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": "agricola",
+        "midwife_status": null
+    },
+    "transcription": {
+        "annus": "1853",
+        "mensis": "martii",
+        "dies_nativitatis": "31",
+        "dies_baptismi": "31",
+        "numerus_domus": "16.",
+        "nomen_baptisati": "Alexius",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puer]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Pantaleon Mielnik Julia Georgii Buzynski filia",
+        "parentes_conditio": "agricola agricola",
+        "patrini_nomen": "Joannes Fedorkowicz Anna Melnitiuk uxor",
+        "patrini_conditio": "agricola agricola",
+        "notae": "Obstetrix Justina Derewianka"
+    }
+}

@@ -1,0 +1,67 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1850-02-16",
+        "baptism": "1850-02-16"
+    },
+    "house_number": "142",
+    "names": {
+        "child": {
+            "name": "Maria",
+            "surname": "Sczyrba"
+        },
+        "father": {
+            "name": "Demytrins",
+            "surname": "Sczyrba"
+        },
+        "mother": {
+            "name": "Euphrosinia",
+            "surname": "Nagorniak"
+        },
+        "maternal_grandfather": null,
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Timotheus",
+                "surname": "Bartyka"
+            },
+            {
+                "name": "Agripina",
+                "surname": "Dymyd"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Xenia",
+            "surname": "Sawetycha"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puella",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": "agricola",
+        "mother_family_occupation": null,
+        "midwife_status": "non aprobata"
+    },
+    "transcription": {
+        "annus": "1850",
+        "mensis": "Februa",
+        "dies_nativitatis": "16",
+        "dies_baptismi": "16",
+        "numerus_domus": "142",
+        "nomen_baptisati": "Maria",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puella]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Demytrins Sczyrba Euphrosinia Timothei Nagorniak",
+        "parentes_conditio": "agricola agricola",
+        "patrini_nomen": "Timotheus Bartyka Agripina Dymyd",
+        "patrini_conditio": "agricola agricola",
+        "notae": "Obstetrix non aprobata Xenia Sawetycha"
+    }
+}

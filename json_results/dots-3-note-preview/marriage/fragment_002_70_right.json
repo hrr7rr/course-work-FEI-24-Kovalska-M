@@ -1,0 +1,91 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1855-05-27"
+    },
+    "house_number": {
+        "shared_number": "6",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Basilins",
+            "surname": null
+        },
+        "bride": {
+            "name": "Eva",
+            "surname": null
+        },
+        "groom_father": {
+            "name": "Timothei",
+            "surname": null
+        },
+        "groom_mother": {
+            "name": "Praxedae",
+            "surname": null
+        },
+        "bride_father": {
+            "name": "Pauli",
+            "surname": null
+        },
+        "bride_mother": {
+            "name": "Mariae",
+            "surname": null
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Jacobus",
+                "surname": "Kornialski"
+            },
+            {
+                "name": "Romanus",
+                "surname": "Dymyda"
+            }
+        ],
+        "priest": {
+            "name": "Joannes",
+            "surname": "Kajkowski"
+        },
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 18,
+            "religion": "Catolica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": null,
+            "origin": "Tytkowce"
+        },
+        "bride": {
+            "age": 21,
+            "religion": "Catolica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": null,
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nallowa"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": "parochus in Nalnow"
+    },
+    "transcription": {
+        "annus": "1855",
+        "mensis": "majus",
+        "dies_copulationis": "27",
+        "numerus_domus": "6",
+        "sponsus": "Basilins filius Timothei et Praxedae natae Gorniak colatorum e Tytkowce",
+        "religio_sponsus": "1 [Catolica]",
+        "aetas_sponsus": "1. 18.",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Eva filia Pauli et Mariae Kornia agricola rum e Nallowa",
+        "religio_sponsa": "1 [Catolica]",
+        "aetas_sponsa": "1. 21.",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Jacobus Kornialski Romanus Dymyda",
+        "testes_conditio": "agricola"
+    }
+}

@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1854-11-12"
+    },
+    "house_number": {
+        "shared_number": "3",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Gregorius",
+            "surname": "Derewianka"
+        },
+        "bride": {
+            "name": "Euphrosina",
+            "surname": "Suka"
+        },
+        "groom_father": {
+            "name": "Onophry",
+            "surname": "Derewianka"
+        },
+        "groom_mother": {
+            "name": "Justina",
+            "surname": "Derewianka"
+        },
+        "bride_father": {
+            "name": "Michael",
+            "surname": "Suka"
+        },
+        "bride_mother": {
+            "name": "Juliana",
+            "surname": "Suka"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Theodorus",
+                "surname": "Derkadowicz"
+            },
+            {
+                "name": "Jacobus",
+                "surname": "Gromiaka"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "20",
+            "religion": "Catolica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricola",
+            "origin": "Tetylkowce"
+        },
+        "bride": {
+            "age": "20",
+            "religion": "Catolica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricola",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nakwasza"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1854",
+        "mensis": "Novembris",
+        "dies_copulationis": "12",
+        "numerus_domus": "3",
+        "sponsus": "Gregorius filius Onophrii Et Justini & Derewianka agricolarum e Tetylkowce",
+        "religio_sponsus": "1 [Catolica]",
+        "aetas_sponsus": "20",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Euphrosina filia Michaelis et Julianae Suka agricolarum e Nakwasza",
+        "religio_sponsa": "1 [Catolica]",
+        "aetas_sponsa": "20",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Theodorus Derkadowicz Jacobus Gromiaka",
+        "testes_conditio": "agricola"
+    }
+}

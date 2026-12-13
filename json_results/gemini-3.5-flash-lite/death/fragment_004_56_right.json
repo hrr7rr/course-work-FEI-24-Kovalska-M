@@ -1,0 +1,51 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1854-02-04",
+        "burial": "1854-02-06"
+    },
+    "house_number": "48",
+    "names": {
+        "deceased": {
+            "name": "Eva",
+            "surname": "Tusk"
+        },
+        "father": {
+            "name": "Luca",
+            "surname": "Tusk"
+        },
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": null,
+            "months": null,
+            "days": null
+        },
+        "sexus": "Foemina",
+        "religio": "Catholica",
+        "occupation": "agricola",
+        "social_status": null,
+        "origin": "Nakwassa",
+        "cause_of_death": "fluxus ordinaria",
+        "father_occupation": null,
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "1854",
+        "death_mensis": "Februarii",
+        "dies_mortis": "4",
+        "dies_burial": "6",
+        "numerus_domus": "48",
+        "nomen_mortui": "Eva Luca Tusk filia agricola a Nakwassa",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Foemina]",
+        "dies_vitae": null,
+        "morbus_et_qualitas_mortis": "fluxus ordinaria"
+    }
+}

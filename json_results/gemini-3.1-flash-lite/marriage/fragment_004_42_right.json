@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1852-10-24"
+    },
+    "house_number": {
+        "shared_number": null,
+        "groom": "51",
+        "bride": "51"
+    },
+    "names": {
+        "groom": {
+            "name": "Gabriel",
+            "surname": "Berachol"
+        },
+        "bride": {
+            "name": "Lucia",
+            "surname": "Mekitiuk"
+        },
+        "groom_father": {
+            "name": "Joannes",
+            "surname": "Berachol"
+        },
+        "groom_mother": {
+            "name": "Anna",
+            "surname": "Berachol"
+        },
+        "bride_father": {
+            "name": "Stephanus",
+            "surname": "Mekitiuk"
+        },
+        "bride_mother": null,
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Paulus",
+                "surname": "Saczepba"
+            },
+            {
+                "name": "Nicolaus",
+                "surname": "Mekitiuk"
+            }
+        ],
+        "priest": {
+            "name": "Joannes",
+            "surname": "Kowalski"
+        },
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "25",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricola",
+            "family_occupation": null,
+            "origin": "Nakwasa"
+        },
+        "bride": {
+            "age": "22",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricolarum",
+            "family_occupation": null,
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nakwasa"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1852",
+        "mensis": "Octobri",
+        "dies_copulationis": "24",
+        "numerus_domus": "51",
+        "sponsus": "Gabriel filius Joannis et Annae Berachol agricolarum a Nakwasa",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "25",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Lucia filia Stephani Mekitiuk agricolarum a Nakwasa",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "22",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Paulus Saczepba Nicolaus Mekitiuk",
+        "testes_conditio": "agricola"
+    }
+}

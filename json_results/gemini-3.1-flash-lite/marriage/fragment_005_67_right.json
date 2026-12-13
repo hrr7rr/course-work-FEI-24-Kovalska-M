@@ -1,0 +1,91 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1855-11-11"
+    },
+    "house_number": {
+        "shared_number": null,
+        "groom": "26",
+        "bride": "26"
+    },
+    "names": {
+        "groom": {
+            "name": "Damianus",
+            "surname": "Mikitiuk"
+        },
+        "bride": {
+            "name": "Euphrozina",
+            "surname": "Romanycz"
+        },
+        "groom_father": {
+            "name": "Nicolai",
+            "surname": "Mikitiuk"
+        },
+        "groom_mother": {
+            "name": "Anna",
+            "surname": "Siomka"
+        },
+        "bride_father": {
+            "name": "Basili",
+            "surname": "Romanycz"
+        },
+        "bride_mother": {
+            "name": "Tatiana",
+            "surname": "Romanycz"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Joannes",
+                "surname": "Diaczuk"
+            },
+            {
+                "name": "Joannes",
+                "surname": "Krapowat"
+            }
+        ],
+        "priest": {
+            "name": "Joannes",
+            "surname": "Cajkowski"
+        },
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "24",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricolarum",
+            "family_occupation": null,
+            "origin": "Nathwasa"
+        },
+        "bride": {
+            "age": "18",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricolarum",
+            "family_occupation": null,
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nathwasa"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": "Parochus"
+    },
+    "transcription": {
+        "annus": "1855",
+        "mensis": "Novemb",
+        "dies_copulationis": "11",
+        "numerus_domus": "26",
+        "sponsus": "Damianus filius Nicolai Mikitiuk et Annae Siomka agricolarum e Nathwasa",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "24",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Euphrozina filia Basili Romanycz et Tatianae cruk agricolarum e Nathwasa",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "18",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Joannes Diaczuk Joannes Krapowat",
+        "testes_conditio": "agricola"
+    }
+}

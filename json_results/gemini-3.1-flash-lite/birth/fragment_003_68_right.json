@@ -1,0 +1,75 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1855-08-28",
+        "baptism": "1855-08-28"
+    },
+    "house_number": "18",
+    "names": {
+        "child": {
+            "name": "Gregorius",
+            "surname": "Nagorny"
+        },
+        "father": {
+            "name": "Gabriel",
+            "surname": "Nagorny"
+        },
+        "mother": {
+            "name": "Agripina",
+            "surname": "Nagorny"
+        },
+        "maternal_grandfather": null,
+        "maternal_grandmother": null,
+        "paternal_grandfather": {
+            "name": "Timothei",
+            "surname": "Nagorny"
+        },
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Zacharias",
+                "surname": "Dziako"
+            },
+            {
+                "name": "Euphemia",
+                "surname": "Sczyrba"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Justina",
+            "surname": "Dziwianka"
+        },
+        "other_people": [
+            {
+                "name": "Joannes",
+                "surname": "Ryjkowski"
+            }
+        ]
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puer",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": null,
+        "midwife_status": null
+    },
+    "transcription": {
+        "annus": "1855",
+        "mensis": "Augusti",
+        "dies_nativitatis": "28",
+        "dies_baptismi": "28",
+        "numerus_domus": "18",
+        "nomen_baptisati": "Gregorius",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puer]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Gabriel et Agripina Timothei Nagorny et Praxeda",
+        "parentes_conditio": "agricola",
+        "patrini_nomen": "Zacharias Dziako Euphemia Sczyrba",
+        "patrini_conditio": "agricola",
+        "notae": "Obstetrix Justina Dziwianka"
+    }
+}

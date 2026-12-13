@@ -1,0 +1,67 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1847-01-07",
+        "baptism": "1847-01-07"
+    },
+    "house_number": "11",
+    "names": {
+        "child": {
+            "name": "Basilius",
+            "surname": "Cor nobaj"
+        },
+        "father": {
+            "name": "Pantaleon",
+            "surname": "Cor nobaj"
+        },
+        "mother": {
+            "name": "Anna",
+            "surname": "Krawec"
+        },
+        "maternal_grandfather": null,
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Vicetus",
+                "surname": "Ku grabski"
+            },
+            {
+                "name": "Tec la Gregori",
+                "surname": "Batynska"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Parida",
+            "surname": "Falendyn"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puer",
+        "legitimacy": "Legitimi",
+        "father_occupation": null,
+        "mother_occupation": null,
+        "mother_family_occupation": null,
+        "midwife_status": "non approbata"
+    },
+    "transcription": {
+        "annus": "1847",
+        "mensis": "Januaria",
+        "dies_nativitatis": "7",
+        "dies_baptismi": "7 August.",
+        "numerus_domus": "11",
+        "nomen_baptisati": "Basilius",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puer]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Pantaleon Cor nobaj Domitiae Absiiae Anna Krawec filia",
+        "parentes_conditio": "agricola H de Tylkowce",
+        "patrini_nomen": "Vicetus Ku grabski Tec la Gregori Batynska wa",
+        "patrini_conditio": "agricola",
+        "notae": "Obstetrix non approbata Parida Falendyn"
+    }
+}

@@ -1,0 +1,70 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1853-12-03",
+        "baptism": "1853-12-03"
+    },
+    "house_number": "8.",
+    "names": {
+        "child": {
+            "name": "Catharina",
+            "surname": "Horoniak"
+        },
+        "father": {
+            "name": "Jacobus",
+            "surname": "Horoniak"
+        },
+        "mother": {
+            "name": "Melania",
+            "surname": "Nagorniak"
+        },
+        "maternal_grandfather": {
+            "name": "Timothei",
+            "surname": "Nagorniak"
+        },
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Theodorus",
+                "surname": "Derkacz"
+            },
+            {
+                "name": "Euphemia",
+                "surname": "Szczyrba"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Justina",
+            "surname": "Derwianka"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puella",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": "agricola",
+        "midwife_status": null
+    },
+    "transcription": {
+        "annus": "1853",
+        "mensis": "Decemb",
+        "dies_nativitatis": "3",
+        "dies_baptismi": "3",
+        "numerus_domus": "8.",
+        "nomen_baptisati": "Catharina",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puella]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Jacobus Horoniak Melania Timothei Nagorniak filia",
+        "parentes_conditio": "agricola agricola",
+        "patrini_nomen": "Theodorus Derkacz Euphemia Szczyrba uxor",
+        "patrini_conditio": "agricola agricola",
+        "notae": "Obstetrix Justina Derwianka"
+    }
+}

@@ -1,0 +1,85 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1852-10-24"
+    },
+    "house_number": {
+        "shared_number": "51",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Gabrielius",
+            "surname": "Burachow"
+        },
+        "bride": {
+            "name": "Lucia",
+            "surname": "Mettitiu"
+        },
+        "groom_father": {
+            "name": "Joannes",
+            "surname": "Burachow"
+        },
+        "groom_mother": {
+            "name": "Anna",
+            "surname": "Burachow"
+        },
+        "bride_father": {
+            "name": "Stephanus",
+            "surname": "Mettitiu"
+        },
+        "bride_mother": null,
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Paulus",
+                "surname": "Szczyrba"
+            },
+            {
+                "name": "Nicolaus",
+                "surname": "Mettitiuk"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 25,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricola",
+            "family_occupation": null,
+            "origin": "Nathow"
+        },
+        "bride": {
+            "age": 22,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricola",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nathowa"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1852",
+        "mensis": "Octobr",
+        "dies_copulationis": "24",
+        "numerus_domus": "51",
+        "sponsus": "Gabrielius filius Joannis et Annae Burachow agricola cum a Nathow ra",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "25",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Lucia filia Stephani Mettitiu vid Mettitiu agricolarum a Nathowa ra",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "22",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Paulus Szczyrba Nicolaus Mettitiuk",
+        "testes_conditio": "agricola 18"
+    }
+}

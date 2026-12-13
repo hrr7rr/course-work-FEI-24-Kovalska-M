@@ -1,0 +1,70 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1849-11-27",
+        "baptism": "1849-11-27"
+    },
+    "house_number": "8",
+    "names": {
+        "child": {
+            "name": "Julia",
+            "surname": "Cor"
+        },
+        "father": {
+            "name": "Jacobus",
+            "surname": "Cor"
+        },
+        "mother": {
+            "name": "Praxeda",
+            "surname": "Nagorska"
+        },
+        "maternal_grandfather": {
+            "name": null,
+            "surname": "Nagorski"
+        },
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Onuphrius",
+                "surname": null
+            },
+            {
+                "name": "Euphrosyna",
+                "surname": null
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Julia",
+            "surname": "Stasiuk"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puella",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": "agricola",
+        "midwife_status": "non aprob."
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Novem",
+        "dies_nativitatis": "27",
+        "dies_baptismi": "27",
+        "numerus_domus": "8",
+        "nomen_baptisati": "Julia",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puella]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Jacobus Cor Melania Timothei Praxeda Nagorska filia",
+        "parentes_conditio": "agricola agricola",
+        "patrini_nomen": "Onuphrius Durevianthus Euphrosyna Szerybax",
+        "patrini_conditio": "agricola agricola",
+        "notae": "Obstetrix non aprob. Julia Stasiuk"
+    }
+}

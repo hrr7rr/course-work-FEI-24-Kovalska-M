@@ -1,0 +1,51 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1852-12-15",
+        "burial": "1852-12-17"
+    },
+    "house_number": "22",
+    "names": {
+        "deceased": {
+            "name": "Tellagiu",
+            "surname": "Butynski"
+        },
+        "father": {
+            "name": "Santo",
+            "surname": "Butynski"
+        },
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": 19,
+            "months": null,
+            "days": null
+        },
+        "sexus": "Femina",
+        "religio": "Catholica",
+        "occupation": null,
+        "social_status": null,
+        "origin": null,
+        "cause_of_death": "ordinaria",
+        "father_occupation": "agricola",
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "18 52",
+        "death_mensis": "Decemb",
+        "dies_mortis": "15",
+        "dies_burial": "17",
+        "numerus_domus": "22",
+        "nomen_mortui": "Tellagiu filia Santo kom's Butynskia agricolae de T",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Femina]",
+        "dies_vitae": "19 annus",
+        "morbus_et_qualitas_mortis": "ordinaria"
+    }
+}

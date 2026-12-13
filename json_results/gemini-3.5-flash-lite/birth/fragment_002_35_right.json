@@ -1,0 +1,79 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1851-01-05",
+        "baptism": "1851-01-05"
+    },
+    "house_number": "4",
+    "names": {
+        "child": {
+            "name": "Anna",
+            "surname": "Szymerski"
+        },
+        "father": {
+            "name": "Paulus",
+            "surname": "Szymerski"
+        },
+        "mother": {
+            "name": "Maria",
+            "surname": "Dengusińska"
+        },
+        "maternal_grandfather": {
+            "name": null,
+            "surname": null
+        },
+        "maternal_grandmother": {
+            "name": null,
+            "surname": null
+        },
+        "paternal_grandfather": {
+            "name": null,
+            "surname": null
+        },
+        "paternal_grandmother": {
+            "name": null,
+            "surname": null
+        },
+        "godparents": [
+            {
+                "name": "Simeon",
+                "surname": "Skielbielski"
+            },
+            {
+                "name": "Barbara",
+                "surname": "Dengusińska"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Agrippina",
+            "surname": "Paproč"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puella",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": "agricola",
+        "mother_family_occupation": null,
+        "midwife_status": "non approb."
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "Januar.",
+        "dies_nativitatis": "5",
+        "dies_baptismi": "5",
+        "numerus_domus": "4",
+        "nomen_baptisati": "Anna",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puella]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Paulus Szymerski Maria Anna Dencusae filia",
+        "parentes_conditio": "agricola agricola",
+        "patrini_nomen": "Simeon Skielbielski Barbara Dengusińska uxor",
+        "patrini_conditio": "agricola agricola",
+        "notae": "Obstetrix non approb. Agrippina Paproč"
+    }
+}

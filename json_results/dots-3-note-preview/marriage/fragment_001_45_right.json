@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1852-11-20"
+    },
+    "house_number": {
+        "shared_number": "23",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Stephanus",
+            "surname": "Bułynski"
+        },
+        "bride": {
+            "name": "Eva",
+            "surname": "Osta pełuk"
+        },
+        "groom_father": {
+            "name": "Gregori",
+            "surname": "Bułynski"
+        },
+        "groom_mother": {
+            "name": "Tecla",
+            "surname": "Bułynski"
+        },
+        "bride_father": {
+            "name": "Theodori",
+            "surname": "Osta pełuk"
+        },
+        "bride_mother": {
+            "name": "Pelagia",
+            "surname": "Osta pełuk"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Euphrius",
+                "surname": null
+            },
+            {
+                "name": "Stephanus",
+                "surname": "Metry K+)"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "22",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricola",
+            "family_occupation": null,
+            "origin": "Syłkowce"
+        },
+        "bride": {
+            "age": "18",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricola",
+            "family_occupation": null,
+            "bride_previous_spouse_occupation": null,
+            "origin": "tełkowce"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1852",
+        "mensis": "Novembri",
+        "dies_copulationis": "20",
+        "numerus_domus": "23",
+        "sponsus": "Stephanus filius Gregori et Tecla Bułynski agri colarum a Nath: Syłkowce",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "22",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Eva filia Theodori et Pelagia Osta pełuk agri colarum a tełkowce",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "18",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Euphrius Stephanus Metry K+)",
+        "testes_conditio": "agricola"
+    }
+}

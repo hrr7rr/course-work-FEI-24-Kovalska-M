@@ -1,0 +1,70 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1850-02-16",
+        "baptism": "1850-02-16"
+    },
+    "house_number": "142",
+    "names": {
+        "child": {
+            "name": "Maria",
+            "surname": "Szczypka"
+        },
+        "father": {
+            "name": "Demytrius",
+            "surname": "Szczypka"
+        },
+        "mother": {
+            "name": "Euphemia",
+            "surname": "Nagorniak"
+        },
+        "maternal_grandfather": {
+            "name": "Timothey",
+            "surname": "Nagorniak"
+        },
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Timotheus",
+                "surname": "Bartzka"
+            },
+            {
+                "name": "Agripina",
+                "surname": "Dymyta"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Anna",
+            "surname": "Serwetycha"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puella",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": "agricola",
+        "midwife_status": "non approbata"
+    },
+    "transcription": {
+        "annus": "18 50",
+        "mensis": "Februarius",
+        "dies_nativitatis": "16 Februa 850",
+        "dies_baptismi": "16",
+        "numerus_domus": "142",
+        "nomen_baptisati": "Maria",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puella]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Demytrius Szczypka Euphemia Timothey Nagorniak filia agricola",
+        "parentes_conditio": "agricola",
+        "patrini_nomen": "Timotheus Bartzka Agripina Dymyta ux",
+        "patrini_conditio": "agricola agricola",
+        "notae": "Obstetric non approbata Anna Serwetycha"
+    }
+}

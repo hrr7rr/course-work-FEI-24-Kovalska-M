@@ -1,0 +1,91 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1855-11-11"
+    },
+    "house_number": {
+        "shared_number": "12",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Walbertus",
+            "surname": "mokrajeczki"
+        },
+        "bride": {
+            "name": "Motra",
+            "surname": "Filipiszen"
+        },
+        "groom_father": {
+            "name": "Gregori",
+            "surname": "mokrajeczki"
+        },
+        "groom_mother": {
+            "name": "mariae",
+            "surname": "Kowalczuk"
+        },
+        "bride_father": {
+            "name": "Hephani",
+            "surname": "Filipiszen"
+        },
+        "bride_mother": {
+            "name": "Placidia",
+            "surname": "zrapowatt"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Georgius",
+                "surname": "Buraczokowski"
+            },
+            {
+                "name": "Elias",
+                "surname": "Mikitukowski"
+            }
+        ],
+        "priest": {
+            "name": "Joannes",
+            "surname": "Rajkowskio"
+        },
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "30",
+            "religion": "Catolica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricola",
+            "origin": "Nakwasza"
+        },
+        "bride": {
+            "age": "19",
+            "religion": "Catolica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricola",
+            "bride_previous_spouse_occupation": null,
+            "origin": "No Kwassa"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": "Parochus"
+    },
+    "transcription": {
+        "annus": "1855",
+        "mensis": "Novembris",
+        "dies_copulationis": "11",
+        "numerus_domus": "12",
+        "sponsus": "Walbertus filius Gregori mokrajeczki et mariae Kowalczuk agricolarum a Nakwasza",
+        "religio_sponsus": "1 [Catolica]",
+        "aetas_sponsus": "30",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Motra filia Hephani Filipiszen et Placidia zrapowatt agricolarum a No Kwassa",
+        "religio_sponsa": "1 [Catolica]",
+        "aetas_sponsa": "19",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Georgius Buraczokowski Elias Mikitukowski",
+        "testes_conditio": "agricola"
+    }
+}

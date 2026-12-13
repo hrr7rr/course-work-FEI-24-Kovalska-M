@@ -1,0 +1,79 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1847-08-07",
+        "baptism": "1847-08-11"
+    },
+    "house_number": "11",
+    "names": {
+        "child": {
+            "name": "Basilius",
+            "surname": "Gornobaj"
+        },
+        "father": {
+            "name": "Pantaleon",
+            "surname": "Gornobaj"
+        },
+        "mother": {
+            "name": "Anna",
+            "surname": "Krawech"
+        },
+        "maternal_grandfather": {
+            "name": null,
+            "surname": null
+        },
+        "maternal_grandmother": {
+            "name": null,
+            "surname": null
+        },
+        "paternal_grandfather": {
+            "name": null,
+            "surname": null
+        },
+        "paternal_grandmother": {
+            "name": null,
+            "surname": null
+        },
+        "godparents": [
+            {
+                "name": "Nicetas",
+                "surname": "Krupski"
+            },
+            {
+                "name": "Gregorius",
+                "surname": "Butynski"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Praskeda",
+            "surname": "Falendyn"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puer",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": null,
+        "midwife_status": "non aprobata"
+    },
+    "transcription": {
+        "annus": "1847",
+        "mensis": "Augusti",
+        "dies_nativitatis": "7",
+        "dies_baptismi": "11",
+        "numerus_domus": "11",
+        "nomen_baptisati": "Basilius",
+        "religio": "1",
+        "sexus": "1",
+        "thori": "Legitimi",
+        "parentes_nomen": "Pantaleon Gornobaj Domica alibi et anna krawec filia",
+        "parentes_conditio": "agricola de Tetylkowce",
+        "patrini_nomen": "Nicetas Krupski Tec la Gregorii Butynski ux",
+        "patrini_conditio": "agricola agricola",
+        "notae": "Obstetrix non aprobata Praskeda Falendyn"
+    }
+}

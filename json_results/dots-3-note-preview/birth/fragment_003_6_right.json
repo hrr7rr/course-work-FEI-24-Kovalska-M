@@ -1,0 +1,67 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1847-01-14",
+        "baptism": "1847-01-14"
+    },
+    "house_number": "30",
+    "names": {
+        "child": {
+            "name": "Maria",
+            "surname": "Metnyk"
+        },
+        "father": {
+            "name": "Stephanus",
+            "surname": "Metnyk"
+        },
+        "mother": {
+            "name": "Maria",
+            "surname": "Nahorska"
+        },
+        "maternal_grandfather": null,
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Georgius",
+                "surname": "Butynski"
+            },
+            {
+                "name": "Melania",
+                "surname": "Mehirdick"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Praxedes",
+            "surname": "Talendyena"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puella",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": "agricola",
+        "midwife_status": null
+    },
+    "transcription": {
+        "annus": "1847",
+        "mensis": "Januarius",
+        "dies_nativitatis": "14 Junii",
+        "dies_baptismi": "14",
+        "numerus_domus": "30",
+        "nomen_baptisati": "Maria",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puella]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Stephanus Metnyk et Maria Thimothaea Praxedes Nahorska filia",
+        "parentes_conditio": "agricola agricola",
+        "patrini_nomen": "Georgius Butynski Melania Leonis Mehirdick exor",
+        "patrini_conditio": "agricola de Tetylkowce",
+        "notae": "Obstetrix Praxedes Talendyena"
+    }
+}

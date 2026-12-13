@@ -1,0 +1,81 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1849-01-28",
+        "baptism": "1849-01-28"
+    },
+    "house_number": "1",
+    "names": {
+        "child": {
+            "name": "Parasceva",
+            "surname": "Symyd"
+        },
+        "father": {
+            "name": "Gabriel",
+            "surname": "Symyd"
+        },
+        "mother": {
+            "name": "Horpyna",
+            "surname": "Tytyl"
+        },
+        "maternal_grandfather": {
+            "name": "Thimothei",
+            "surname": "Tytyl"
+        },
+        "maternal_grandmother": {
+            "name": "Parascevi",
+            "surname": "Tytyl"
+        },
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Pantaleon",
+                "surname": "Gornobaj"
+            },
+            {
+                "name": "Chymoba",
+                "surname": null
+            },
+            {
+                "name": "Stephanus",
+                "surname": "Kred"
+            },
+            {
+                "name": "Melania",
+                "surname": "Kiediuk"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Rosalia",
+            "surname": "Riombra"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puella",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": "rustici",
+        "midwife_status": "m ap."
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Januarias",
+        "dies_nativitatis": "28",
+        "dies_baptismi": "28",
+        "numerus_domus": "1",
+        "nomen_baptisati": "Parasceva",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puella]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Gabriel Symyd pater Horpyna na filia Thimothei Tytyl et Parascevi de Sysrluk na hierniak rusticorum Ruttenu tynium Tytylowicensium mater",
+        "parentes_conditio": "agricola de Tytylowce",
+        "patrini_nomen": "Pantaleon Gornobaj Chymoba Stephanus Kred Melania Kiediuk",
+        "patrini_conditio": "omnes rustici Tytylowce",
+        "notae": "Obstetrix Rosalia Riombra m ap."
+    }
+}

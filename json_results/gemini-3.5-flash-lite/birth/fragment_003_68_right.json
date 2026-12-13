@@ -1,0 +1,78 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1855-08-28",
+        "baptism": "1855-08-28"
+    },
+    "house_number": "18",
+    "names": {
+        "child": {
+            "name": "Gregorius",
+            "surname": "Dynduk"
+        },
+        "father": {
+            "name": "Gabriel",
+            "surname": "Dynduk"
+        },
+        "mother": {
+            "name": "Agripsina",
+            "surname": "Dynduk"
+        },
+        "maternal_grandfather": {
+            "name": "Timothei",
+            "surname": "Nagorniak"
+        },
+        "maternal_grandmother": {
+            "name": "Praxeda",
+            "surname": "Nagorniak"
+        },
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Zacharias",
+                "surname": "Dziubak"
+            },
+            {
+                "name": "Euphemia",
+                "surname": "Skrzybut"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Justina",
+            "surname": "Feciwianka"
+        },
+        "other_people": [
+            {
+                "name": "Joannes",
+                "surname": "Rujkowski"
+            }
+        ]
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puer",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": "agricolae",
+        "midwife_status": null
+    },
+    "transcription": {
+        "annus": "1855",
+        "mensis": "Augusti",
+        "dies_nativitatis": "28",
+        "dies_baptismi": "28",
+        "numerus_domus": "18",
+        "nomen_baptisati": "Gregorius",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puer]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Gabriel et myd Agripsina Timothei Nagorniak Wet Praxeda Dynduk filia",
+        "parentes_conditio": "agricola agricolae",
+        "patrini_nomen": "Zacharias Dziubak Euphemia Skrzybut",
+        "patrini_conditio": "agricola agricola",
+        "notae": "Obstetrix Justina Feciwianka"
+    }
+}

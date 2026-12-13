@@ -1,0 +1,70 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1851-06-25",
+        "baptism": "1851-06-25"
+    },
+    "house_number": "8",
+    "names": {
+        "child": {
+            "name": "Joannes",
+            "surname": "Korn"
+        },
+        "father": {
+            "name": "Jacobus",
+            "surname": "Korn"
+        },
+        "mother": {
+            "name": "Melania",
+            "surname": "Nagorska"
+        },
+        "maternal_grandfather": {
+            "name": "Timotheus",
+            "surname": "Nagorski"
+        },
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Onophrius",
+                "surname": "Derevianko"
+            },
+            {
+                "name": "Iulia",
+                "surname": "Melnyk"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": null,
+            "surname": "Derevianka"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puer",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": "agricola",
+        "midwife_status": "non approb. Jure"
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "Junius",
+        "dies_nativitatis": "25",
+        "dies_baptismi": "25",
+        "numerus_domus": "8",
+        "nomen_baptisati": "Joannes",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puer]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Jacobus Korn et Melania Timothei Nagorska filia",
+        "parentes_conditio": "agricola agricola",
+        "patrini_nomen": "Onophrius Derevianko Iulia Melnyk uxor",
+        "patrini_conditio": "agricola agricola",
+        "notae": "Obstetrix non approb. Jure Derevianka"
+    }
+}

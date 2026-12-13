@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1849-11-08"
+    },
+    "house_number": {
+        "shared_number": "4",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Paulus",
+            "surname": "Gabriclszt"
+        },
+        "bride": {
+            "name": "Aheaphia",
+            "surname": "Magynczuk"
+        },
+        "groom_father": {
+            "name": "Gabriel",
+            "surname": "Gabriclszt"
+        },
+        "groom_mother": {
+            "name": "Anna",
+            "surname": "Gabriclszt"
+        },
+        "bride_father": {
+            "name": "Andreas",
+            "surname": "Magynczuk"
+        },
+        "bride_mother": {
+            "name": "Maria",
+            "surname": "Magynczuk"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Joannes",
+                "surname": "Fedorkow"
+            },
+            {
+                "name": "Petrus",
+                "surname": "Maxymczuk"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "20",
+            "religion": null,
+            "marital_status": "Caelebs",
+            "occupation": "agricola",
+            "family_occupation": null,
+            "origin": "Tetylkowce"
+        },
+        "bride": {
+            "age": "16",
+            "religion": null,
+            "marital_status": "Caelebs",
+            "occupation": "agricola",
+            "family_occupation": null,
+            "bride_previous_spouse_occupation": null,
+            "origin": "Tetylkowce"
+        },
+        "witnesses_occupation": "agricola agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Novembr.",
+        "dies_copulationis": "8",
+        "numerus_domus": "4",
+        "sponsus": "Paulus filius Gabrielis et Annae Melnyk agricolae sum e Tetylkowce In praesentia testium suprascriptorum Parentes sponsorum minorum in matrimonium consenserunt. Haurynko melnyk",
+        "religio_sponsus": null,
+        "aetas_sponsus": "20",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Aheaphia filia Andreae et Mariae Magymczuk agricolae sum e Tetylkowce",
+        "religio_sponsa": null,
+        "aetas_sponsa": "16",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Joannes Fedorkow+ Petrus Maxymczuk+",
+        "testes_conditio": "agricola agricola Andruich Maxymczuk+"
+    }
+}

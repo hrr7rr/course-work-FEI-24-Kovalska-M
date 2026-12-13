@@ -1,0 +1,91 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1855-11-11"
+    },
+    "house_number": {
+        "shared_number": null,
+        "groom": "14",
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Adalbertus",
+            "surname": "Mokraycki"
+        },
+        "bride": {
+            "name": "Maria",
+            "surname": "Filiaszen"
+        },
+        "groom_father": {
+            "name": "Gregori",
+            "surname": "Mokraycki"
+        },
+        "groom_mother": {
+            "name": "Maria",
+            "surname": "Kowal"
+        },
+        "bride_father": {
+            "name": "Stephani",
+            "surname": "Filiaszen"
+        },
+        "bride_mother": {
+            "name": "Praxide",
+            "surname": null
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Georgius",
+                "surname": "Buraczok"
+            },
+            {
+                "name": "Elias",
+                "surname": "Mikituk"
+            }
+        ],
+        "priest": {
+            "name": "Joannes",
+            "surname": "Rajkowski"
+        },
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "30",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricolarum",
+            "family_occupation": null,
+            "origin": "Nakwasza"
+        },
+        "bride": {
+            "age": "19",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricolarum",
+            "family_occupation": null,
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nakwasza"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": "Parochus"
+    },
+    "transcription": {
+        "annus": "1855",
+        "mensis": "novemb",
+        "dies_copulationis": "11",
+        "numerus_domus": "14",
+        "sponsus": "Adalbertus filius Gregori Mokraycki et Maria Kowal agricolarum de Nakwasza",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "30",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Maria filia Stephani Filiaszen et Praxide Frapowalt agricolarum a Nakwasza",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "19",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Georgius Buraczok Elias Mikituk",
+        "testes_conditio": "agricola"
+    }
+}

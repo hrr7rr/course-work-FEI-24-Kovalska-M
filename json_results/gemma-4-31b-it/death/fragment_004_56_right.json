@@ -1,0 +1,51 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1854-02-04",
+        "burial": "1854-02-06"
+    },
+    "house_number": "48.",
+    "names": {
+        "deceased": {
+            "name": "Eva",
+            "surname": "Guk"
+        },
+        "father": {
+            "name": "Luca",
+            "surname": "Guk"
+        },
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": null,
+            "months": null,
+            "days": null
+        },
+        "sexus": "Femina",
+        "religio": "Catholica",
+        "occupation": null,
+        "social_status": null,
+        "origin": "Nakwasza",
+        "cause_of_death": "Hannoza ordinaria",
+        "father_occupation": "agricola",
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "1854",
+        "death_mensis": "Februarii:",
+        "dies_mortis": "4",
+        "dies_burial": "6",
+        "numerus_domus": "48.",
+        "nomen_mortui": "Eva Luca Guk filia agricola a Nakwasza",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Femina]",
+        "dies_vitae": null,
+        "morbus_et_qualitas_mortis": "Hannoza ordinaria"
+    }
+}

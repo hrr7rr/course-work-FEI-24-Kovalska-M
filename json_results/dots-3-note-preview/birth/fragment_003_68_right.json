@@ -1,0 +1,81 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1855-04-28",
+        "baptism": "1855-04-28"
+    },
+    "house_number": "18",
+    "names": {
+        "child": {
+            "name": "Gregorius",
+            "surname": "Dysluk"
+        },
+        "father": {
+            "name": "Gabrielus",
+            "surname": "Dysluk"
+        },
+        "mother": {
+            "name": "Agrispina",
+            "surname": "Mayor"
+        },
+        "maternal_grandfather": {
+            "name": "Timothei",
+            "surname": "Mayor"
+        },
+        "maternal_grandmother": {
+            "name": "mika et Praxedes",
+            "surname": "Mayor"
+        },
+        "paternal_grandfather": {
+            "name": "Dysluk",
+            "surname": null
+        },
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Zacharias",
+                "surname": null
+            },
+            {
+                "name": "Euphemia",
+                "surname": "Skayrbalusyna"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Justina",
+            "surname": "Dzierwianka"
+        },
+        "other_people": [
+            {
+                "name": "Joannes",
+                "surname": "Kowalski"
+            }
+        ]
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puer",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": null,
+        "midwife_status": null
+    },
+    "transcription": {
+        "annus": "1855",
+        "mensis": "Aprilis",
+        "dies_nativitatis": "28",
+        "dies_baptismi": "28",
+        "numerus_domus": "18",
+        "nomen_baptisati": "Gregorius",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puer]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Gabrielus Dy agricola myd. Agrispina Timothei Mayor mira et Praxedes Dysluk filio agricola",
+        "parentes_conditio": "agricola agricola",
+        "patrini_nomen": "Zacharias Diakon Euphemia Skayrbalusyna",
+        "patrini_conditio": "agricola",
+        "notae": "Obstetrix Justina Dzierwianka"
+    }
+}

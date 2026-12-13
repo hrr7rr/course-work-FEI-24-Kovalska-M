@@ -1,0 +1,96 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": null
+    },
+    "house_number": {
+        "shared_number": "4",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Saulus",
+            "surname": "Magynnyk"
+        },
+        "bride": {
+            "name": "Aneushia",
+            "surname": "Magynczuk"
+        },
+        "groom_father": {
+            "name": "Gabrielis",
+            "surname": "Magynnyk"
+        },
+        "groom_mother": {
+            "name": "Annae",
+            "surname": "Magynnyk"
+        },
+        "bride_father": {
+            "name": "Andreae",
+            "surname": "Magynczuk"
+        },
+        "bride_mother": {
+            "name": "Mariae",
+            "surname": "Magynczuk"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Joannes",
+                "surname": "Fedorkow"
+            },
+            {
+                "name": "Petrus",
+                "surname": "Maxymczuk"
+            },
+            {
+                "name": "Hauryto",
+                "surname": "Melnyk"
+            },
+            {
+                "name": "Andruch",
+                "surname": "Maxymelch"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 20,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricola",
+            "family_occupation": "agricola",
+            "origin": "Tetylkowce"
+        },
+        "bride": {
+            "age": 16,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricola",
+            "family_occupation": "agricola",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Tetylkowce"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "81y",
+        "mensis": "Novem",
+        "dies_copulationis": "11",
+        "numerus_domus": "4",
+        "sponsus": "Saulus filius Gabrielis et Annae Magynnyk agricolarum e Tetylkowce",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "20 l.",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Aneushia filia Andreae et Mariae Magynczuk agricolarum e Tetylkowce",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "16 l.",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Joannes Fedorkow Petrus Maxymczuk Hauryto Melnyk Andruch Maxymelch",
+        "testes_conditio": "agricola"
+    }
+}

@@ -1,0 +1,73 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1855-03-28",
+        "baptism": "1855-03-28"
+    },
+    "house_number": "18",
+    "names": {
+        "child": {
+            "name": "Gregorius",
+            "surname": "Dy"
+        },
+        "father": {
+            "name": "Fabricius",
+            "surname": "Dy"
+        },
+        "mother": {
+            "name": "Agrippina",
+            "surname": "Dy"
+        },
+        "maternal_grandfather": {
+            "name": "Timothei",
+            "surname": "Mayor"
+        },
+        "maternal_grandmother": {
+            "name": "Praxeda",
+            "surname": "Dy"
+        },
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Zacharias",
+                "surname": "Dialkt"
+            },
+            {
+                "name": "Euphemia",
+                "surname": "Serybakuta"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Justina",
+            "surname": "Dorowianka"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puer",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": null,
+        "midwife_status": null
+    },
+    "transcription": {
+        "annus": "1855",
+        "mensis": "Martius",
+        "dies_nativitatis": "28",
+        "dies_baptismi": "28",
+        "numerus_domus": "18",
+        "nomen_baptisati": "Gregorius",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puer]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Fabricius Dy myd Agrippina Timothei Mayor na l Wet Praxeda Dy suliw filia",
+        "parentes_conditio": "agricola",
+        "patrini_nomen": "Zacharias Dialkt Euphemia Serybakuta",
+        "patrini_conditio": "agricola agricola",
+        "notae": "Obstetrix Justina Dorowianka"
+    }
+}

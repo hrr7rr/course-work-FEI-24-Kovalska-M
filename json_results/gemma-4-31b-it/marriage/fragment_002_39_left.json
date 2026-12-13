@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1851-11-16"
+    },
+    "house_number": {
+        "shared_number": "114",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Michael",
+            "surname": "Nagorniak"
+        },
+        "bride": {
+            "name": "Evagilia",
+            "surname": "Budyniski"
+        },
+        "groom_father": {
+            "name": "Timolheriet",
+            "surname": "Nagorniak"
+        },
+        "groom_mother": {
+            "name": "Praxeda",
+            "surname": "Nagorniak"
+        },
+        "bride_father": {
+            "name": "Stephan",
+            "surname": "Budyniski"
+        },
+        "bride_mother": {
+            "name": "Sec",
+            "surname": "Budyniski"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Jacobus",
+                "surname": "Gorniak"
+            },
+            {
+                "name": "Joannes Fedor",
+                "surname": "Kowidz"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "24",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolae",
+            "origin": "Nakwana"
+        },
+        "bride": {
+            "age": "14",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolae",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nakwana"
+        },
+        "witnesses_occupation": "agricolae",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "novem bres",
+        "dies_copulationis": "16",
+        "numerus_domus": "114",
+        "sponsus": "Michael filius Timolheriet et Praxedae nagorniak agricolarum a Nakwana",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "24",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Evagilia filia Stephani et Sec l Budyniski agricolarum a Nakwana",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "14",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Jacobus Gorniak Joannes Fedor Kowidz",
+        "testes_conditio": "agricolae"
+    }
+}

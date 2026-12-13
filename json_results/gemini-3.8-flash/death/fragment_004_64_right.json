@@ -1,0 +1,51 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1855-02-15",
+        "burial": "1855-02-17"
+    },
+    "house_number": "6",
+    "names": {
+        "deceased": {
+            "name": "Pelagia",
+            "surname": "Buraczek"
+        },
+        "father": null,
+        "mother": null,
+        "spouse": {
+            "name": "Eliae",
+            "surname": "Buraczek"
+        },
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": 40,
+            "months": null,
+            "days": null
+        },
+        "sexus": "Foemina",
+        "religio": "Catholica",
+        "occupation": null,
+        "social_status": null,
+        "origin": "Nakwasza",
+        "cause_of_death": "ordinaria",
+        "father_occupation": null,
+        "husband_occupation": "agricolae",
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "1855",
+        "death_mensis": "Februar.",
+        "dies_mortis": "15",
+        "dies_burial": "17",
+        "numerus_domus": "6",
+        "nomen_mortui": "Pelagia uxor Eliae Buraczek agricolae a Nakwasza",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Foemina]",
+        "dies_vitae": "40 annorum",
+        "morbus_et_qualitas_mortis": "ordinaria"
+    }
+}

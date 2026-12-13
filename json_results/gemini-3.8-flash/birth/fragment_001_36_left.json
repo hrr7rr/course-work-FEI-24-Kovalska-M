@@ -1,0 +1,70 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1851-06-25",
+        "baptism": "1851-06-25"
+    },
+    "house_number": "8",
+    "names": {
+        "child": {
+            "name": "Joannes",
+            "surname": "Gorniak"
+        },
+        "father": {
+            "name": "Jacobus",
+            "surname": "Gorniak"
+        },
+        "mother": {
+            "name": "Melania",
+            "surname": "Nagorniak"
+        },
+        "maternal_grandfather": {
+            "name": "Timothei",
+            "surname": "Nagorniak"
+        },
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Onuphrius",
+                "surname": "Dereszczanka"
+            },
+            {
+                "name": "Julia",
+                "surname": "Metnyk"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Justina",
+            "surname": "Dereszczanka"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puer",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": "agricola",
+        "mother_family_occupation": null,
+        "midwife_status": "non aprob."
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "Junii",
+        "dies_nativitatis": "25",
+        "dies_baptismi": "25",
+        "numerus_domus": "8",
+        "nomen_baptisati": "Joannes",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puer]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Jacobus Gorniak Melania Timothei Nagorniak filia",
+        "parentes_conditio": "agricola agricola",
+        "patrini_nomen": "Onuphrius Dereszczanka Julia Metnyk uxor",
+        "patrini_conditio": "agricola agricola",
+        "notae": "Obstetrix non aprob. Justina Dereszczanka"
+    }
+}

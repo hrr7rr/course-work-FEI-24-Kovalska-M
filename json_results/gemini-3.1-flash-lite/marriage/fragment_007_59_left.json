@@ -1,0 +1,85 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1854-11-20"
+    },
+    "house_number": {
+        "shared_number": "120",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Petrus",
+            "surname": "Fedorowicz"
+        },
+        "bride": {
+            "name": "Maria",
+            "surname": "Barytha"
+        },
+        "groom_father": {
+            "name": "Joannis",
+            "surname": "Fedorowicz"
+        },
+        "groom_mother": {
+            "name": "Anastasia",
+            "surname": "Fedorowicz"
+        },
+        "bride_father": {
+            "name": "Gabriel",
+            "surname": "Barytha"
+        },
+        "bride_mother": null,
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Nicetas",
+                "surname": "Mekitiuk"
+            },
+            {
+                "name": "Stephanus",
+                "surname": "Szczyrbak"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "21",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricolarum",
+            "family_occupation": null,
+            "origin": "Nakwasa"
+        },
+        "bride": {
+            "age": "19",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricolarum",
+            "family_occupation": null,
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nakwasa"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1854",
+        "mensis": "Novembru",
+        "dies_copulationis": "20",
+        "numerus_domus": "120",
+        "sponsus": "Petrus filius Joannis et Anastasia Fedorowicz agricolarum a Nakwasa",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "21",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Maria filia Thimotei et Gabrielis Barytha agricolarum a Nakwasa",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "19",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Nicetas Mekitiuk Stephanus Szczyrbak",
+        "testes_conditio": "agricola"
+    }
+}

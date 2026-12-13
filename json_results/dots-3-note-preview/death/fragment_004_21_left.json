@@ -1,0 +1,51 @@
+{
+    "type": "death",
+    "dates": {
+        "death": null,
+        "burial": null
+    },
+    "house_number": "46",
+    "names": {
+        "deceased": {
+            "name": "Victoria",
+            "surname": "Butynski"
+        },
+        "father": {
+            "name": "Joannes",
+            "surname": "Butynski"
+        },
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": 4,
+            "months": null,
+            "days": null
+        },
+        "sexus": "Foemina",
+        "religio": "Catholica",
+        "occupation": null,
+        "social_status": null,
+        "origin": "Nakwarza",
+        "cause_of_death": null,
+        "father_occupation": "agricola",
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "849.",
+        "death_mensis": "Aprilis.",
+        "dies_mortis": "b. T.",
+        "dies_burial": null,
+        "numerus_domus": "46.",
+        "nomen_mortui": "Victoria Joannis Butynski filia agricolae Nakwarza.",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Foemina]",
+        "dies_vitae": "4. annorum",
+        "morbus_et_qualitas_mortis": "tyfor."
+    }
+}

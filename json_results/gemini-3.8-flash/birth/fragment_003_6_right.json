@@ -1,0 +1,76 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1847-06-14",
+        "baptism": "1847-06-14"
+    },
+    "house_number": "30",
+    "names": {
+        "child": {
+            "name": "Maria",
+            "surname": "Melnyk"
+        },
+        "father": {
+            "name": "Stephanus",
+            "surname": "Melnyk"
+        },
+        "mother": {
+            "name": "Xenia",
+            "surname": "Nahirniak"
+        },
+        "maternal_grandfather": {
+            "name": "Thimothei",
+            "surname": "Nahirniak"
+        },
+        "maternal_grandmother": {
+            "name": "Praxedis",
+            "surname": "Nahirniak"
+        },
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Georgius",
+                "surname": "Butynski"
+            },
+            {
+                "name": "Melania",
+                "surname": "Mekietiuk"
+            }
+        ],
+        "godmother_husband": {
+            "name": "Leonis",
+            "surname": "Mekietiuk"
+        },
+        "midwife": {
+            "name": "Praxeda",
+            "surname": "Talendyzyna"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puella",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": "agricola",
+        "midwife_status": null
+    },
+    "transcription": {
+        "annus": "1847",
+        "mensis": "Junii",
+        "dies_nativitatis": "14",
+        "dies_baptismi": "14",
+        "numerus_domus": "30",
+        "nomen_baptisati": "Maria",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puella]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Stephanus Melnyk Xenia Thimothei et Praxedis Nahirniak filia",
+        "parentes_conditio": "agricola agricola",
+        "patrini_nomen": "Georgius Butynski Melania Leonis Mekietiuk uxor",
+        "patrini_conditio": "agricola de Tetylkowce",
+        "notae": "Obstetrix Praxeda Talendyzyna"
+    }
+}

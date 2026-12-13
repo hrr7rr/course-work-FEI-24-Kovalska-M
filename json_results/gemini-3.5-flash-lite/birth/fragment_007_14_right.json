@@ -1,0 +1,74 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1848-12-31",
+        "baptism": "1848-12-31"
+    },
+    "house_number": "15",
+    "names": {
+        "child": {
+            "name": "Josephus",
+            "surname": "Kowalczuk"
+        },
+        "father": {
+            "name": "Andreas",
+            "surname": "Kowalczuk"
+        },
+        "mother": {
+            "name": "Tatianna",
+            "surname": "Bojko"
+        },
+        "maternal_grandfather": {
+            "name": "Joannis",
+            "surname": "Bojko"
+        },
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Theodorus",
+                "surname": "Ostapiuk"
+            },
+            {
+                "name": "Praxeda",
+                "surname": "Timotheus"
+            },
+            {
+                "name": "Nagórniak",
+                "surname": null
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Agnes",
+            "surname": "Łohacz"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puer",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": "agricola",
+        "midwife_status": "approbata"
+    },
+    "transcription": {
+        "annus": "1848",
+        "mensis": "Decemb.",
+        "dies_nativitatis": "31",
+        "dies_baptismi": "31",
+        "numerus_domus": "15",
+        "nomen_baptisati": "Josephus",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puer]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Andreas Kowalczuk Tatianna Joannis Bojko filia",
+        "parentes_conditio": "agricola agricola",
+        "patrini_nomen": "Theodorus Ostapiuk Praxeda Timotheus Nagórniak uxor",
+        "patrini_conditio": "agricola agricola",
+        "notae": "obstetrix approbata Agnes Łohacz Łynera"
+    }
+}

@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1849-11-11"
+    },
+    "house_number": {
+        "shared_number": "4",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Sauleus",
+            "surname": "Metnyk"
+        },
+        "bride": {
+            "name": "Ahaiphia",
+            "surname": "Maxymovuk"
+        },
+        "groom_father": {
+            "name": "Gabrielis",
+            "surname": "Metnyk"
+        },
+        "groom_mother": {
+            "name": "Annae",
+            "surname": "Metnyk"
+        },
+        "bride_father": {
+            "name": "Andrze",
+            "surname": "Maxymovuk"
+        },
+        "bride_mother": {
+            "name": "Mariæ",
+            "surname": "Maxymovuk"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Joannes",
+                "surname": "Fedorkow"
+            },
+            {
+                "name": "Petreus",
+                "surname": "Maxymovuk"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "20",
+            "religion": null,
+            "marital_status": null,
+            "occupation": null,
+            "family_occupation": "agricola",
+            "origin": "Tetylkowce"
+        },
+        "bride": {
+            "age": "16",
+            "religion": null,
+            "marital_status": null,
+            "occupation": null,
+            "family_occupation": "agricola",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Tetylkowce"
+        },
+        "witnesses_occupation": "agricola agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Novem",
+        "dies_copulationis": "11",
+        "numerus_domus": "4",
+        "sponsus": "Sauleus filius Gabrielis et Annae metnyk agricolarium e Tetylkowce",
+        "religio_sponsus": null,
+        "aetas_sponsus": "20 l.",
+        "marital_status_sponsus": null,
+        "sponsa": "Ahaiphia filia Andre et mariæ Maxymovuk agricolarium e Tetylkowce",
+        "religio_sponsa": null,
+        "aetas_sponsa": "16 l.",
+        "marital_status_sponsa": null,
+        "testes": "Joannes Fedorkow Petreus Maxymovuk",
+        "testes_conditio": "agricola agricola"
+    }
+}

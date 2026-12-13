@@ -1,0 +1,67 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1851-04-24",
+        "baptism": "1851-04-24"
+    },
+    "house_number": "14",
+    "names": {
+        "child": {
+            "name": "Georgius",
+            "surname": "Bojko"
+        },
+        "father": {
+            "name": "Andreas",
+            "surname": "Bojko"
+        },
+        "mother": {
+            "name": "Anna",
+            "surname": "Bojko"
+        },
+        "maternal_grandfather": null,
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Theodorus",
+                "surname": "Ostapczuk"
+            },
+            {
+                "name": "Irenes",
+                "surname": "Demydziuk"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Justina",
+            "surname": "Derewianka"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puer",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": "agricola",
+        "mother_family_occupation": null,
+        "midwife_status": "non aprob."
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "Aprili",
+        "dies_nativitatis": "24",
+        "dies_baptismi": "24",
+        "numerus_domus": "14",
+        "nomen_baptisati": "Georgius",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puer]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Andreas Bojko Anna Joannis filia",
+        "parentes_conditio": "agricola agricola",
+        "patrini_nomen": "Theodorus Ostapczuk Irenes Demydziuk",
+        "patrini_conditio": "agricola agricola",
+        "notae": "Obstetrix non aprob. Justina Derewianka"
+    }
+}

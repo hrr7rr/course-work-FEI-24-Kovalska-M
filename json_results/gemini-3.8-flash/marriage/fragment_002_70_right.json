@@ -1,0 +1,91 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1855-05-27"
+    },
+    "house_number": {
+        "shared_number": "6",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Basilius",
+            "surname": "Nagorniak"
+        },
+        "bride": {
+            "name": "Eva",
+            "surname": "Kania"
+        },
+        "groom_father": {
+            "name": "Timothei",
+            "surname": "Nagorniak"
+        },
+        "groom_mother": {
+            "name": "Praxidae",
+            "surname": "Nagorniak"
+        },
+        "bride_father": {
+            "name": "Pauli",
+            "surname": "Kania"
+        },
+        "bride_mother": {
+            "name": "Mariae",
+            "surname": "Kania"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Jacobus",
+                "surname": "Czorniak"
+            },
+            {
+                "name": "Romanus",
+                "surname": "Dymyd"
+            }
+        ],
+        "priest": {
+            "name": "Joannes",
+            "surname": "Raykowski"
+        },
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 18,
+            "religion": "Catolica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "origin": "Tetylkowce"
+        },
+        "bride": {
+            "age": 24,
+            "religion": "Catolica",
+            "marital_status": null,
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nakwasza"
+        },
+        "witnesses_occupation": "agricolae",
+        "priest_position": "g. c. Parochus in Nakwasza"
+    },
+    "transcription": {
+        "annus": "1855",
+        "mensis": "maj",
+        "dies_copulationis": "27",
+        "numerus_domus": "6",
+        "sponsus": "Basilius filius Timothei et Praxidae nagorniak agricolarum de Tetylkowce",
+        "religio_sponsus": "1 [Catolica]",
+        "aetas_sponsus": "18",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Eva filia Pauli et Mariae Kania agricolarum de Nakwasza",
+        "religio_sponsa": "1 [Catolica]",
+        "aetas_sponsa": "24",
+        "marital_status_sponsa": null,
+        "testes": "Jacobus Czorniak Romanus Dymyd",
+        "testes_conditio": "agricolae"
+    }
+}

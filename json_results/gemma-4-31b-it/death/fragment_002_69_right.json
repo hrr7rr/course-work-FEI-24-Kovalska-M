@@ -1,0 +1,51 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1855-02-08",
+        "burial": "1855-02-10"
+    },
+    "house_number": "6",
+    "names": {
+        "deceased": {
+            "name": "Praxieda",
+            "surname": "Nagorniaki"
+        },
+        "father": null,
+        "mother": null,
+        "spouse": {
+            "name": "Timothei",
+            "surname": "Nagorniaki"
+        },
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": "60",
+            "months": null,
+            "days": null
+        },
+        "sexus": "Femina",
+        "religio": "Catholica",
+        "occupation": null,
+        "social_status": "vidua",
+        "origin": "Kityskance",
+        "cause_of_death": "ordinaria",
+        "father_occupation": null,
+        "husband_occupation": "agricola",
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "1855",
+        "death_mensis": "Februarius",
+        "dies_mortis": "8",
+        "dies_burial": "10",
+        "numerus_domus": "6",
+        "nomen_mortui": "Praxieda vidua uxor Timothei Nagorniaki agricola de Kityskance",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Femina]",
+        "dies_vitae": "60 annos",
+        "morbus_et_qualitas_mortis": "ordinaria"
+    }
+}

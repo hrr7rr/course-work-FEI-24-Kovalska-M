@@ -1,0 +1,97 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1851-01-16"
+    },
+    "house_number": {
+        "shared_number": null,
+        "groom": "63",
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Gregorius",
+            "surname": "Mekietiuk"
+        },
+        "bride": {
+            "name": "Praxeda",
+            "surname": "Butynski"
+        },
+        "groom_father": {
+            "name": "Andrei",
+            "surname": "Mekietiuk"
+        },
+        "groom_mother": {
+            "name": "Maria",
+            "surname": "Mekietiuk"
+        },
+        "bride_father": {
+            "name": "Georgii",
+            "surname": "Butynski"
+        },
+        "bride_mother": {
+            "name": "Xenia",
+            "surname": "Butynski"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Stephanus",
+                "surname": "Szczyba"
+            },
+            {
+                "name": "Alexius",
+                "surname": "Mekietiuk"
+            }
+        ],
+        "priest": null,
+        "other_people": [
+            {
+                "name": "Andruch",
+                "surname": "Mekietiuk"
+            },
+            {
+                "name": "Iurko",
+                "surname": "Butynski"
+            }
+        ]
+    },
+    "details": {
+        "groom": {
+            "age": "17",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricolarum",
+            "family_occupation": null,
+            "origin": "Nathwasa"
+        },
+        "bride": {
+            "age": "16",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricolarum",
+            "family_occupation": null,
+            "bride_previous_spouse_occupation": null,
+            "origin": "Tetylkowce"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "Januarii",
+        "dies_copulationis": "16",
+        "numerus_domus": "63",
+        "sponsus": "Gregorius filius Andrei et Mariae Mekietiuk agricolarum e Nathwasa",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "17",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Praxeda filia Georgii et Xeniae Butynski agricolarum e Tetylkowce",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "16",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Stephanus Szczyba Alexius Mekietiuk",
+        "testes_conditio": "agricola"
+    }
+}

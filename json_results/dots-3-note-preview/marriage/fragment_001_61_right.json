@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1854-11-12"
+    },
+    "house_number": {
+        "shared_number": "3",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Gregorius",
+            "surname": "Derewianka"
+        },
+        "bride": {
+            "name": "Euphrosina",
+            "surname": "Suk"
+        },
+        "groom_father": {
+            "name": "Onophrius",
+            "surname": "Derewianka"
+        },
+        "groom_mother": {
+            "name": "Justina",
+            "surname": "Derewianka"
+        },
+        "bride_father": {
+            "name": "Michael",
+            "surname": "Suk"
+        },
+        "bride_mother": {
+            "name": "Satiana",
+            "surname": "Suk"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Theodorus",
+                "surname": "Derkacz"
+            },
+            {
+                "name": "Jacobus",
+                "surname": "Czomiak"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 20,
+            "religion": null,
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolae",
+            "origin": "Tylkowce"
+        },
+        "bride": {
+            "age": 20,
+            "religion": null,
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolae",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nakwasza"
+        },
+        "witnesses_occupation": "agricolae",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1854",
+        "mensis": "Novemb.",
+        "dies_copulationis": "12",
+        "numerus_domus": "3",
+        "sponsus": "Gregorius filius Onophrii Et Justinae Derewianka agricolarum e Tylkowce.",
+        "religio_sponsus": null,
+        "aetas_sponsus": "20",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Euphrosina filia Michaelis et Satianae Suk agricolarum a Nakwasza.",
+        "religio_sponsa": null,
+        "aetas_sponsa": "20",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Theodorus Derkacz Jacobus Czomiak",
+        "testes_conditio": "agricolae"
+    }
+}

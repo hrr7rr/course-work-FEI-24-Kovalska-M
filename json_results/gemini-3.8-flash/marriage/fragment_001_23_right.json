@@ -1,0 +1,91 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1849-01-21"
+    },
+    "house_number": {
+        "shared_number": "30",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Joannes",
+            "surname": "Struczewski"
+        },
+        "bride": {
+            "name": "Praxida",
+            "surname": "Melnyk"
+        },
+        "groom_father": {
+            "name": "Gregorii",
+            "surname": "Struczewski"
+        },
+        "groom_mother": {
+            "name": "Dariæ",
+            "surname": "Struczewski"
+        },
+        "bride_father": {
+            "name": "Gabrielis",
+            "surname": "Melnyk"
+        },
+        "bride_mother": {
+            "name": "Annæ",
+            "surname": "Melnyk"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Joannes",
+                "surname": "Melnyk"
+            },
+            {
+                "name": "Nicolaus",
+                "surname": "Kuczabski"
+            }
+        ],
+        "priest": {
+            "name": "Joannes",
+            "surname": null
+        },
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 24,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricola",
+            "origin": "Tetylkowce"
+        },
+        "bride": {
+            "age": 17,
+            "religion": null,
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricola",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Tetylkowce"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": "g.c. Paroch"
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Januar",
+        "dies_copulationis": "21",
+        "numerus_domus": "30.",
+        "sponsus": "Joannes filius Gregorii et Dariæ Struczewski agricolarum e Tetylkowce",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "24.",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Praxida filia Gabrielis et Annæ Melnyk agricolarum e Tetylkowce",
+        "religio_sponsa": null,
+        "aetas_sponsa": "17.",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Joannes Melnyk Nicolaus Kuczabski",
+        "testes_conditio": "agricola agricola"
+    }
+}

@@ -1,0 +1,82 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1851-09-07"
+    },
+    "house_number": {
+        "shared_number": null,
+        "groom": "121",
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Martinus",
+            "surname": "Malecki"
+        },
+        "bride": {
+            "name": "Barbara",
+            "surname": "Szczyrba"
+        },
+        "groom_father": null,
+        "groom_mother": null,
+        "bride_father": {
+            "name": "Joannes",
+            "surname": "Szczyrba"
+        },
+        "bride_mother": {
+            "name": "Euphrosina",
+            "surname": "Szczyrba"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Paulus",
+                "surname": "Szczyrba"
+            },
+            {
+                "name": "Romanus",
+                "surname": "Tymyd"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "30",
+            "religion": "Catholica",
+            "marital_status": "Viduus",
+            "occupation": "agricola",
+            "family_occupation": null,
+            "origin": "Nakwasa"
+        },
+        "bride": {
+            "age": "28",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricola",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nakwasa"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "Septem",
+        "dies_copulationis": "7",
+        "numerus_domus": "121",
+        "sponsus": "Martinus Malecki viduus agricola a Nakwasa",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "30",
+        "marital_status_sponsus": "1 [Viduus]",
+        "sponsa": "Barbara filia Joannis et Euphrosinae Szczyrba agricola a Nakwasa",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "28",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Paulus Szczyrba Romanus Tymyd",
+        "testes_conditio": "agricola"
+    }
+}

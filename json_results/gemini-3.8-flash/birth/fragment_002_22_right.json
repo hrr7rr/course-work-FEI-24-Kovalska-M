@@ -1,0 +1,67 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1849-02-25",
+        "baptism": "1849-02-25"
+    },
+    "house_number": "10",
+    "names": {
+        "child": {
+            "name": "Febronia",
+            "surname": "Najda"
+        },
+        "father": null,
+        "mother": {
+            "name": "Catharina",
+            "surname": "Najda"
+        },
+        "maternal_grandfather": null,
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Stephanus",
+                "surname": "Diaczuk"
+            },
+            {
+                "name": "Maria",
+                "surname": "Romanycz"
+            }
+        ],
+        "godmother_husband": {
+            "name": "Damiani",
+            "surname": "Romanycz"
+        },
+        "midwife": {
+            "name": "Anna",
+            "surname": "Wilk"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puella",
+        "legitimacy": "Illegitimi",
+        "father_occupation": null,
+        "mother_occupation": "serva",
+        "mother_family_occupation": null,
+        "midwife_status": "non aprobata"
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Februa",
+        "dies_nativitatis": "25",
+        "dies_baptismi": "25",
+        "numerus_domus": "10.",
+        "nomen_baptisati": "Febronia",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puella]",
+        "thori": "Illegitimi",
+        "parentes_nomen": "Catharina Najda serva in Tetyłkowce",
+        "parentes_conditio": "serva extranea",
+        "patrini_nomen": "Stephanus Diaczuk Maria Damiani Romanycz uxr",
+        "patrini_conditio": "agricola agricola",
+        "notae": "Obstetrix non aprobata Anna Wilk."
+    }
+}

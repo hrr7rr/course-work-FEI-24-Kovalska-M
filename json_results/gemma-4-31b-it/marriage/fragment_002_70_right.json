@@ -1,0 +1,91 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1855-05-27"
+    },
+    "house_number": {
+        "shared_number": "6",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Basilineus",
+            "surname": "Gorniakow"
+        },
+        "bride": {
+            "name": "Eva",
+            "surname": "Kania"
+        },
+        "groom_father": {
+            "name": "Timothei",
+            "surname": "Gorniakow"
+        },
+        "groom_mother": {
+            "name": "Praxidna",
+            "surname": "Gorniakow"
+        },
+        "bride_father": {
+            "name": "Pauli",
+            "surname": "Kania"
+        },
+        "bride_mother": {
+            "name": "Mariá",
+            "surname": "Kania"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Jacobus",
+                "surname": "Gorniakow"
+            },
+            {
+                "name": "Romunus",
+                "surname": "Dymydy"
+            }
+        ],
+        "priest": {
+            "name": "Joannis",
+            "surname": "Kujkowski"
+        },
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "18",
+            "religion": "Catolica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "colarum",
+            "origin": "TytKowce"
+        },
+        "bride": {
+            "age": "24",
+            "religion": "Catolica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agriculorum",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Natrodra"
+        },
+        "witnesses_occupation": "agricolae",
+        "priest_position": "Parochus"
+    },
+    "transcription": {
+        "annus": "1855",
+        "mensis": "maj",
+        "dies_copulationis": "27",
+        "numerus_domus": "6",
+        "sponsus": "Basilineus filius Timothei et Praxidna gorniaków colarum de TytKowce",
+        "religio_sponsus": "1 [Catolica]",
+        "aetas_sponsus": "18",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Eva filia Pauli et Mariá Kania agriculorum e Natrodra",
+        "religio_sponsa": "1 [Catolica]",
+        "aetas_sponsa": "24",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Jacobus Gorniakow Romunus Dymydy",
+        "testes_conditio": "agricolae"
+    }
+}

@@ -1,0 +1,70 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": null,
+        "baptism": null
+    },
+    "house_number": "4",
+    "names": {
+        "child": {
+            "name": "Anna",
+            "surname": "Symoczuk"
+        },
+        "father": {
+            "name": "Paulus",
+            "surname": "Symoczuk"
+        },
+        "mother": {
+            "name": "Maria Anna",
+            "surname": "Denys"
+        },
+        "maternal_grandfather": {
+            "name": "Denys",
+            "surname": null
+        },
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Simeon",
+                "surname": "Skiebiełko"
+            },
+            {
+                "name": "Barbara",
+                "surname": "Zenysinka"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Agrippina",
+            "surname": "Sappoc"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puella",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": "agricola",
+        "mother_family_occupation": null,
+        "midwife_status": "nonaprob."
+    },
+    "transcription": {
+        "annus": null,
+        "mensis": "Januar.",
+        "dies_nativitatis": "8",
+        "dies_baptismi": "8",
+        "numerus_domus": "4",
+        "nomen_baptisati": "Anna",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puella]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Paulus Symoczuk Maria Anna Denys filia",
+        "parentes_conditio": "agricola agricola",
+        "patrini_nomen": "Simeon Skiebiełko Barbara Zenysinka",
+        "patrini_conditio": "agricola agricola",
+        "notae": "Obstetrix nonaprob. Agrippina Sappoc"
+    }
+}

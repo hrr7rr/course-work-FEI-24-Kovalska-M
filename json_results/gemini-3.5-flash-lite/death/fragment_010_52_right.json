@@ -1,0 +1,48 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1853-08-15",
+        "burial": null
+    },
+    "house_number": "1",
+    "names": {
+        "deceased": {
+            "name": "Laurentius",
+            "surname": "Dymyd"
+        },
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": "26",
+            "months": null,
+            "days": null
+        },
+        "sexus": "Masc.",
+        "religio": "Catholica",
+        "occupation": "agricola",
+        "social_status": null,
+        "origin": "Tetylkowce",
+        "cause_of_death": "ordinaria",
+        "father_occupation": null,
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "1853",
+        "death_mensis": "Augusti",
+        "dies_mortis": "15",
+        "dies_burial": null,
+        "numerus_domus": "1",
+        "nomen_mortui": "Laurentius Dymyd agricola e Tetylkowce",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Masc.]",
+        "dies_vitae": "26 annorum",
+        "morbus_et_qualitas_mortis": "ordinaria"
+    }
+}

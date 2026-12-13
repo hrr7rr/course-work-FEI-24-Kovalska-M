@@ -1,0 +1,97 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1851-01-16"
+    },
+    "house_number": {
+        "shared_number": "63",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Gregorius",
+            "surname": null
+        },
+        "bride": {
+            "name": "Praxedas",
+            "surname": "Butynska"
+        },
+        "groom_father": {
+            "name": "Andrettna",
+            "surname": null
+        },
+        "groom_mother": {
+            "name": "Metitia",
+            "surname": null
+        },
+        "bride_father": {
+            "name": "Georgius",
+            "surname": "Butynski"
+        },
+        "bride_mother": {
+            "name": "Anna",
+            "surname": "Butynska"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Stephanus",
+                "surname": "Szyszko"
+            },
+            {
+                "name": "Alexius",
+                "surname": "Mchieticki"
+            },
+            {
+                "name": "Turko",
+                "surname": "Butynski"
+            }
+        ],
+        "priest": null,
+        "other_people": [
+            {
+                "name": "Andruch",
+                "surname": "Mchieticki"
+            }
+        ]
+    },
+    "details": {
+        "groom": {
+            "age": 19,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricola",
+            "origin": "Nathwana"
+        },
+        "bride": {
+            "age": 16,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricola",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Tetylkowce"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "Januarii",
+        "dies_copulationis": "16",
+        "numerus_domus": "63.",
+        "sponsus": "Gregorius filius Andrettnae et Metitii agricolarum a Nathwana. In presentia testium suprascriptorum parentes sponsorum minorem",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "19",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Praxedas filia Georgii et Annae Butynska agricolarum a Tetylkowce. consensum in matrimonium ortis nunc dederunt.",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "16",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Stephanus Szyszko Alexius Mchieticki Turko Butynski Andruch Mchieticki Turko Butynski",
+        "testes_conditio": "agricola"
+    }
+}

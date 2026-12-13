@@ -1,0 +1,51 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1884-02-04",
+        "burial": null
+    },
+    "house_number": "48",
+    "names": {
+        "deceased": {
+            "name": "Eva",
+            "surname": "Luca Tik"
+        },
+        "father": {
+            "name": "Tik",
+            "surname": null
+        },
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": 4,
+            "months": null,
+            "days": null
+        },
+        "sexus": "Foemina",
+        "religio": "Catholica",
+        "occupation": "agricola",
+        "social_status": null,
+        "origin": "Nakwasza",
+        "cause_of_death": "Hydropisia ordinaria",
+        "father_occupation": "agricola",
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "1884",
+        "death_mensis": "Februarii",
+        "dies_mortis": "4 6",
+        "dies_burial": null,
+        "numerus_domus": "48.",
+        "nomen_mortui": "Eva Luca Tik filia agricola a Nakwasza",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Foemina]",
+        "dies_vitae": "4 annos",
+        "morbus_et_qualitas_mortis": "Hydropisia ordinaria"
+    }
+}

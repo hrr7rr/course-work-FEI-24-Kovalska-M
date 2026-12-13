@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1852-11-20"
+    },
+    "house_number": {
+        "shared_number": "23",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Stephanus",
+            "surname": "Bulynski"
+        },
+        "bride": {
+            "name": "Eva",
+            "surname": "Ostaperyk"
+        },
+        "groom_father": {
+            "name": "Gregorius",
+            "surname": "Bulynski"
+        },
+        "groom_mother": {
+            "name": "Tecla",
+            "surname": "Bulynski"
+        },
+        "bride_father": {
+            "name": "Theodorus",
+            "surname": "Ostaperyk"
+        },
+        "bride_mother": {
+            "name": "Pelagia",
+            "surname": "Ostaperyk"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Onophrius",
+                "surname": "Cryź"
+            },
+            {
+                "name": "Stephanus",
+                "surname": "Meling"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "22",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "origin": "Puthri J Aythkowce"
+        },
+        "bride": {
+            "age": "17",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Tetylkowce"
+        },
+        "witnesses_occupation": "agricolae",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1852",
+        "mensis": "Novembri",
+        "dies_copulationis": "20",
+        "numerus_domus": "23",
+        "sponsus": "Stephanus filius Gregorii et Tecla Bulynski agricolarum e Puthri J Aythkowce",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "22",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Eva filia Theodori et Pelagiae Ostaperyk agricolarum e Tetylkowce",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "17",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Onophrius Cryź Stephanus Meling",
+        "testes_conditio": "agricolae"
+    }
+}

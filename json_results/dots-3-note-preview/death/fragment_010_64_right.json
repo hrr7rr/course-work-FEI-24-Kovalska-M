@@ -1,0 +1,51 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1855-06-21",
+        "burial": null
+    },
+    "house_number": "23 31",
+    "names": {
+        "deceased": {
+            "name": "Martha",
+            "surname": "Diah"
+        },
+        "father": null,
+        "mother": null,
+        "spouse": {
+            "name": "Joannes",
+            "surname": "Diah"
+        },
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": 40,
+            "months": null,
+            "days": null
+        },
+        "sexus": "Foemina",
+        "religio": "Catholica",
+        "occupation": null,
+        "social_status": null,
+        "origin": "Nalkwanu",
+        "cause_of_death": "ordinaria",
+        "father_occupation": null,
+        "husband_occupation": "agricola",
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "1855",
+        "death_mensis": "Junii",
+        "dies_mortis": "21",
+        "dies_burial": null,
+        "numerus_domus": "23 31",
+        "nomen_mortui": "Martha Joannis Diah agricola a Nalkwanu uxor",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Foemina]",
+        "dies_vitae": "40 annis",
+        "morbus_et_qualitas_mortis": "ordinaria"
+    }
+}

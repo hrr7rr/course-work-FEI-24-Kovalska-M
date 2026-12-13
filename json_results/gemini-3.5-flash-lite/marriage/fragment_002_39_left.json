@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1851-11-16"
+    },
+    "house_number": {
+        "shared_number": "114",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Michael",
+            "surname": "Stinchici"
+        },
+        "bride": {
+            "name": "Eva",
+            "surname": "Butyński"
+        },
+        "groom_father": {
+            "name": "Timothei",
+            "surname": "Stinchici"
+        },
+        "groom_mother": {
+            "name": "Praxeda",
+            "surname": "Nagorniak"
+        },
+        "bride_father": {
+            "name": "Stephan",
+            "surname": "Butyński"
+        },
+        "bride_mother": null,
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Jacobus",
+                "surname": "Gormiak"
+            },
+            {
+                "name": "Joannes",
+                "surname": "Fedor Howicz"
+            }
+        ],
+        "priest": {
+            "name": "Stephanus",
+            "surname": "Budyński"
+        },
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "24",
+            "religion": null,
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "origin": "Nakwasa"
+        },
+        "bride": {
+            "age": "14",
+            "religion": null,
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nakwasa"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "novemb.",
+        "dies_copulationis": "16 novembr.",
+        "numerus_domus": "114",
+        "sponsus": "Michael filius Timothei et Praxedae nagorniak agricolarum a Nakwasa",
+        "religio_sponsus": null,
+        "aetas_sponsus": "24",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Eva filia Stephani et Sec [is illegible] et Sec [is illegible] de Butyński agricolarum a Nakwasa",
+        "religio_sponsa": null,
+        "aetas_sponsa": "14",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Jacobus Gormiak + Joannes Fedor Howicz +",
+        "testes_conditio": "agricola"
+    }
+}

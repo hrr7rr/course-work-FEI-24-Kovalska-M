@@ -1,0 +1,82 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1854-08-13"
+    },
+    "house_number": {
+        "shared_number": "51",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Joannes",
+            "surname": "Stolar"
+        },
+        "bride": {
+            "name": "Agnes",
+            "surname": "Probleski"
+        },
+        "groom_father": null,
+        "groom_mother": null,
+        "bride_father": {
+            "name": "Josephi",
+            "surname": "Probleski"
+        },
+        "bride_mother": null,
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": {
+            "name": "Joannes",
+            "surname": "Baraczko"
+        },
+        "witnesses": [
+            {
+                "name": "Thodor",
+                "surname": "Bura"
+            },
+            {
+                "name": "Paulus",
+                "surname": "Skrzyba"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 40,
+            "religion": "Catolica",
+            "marital_status": "Viduus",
+            "occupation": "agricola",
+            "family_occupation": null,
+            "origin": "Nas Kwasza"
+        },
+        "bride": {
+            "age": 29,
+            "religion": "Catolica",
+            "marital_status": "Vidua",
+            "occupation": null,
+            "family_occupation": null,
+            "bride_previous_spouse_occupation": null,
+            "origin": null
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1854",
+        "mensis": "August",
+        "dies_copulationis": "13",
+        "numerus_domus": "51",
+        "sponsus": "Joannes Stolar cruciferius a gricola a Nas Kwasza.",
+        "religio_sponsus": "1 [Catolica]",
+        "aetas_sponsus": "40",
+        "marital_status_sponsus": "1 [Viduus]",
+        "sponsa": "Agnes filia Josephi Probleski et vidua post Joannem Baraczko Wagnicolama Nahwano",
+        "religio_sponsa": "1 [Catolica]",
+        "aetas_sponsa": "29",
+        "marital_status_sponsa": "1 [Vidua]",
+        "testes": "Thodor Bura szlachcic Paulus Skrzyba",
+        "testes_conditio": "agricola"
+    }
+}

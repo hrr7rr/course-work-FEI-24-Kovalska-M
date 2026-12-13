@@ -1,0 +1,48 @@
+{
+    "type": "death",
+    "dates": {
+        "death": "1848-11-20",
+        "burial": "1848-11-21"
+    },
+    "house_number": "16",
+    "names": {
+        "deceased": {
+            "name": "Georgius",
+            "surname": "Butynerski"
+        },
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "children": [],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "age": {
+            "years": 40,
+            "months": null,
+            "days": null
+        },
+        "sexus": "Masc.",
+        "religio": "Catholica",
+        "occupation": "agricola",
+        "social_status": null,
+        "origin": "Telylkowce",
+        "cause_of_death": "cholera",
+        "father_occupation": null,
+        "husband_occupation": null,
+        "burial_place": null
+    },
+    "transcription": {
+        "death_annus": "1848",
+        "death_mensis": "Novembris",
+        "dies_mortis": "20",
+        "dies_burial": "21",
+        "numerus_domus": "16",
+        "nomen_mortui": "Georgius Butynerski",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Masc.]",
+        "dies_vitae": "40 annors",
+        "morbus_et_qualitas_mortis": "cholera"
+    }
+}

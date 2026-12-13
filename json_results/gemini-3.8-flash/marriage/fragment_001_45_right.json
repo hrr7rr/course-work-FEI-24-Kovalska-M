@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1852-11-20"
+    },
+    "house_number": {
+        "shared_number": "23",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Stephanus",
+            "surname": "Butyński"
+        },
+        "bride": {
+            "name": "Eva",
+            "surname": "Ostapczuk"
+        },
+        "groom_father": {
+            "name": "Gregorii",
+            "surname": "Butyński"
+        },
+        "groom_mother": {
+            "name": "Teclae",
+            "surname": "Butyński"
+        },
+        "bride_father": {
+            "name": "Theodori",
+            "surname": "Ostapczuk"
+        },
+        "bride_mother": {
+            "name": "Pelagiae",
+            "surname": "Ostapczuk"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Onuphrius",
+                "surname": "Czyż"
+            },
+            {
+                "name": "Stephanus",
+                "surname": "Melnyk"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "22",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "origin": "Tetylkowce"
+        },
+        "bride": {
+            "age": "17",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Tetylkowce"
+        },
+        "witnesses_occupation": "agricolae",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1852",
+        "mensis": "Novembri",
+        "dies_copulationis": "20",
+        "numerus_domus": "23",
+        "sponsus": "Stephanus filius Gregorii et Teclae Butyński agricolarum e Tetylkowce",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "22",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Eva filia Theodori et Pelagiae Ostapczuk agricolarum e Tetylkowce",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "17",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Onuphrius Czyż Stephanus Melnyk",
+        "testes_conditio": "agricolae"
+    }
+}

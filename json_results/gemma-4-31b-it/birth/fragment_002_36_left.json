@@ -1,0 +1,70 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1851-06-20",
+        "baptism": "1851-06-20"
+    },
+    "house_number": "9",
+    "names": {
+        "child": {
+            "name": "Tecla",
+            "surname": "Derewianka"
+        },
+        "father": {
+            "name": "Martinus",
+            "surname": "Derewianka"
+        },
+        "mother": {
+            "name": "Sophia",
+            "surname": "Derkawski"
+        },
+        "maternal_grandfather": {
+            "name": "Joannis",
+            "surname": "Derkawski"
+        },
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Pantaleon",
+                "surname": "Metnylo"
+            },
+            {
+                "name": "anna",
+                "surname": "Strawska"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Justina",
+            "surname": "Derewianka"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puella",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": "agricola",
+        "mother_family_occupation": null,
+        "midwife_status": "non approb."
+    },
+    "transcription": {
+        "annus": "1851",
+        "mensis": "Junius",
+        "dies_nativitatis": "20",
+        "dies_baptismi": "20",
+        "numerus_domus": "9",
+        "nomen_baptisati": "Tecla",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puella]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Martinus Derewianka Sophia Joannis Derkawski filia",
+        "parentes_conditio": "agricola agricola",
+        "patrini_nomen": "Pantaleon Metnylo anna Strawska",
+        "patrini_conditio": "ugricola agricola",
+        "notae": "Obstetrix non approb. Justina Derewianka"
+    }
+}

@@ -1,0 +1,88 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1853-11-13"
+    },
+    "house_number": {
+        "shared_number": "141",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Stephanus",
+            "surname": "Myszka"
+        },
+        "bride": {
+            "name": "Thecla",
+            "surname": "Thiodorii"
+        },
+        "groom_father": {
+            "name": "Joannis",
+            "surname": "Myszka"
+        },
+        "groom_mother": {
+            "name": "Agnetis",
+            "surname": "Myszka"
+        },
+        "bride_father": {
+            "name": "Thiodorii",
+            "surname": "Thiodorii"
+        },
+        "bride_mother": {
+            "name": "Catharinae",
+            "surname": "Thiodorii"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Damichus",
+                "surname": "Butyński"
+            },
+            {
+                "name": "Nicetas",
+                "surname": "Mikotuńko"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": "23",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricola",
+            "family_occupation": null,
+            "origin": "Nakuwosa"
+        },
+        "bride": {
+            "age": "25",
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricolarum",
+            "family_occupation": null,
+            "bride_previous_spouse_occupation": null,
+            "origin": "Styborosku"
+        },
+        "witnesses_occupation": null,
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1853",
+        "mensis": "Novembris",
+        "dies_copulationis": "13",
+        "numerus_domus": "141",
+        "sponsus": "Stephanus filius Joannis et Agnetis Myszeki agricolarum e Nakuwosa",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "23",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Thecla Thiodorii et Catharinae Myszka agricolarum e Styborosku",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "25",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Damichus Butyński Nicetas Mikotuńko",
+        "testes_conditio": "agricola"
+    }
+}

@@ -1,0 +1,92 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1853-11-12"
+    },
+    "house_number": {
+        "shared_number": "141",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Stephanus",
+            "surname": "Mickii"
+        },
+        "bride": {
+            "name": "Tecla",
+            "surname": "Muszyńska"
+        },
+        "groom_father": {
+            "name": "Joannes",
+            "surname": "Mickii"
+        },
+        "groom_mother": {
+            "name": "Agnesia",
+            "surname": "Mickii"
+        },
+        "bride_father": {
+            "name": "Theodori",
+            "surname": "Muszyńska"
+        },
+        "bride_mother": {
+            "name": "Catharinae",
+            "surname": "Muszyńska"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Damiches",
+                "surname": null
+            },
+            {
+                "name": null,
+                "surname": "Butynski"
+            },
+            {
+                "name": "Nicetas",
+                "surname": "Mikutiewicz"
+            }
+        ],
+        "priest": null,
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 23,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": "agricola",
+            "family_occupation": null,
+            "origin": "Nakwowa"
+        },
+        "bride": {
+            "age": 25,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricola",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Styborowka"
+        },
+        "witnesses_occupation": "agricola",
+        "priest_position": null
+    },
+    "transcription": {
+        "annus": "1853",
+        "mensis": "Novembri",
+        "dies_copulationis": "12",
+        "numerus_domus": "141",
+        "sponsus": "Stephanus filius Joannis et Agnesia Mickii agricola ruma Nakwowa",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "23",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Tecla Thiodori et Catharinae Muszyńska agricolarum Styborowka.",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "25",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Damiches Butynski Nicetas Mikutiewicz",
+        "testes_conditio": "agricola"
+    }
+}

@@ -1,0 +1,74 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1849-02-05",
+        "baptism": "1849-02-05"
+    },
+    "house_number": "58",
+    "names": {
+        "child": {
+            "name": "Timotheus",
+            "surname": "Szkotny"
+        },
+        "father": {
+            "name": "Joannes",
+            "surname": "Szkotny"
+        },
+        "mother": {
+            "name": "Eva",
+            "surname": "Czekifilia"
+        },
+        "maternal_grandfather": {
+            "name": "Theodori",
+            "surname": "Czekifilia"
+        },
+        "maternal_grandmother": null,
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Paulus",
+                "surname": "Szekyrna"
+            },
+            {
+                "name": "Maria",
+                "surname": "Ma"
+            },
+            {
+                "name": "Simoni",
+                "surname": "Hetmanycz"
+            }
+        ],
+        "godmother_husband": null,
+        "midwife": {
+            "name": "Rosalia",
+            "surname": "Tombert"
+        },
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puer",
+        "legitimacy": "legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": "agricola",
+        "mother_family_occupation": null,
+        "midwife_status": "non apr"
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Februarius",
+        "dies_nativitatis": "5",
+        "dies_baptismi": "5",
+        "numerus_domus": "58",
+        "nomen_baptisati": "Timotheus",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puer]",
+        "thori": "legitimi",
+        "parentes_nomen": "Joannes Szkotny filia Theodori la. et Eva Czekifilia",
+        "parentes_conditio": "agricola agricola",
+        "patrini_nomen": "Paulus Szekyrna Maria Ma Simoni Hetmanycz",
+        "patrini_conditio": "agricola agricola agricola",
+        "notae": "Obstetrix non apr: Rosalia Tombert"
+    }
+}

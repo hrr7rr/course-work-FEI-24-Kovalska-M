@@ -1,0 +1,73 @@
+{
+    "type": "birth",
+    "dates": {
+        "birth": "1849-06-14",
+        "baptism": "1849-06-14"
+    },
+    "house_number": "30",
+    "names": {
+        "child": {
+            "name": "Maria",
+            "surname": "Metnyck"
+        },
+        "father": {
+            "name": "Stephanus",
+            "surname": "Metnyck"
+        },
+        "mother": {
+            "name": "Praxeda",
+            "surname": "Nahis"
+        },
+        "maternal_grandfather": {
+            "name": "Thimothei",
+            "surname": "Nahis"
+        },
+        "maternal_grandmother": {
+            "name": "Praxeda",
+            "surname": "Nahis"
+        },
+        "paternal_grandfather": null,
+        "paternal_grandmother": null,
+        "godparents": [
+            {
+                "name": "Georgius",
+                "surname": "Butynskis"
+            },
+            {
+                "name": "Melania",
+                "surname": "Mehlidiah"
+            }
+        ],
+        "godmother_husband": {
+            "name": "Leo",
+            "surname": "Mehlidiah"
+        },
+        "midwife": null,
+        "other_people": []
+    },
+    "details": {
+        "religion": "Catholica",
+        "sex": "Puella",
+        "legitimacy": "Legitimi",
+        "father_occupation": "agricola",
+        "mother_occupation": null,
+        "mother_family_occupation": "agricola",
+        "midwife_status": null
+    },
+    "transcription": {
+        "annus": "1849",
+        "mensis": "Juni",
+        "dies_nativitatis": "14",
+        "dies_baptismi": "14",
+        "numerus_domus": "30",
+        "nomen_baptisati": "Maria",
+        "religio": "1 [Catholica]",
+        "sexus": "1 [Puella]",
+        "thori": "Legitimi",
+        "parentes_nomen": "Stephanus Metnyck uxoria Praxeda Thimothei et Praxeda Nahis niall filia",
+        "parentes_conditio": "agricola agricola",
+        "patrini_nomen": "Georgius Butynskis Melania Leo Mehlidiah uxor",
+        "patrini_conditio": "agricola de Tgdyl Kowce",
+        "notae": null
+    }
+}

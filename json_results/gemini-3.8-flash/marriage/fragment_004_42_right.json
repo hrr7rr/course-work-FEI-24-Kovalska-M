@@ -1,0 +1,91 @@
+{
+    "type": "marriage",
+    "dates": {
+        "marriage": "1852-10-24"
+    },
+    "house_number": {
+        "shared_number": "51",
+        "groom": null,
+        "bride": null
+    },
+    "names": {
+        "groom": {
+            "name": "Gabrielus",
+            "surname": "Bezuchow"
+        },
+        "bride": {
+            "name": "Lucia",
+            "surname": "Mokrickich"
+        },
+        "groom_father": {
+            "name": "Joannis",
+            "surname": "Bezuchow"
+        },
+        "groom_mother": {
+            "name": "Annae",
+            "surname": "Bezuchow"
+        },
+        "bride_father": {
+            "name": "Stephani",
+            "surname": "Mokrickich"
+        },
+        "bride_mother": {
+            "name": "Mariae",
+            "surname": "Mokrickich"
+        },
+        "groom_previous_spouse": null,
+        "bride_previous_spouse": null,
+        "witnesses": [
+            {
+                "name": "Paulus",
+                "surname": "Szczerba"
+            },
+            {
+                "name": "Nicolaus",
+                "surname": "Mokricki"
+            }
+        ],
+        "priest": {
+            "name": "Joannes",
+            "surname": "Ruykowsky"
+        },
+        "other_people": []
+    },
+    "details": {
+        "groom": {
+            "age": 25,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "origin": "Nakwasza"
+        },
+        "bride": {
+            "age": 22,
+            "religion": "Catholica",
+            "marital_status": "Caelebs",
+            "occupation": null,
+            "family_occupation": "agricolarum",
+            "bride_previous_spouse_occupation": null,
+            "origin": "Nakwasza"
+        },
+        "witnesses_occupation": "agricolae",
+        "priest_position": "g. c. parochus in Nakwasza"
+    },
+    "transcription": {
+        "annus": "1852",
+        "mensis": "Octobr",
+        "dies_copulationis": "24",
+        "numerus_domus": "51.",
+        "sponsus": "Gabrielus filius Joannis et Annae Bezuchow agricolarum a Nakwasza",
+        "religio_sponsus": "1 [Catholica]",
+        "aetas_sponsus": "25",
+        "marital_status_sponsus": "1 [Caelebs]",
+        "sponsa": "Lucia filia Stephani et Mariae Mokrickich agricolarum a Nakwasza",
+        "religio_sponsa": "1 [Catholica]",
+        "aetas_sponsa": "22",
+        "marital_status_sponsa": "1 [Caelebs]",
+        "testes": "Paulus Szczerba Nicolaus Mokricki",
+        "testes_conditio": "agricolae"
+    }
+}
